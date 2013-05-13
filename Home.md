@@ -1,1 +1,1 @@
-Welcome to the moc-public wiki!
+The MOC web page is [[MOC]]
