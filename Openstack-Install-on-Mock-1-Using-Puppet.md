@@ -1,5 +1,4 @@
-# Secret Title
-## Puppet/Openstack install on Mock-1 
+## Openstack install on Mock-1 
 This wiki page documents the process of setting up OpenStack using PuppetLab's OpenStack module. It is only supplement to the original documentation of the module, which can be found [here](https://github.com/stackforge/puppet-openstack), and primarily contains notes related to the specific hardware set up of the Mock-1 cloud. 
 
 ## Using Ubuntu 12.04
