@@ -35,7 +35,7 @@ Note:
 * Original example file can be found in directory: puppet/modules/openstack/examples/site.pp
 * The first class called is a module that can be found here (very illuminating): puppet/modules/openstack/manifests/all.pp
 
-To begin OpenStack:
+Now, to begin OpenStack:
 
     $ puppet apply all-in-one.pp --certname openstack_all
 
