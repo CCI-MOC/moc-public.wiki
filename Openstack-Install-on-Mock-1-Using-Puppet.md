@@ -3,16 +3,18 @@ This wiki page documents the process of setting up OpenStack using Puppet Lab's 
 ## Using Ubuntu 12.04
 ### Installing Puppet
 To get the most recent release of Puppet for Ubuntu Precise, do not use apt-get install. Instead, download straight from the Puppet repository:
+
     $ wget http://apt.puppetlabs.com/puppetlabs-release-precise.deb
     $ sudo dpkg -i puppetlabs-release-precise.deb
     $ sudo apt-get update
 
 ### Openstack Module
 Install the most recent release (1.1.0) from the forge:
+
     $ puppet module install puppetlabs-openstack
 
 ## All-in-One Configuration (a test install) 
-A single desktop machine running Ubuntu 12.04.
+Used: A single desktop machine running Ubuntu 12.04 with two nics.
 
 ### Network Configuration
 This configuration uses nova-network's [Flat DHCP](http://docs.openstack.org/trunk/openstack-compute/admin/content/configuring-flat-dhcp-networking.html) in multi-host mode (soon to be deprecated in favor of Quantum).
@@ -27,12 +29,16 @@ Do not set rabbit user (correctly defaults to nova user)
 This breaks authentication with rabbit -- I don't know why
 
 ### Run!
-Original example in directory: puppet/modules/openstack/examples/site.pp
-Primarily passes variables to module in: puppet/modules/openstack/manifests/all.pp
+To begin the cascade of puppet manifests that configure your hardware with all components of Openstack, you simple need to set a collection of variables in one puppet file. 
 
-To configure OpenStack as describe above, use the all-in-one.pp manifest in the [puppet-manifest](https://github.com/CCI-MOC/moc-public/tree/master/puppet-manifests) folder of this git repository. 
+* Original example file can be found in directory: puppet/modules/openstack/examples/site.pp
 
-To begin openstack:
+* Note, the first class called is a module that can be found here (very illuminating): puppet/modules/openstack/manifests/all.pp
+
+* To configure OpenStack exactly as describe above, use the all-in-one.pp manifest in the [puppet-manifest](https://github.com/CCI-MOC/moc-public/tree/master/puppet-manifests) folder of this git repository. 
+
+To begin OpenStack:
+
     $ puppet apply all-in-one.pp --certname openstack_all
 
 The `--certname` flag specifies the configuration of the `openstack_all` node. This file includes the configuration of only one type of node, where as the original site.pp has includes classes to configure a control node and compute node separately.  You do not have to include the `--certname` flag if the hostname of the machine is the same as `openstack_all`.
