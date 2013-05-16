@@ -29,13 +29,11 @@ Do not set rabbit user (correctly defaults to nova user)
 This breaks authentication with rabbit -- I don't know why
 
 ### Run!
-To begin the cascade of puppet manifests that configure your hardware with all components of Openstack, you simple need to set a collection of variables in one puppet file. 
+To begin the cascade of puppet manifests that configure your hardware with all components of Openstack, you simple need to set a collection of variables in one puppet file.  To configure OpenStack exactly as describe above, use the all-in-one.pp manifest in the [puppet-manifest](https://github.com/CCI-MOC/moc-public/tree/master/puppet-manifests) folder of this git repository.
 
-* To configure OpenStack exactly as describe above, use the all-in-one.pp manifest in the [puppet-manifest](https://github.com/CCI-MOC/moc-public/tree/master/puppet-manifests) folder of this git repository.
-
+Note:
 * Original example file can be found in directory: puppet/modules/openstack/examples/site.pp
-
-* Note, the first class called is a module that can be found here (very illuminating): puppet/modules/openstack/manifests/all.pp
+* The first class called is a module that can be found here (very illuminating): puppet/modules/openstack/manifests/all.pp
 
 To begin OpenStack:
 
