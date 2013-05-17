@@ -24,7 +24,29 @@ This configuration uses nova-network's [Flat DHCP](http://docs.openstack.org/tru
 ### Block Storage
 If you do not set cinder, puppet will try to configure nova-volume. To use nova-volume, you must create a volume group named cinder-volumes, otherwise create nova-volumes.
 
+#### Volume Group
+Write a file the size of the LVM volume you want to create, associate with loop device, and format it as a single, primary partition with system id 8e (for LVM):
+
+    $ dd if=/dev/zero of=cinder-volumes bs=1 count=0 seek=2G
+    $ losetup /dev/loop2 cinder-volumes
+    $ fdisk /dev/loop2
+    #Type in the followings:
+    $ n
+    $ p
+    $ 1
+    $ ENTER
+    $ ENTER
+    $ t
+    $ 8e
+    $ w
+
+After this formatting, you might have to run `partprobe` to update the kernel's partition table. Then initialize the disk to be used by LVM, 
+
+    $ pvcreate /dev/loop2
+    $ vgcreate cinder-volumes /dev/loop2
+
 After creating and attaching cinder storage, configure and mount. 
+
 
 ### RabbitMQ
 Do not set rabbit user (correctly defaults to nova user)
@@ -42,3 +64,9 @@ Now, to begin OpenStack:
     $ puppet apply all-in-one.pp --certname openstack_all
 
 The `--certname` flag specifies the configuration of the `openstack_all` node. This file includes the configuration of only one type of node, where as the original site.pp has includes classes to configure a control node and compute node separately.  You do not have to include the `--certname` flag if the hostname of the machine is the same as `openstack_all`.
+
+## Separate Control and Compute Node Configuration 
+
+Notes:
+
+* set ephemeral storage to use local disk (root file system is NFS for all compute nodes). Use `virt_mkfs` flag in nova.conf ? ([nova conf documentation](http://docs.openstack.org/folsom/openstack-compute/admin/content/list-of-compute-config-options.html))
