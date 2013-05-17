@@ -22,7 +22,9 @@ This configuration uses nova-network's [Flat DHCP](http://docs.openstack.org/tru
 * Private Network: Set to eth0, a nic connected to nothing. Nova-Network expects a private nic it can configure and bridge VM to. 
 
 ### Block Storage
-If you do not set cinder, puppet will try to configure nova-volume.
+If you do not set cinder, puppet will try to configure nova-volume. To use nova-volume, you must create a volume group named cinder-volumes, otherwise create nova-volumes.
+
+After creating and attaching cinder storage, configure and mount. 
 
 ### RabbitMQ
 Do not set rabbit user (correctly defaults to nova user)
@@ -33,7 +35,7 @@ To begin the cascade of puppet manifests that configure your hardware with all c
 
 Note:
 * Original example file can be found in directory: puppet/modules/openstack/examples/site.pp
-* The first class called is a module that can be found here (very illuminating): puppet/modules/openstack/manifests/all.pp
+* The first class called is a module that can be found here: puppet/modules/openstack/manifests/all.pp
 
 Now, to begin OpenStack:
 
