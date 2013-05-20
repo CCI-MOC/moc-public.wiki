@@ -1,4 +1,4 @@
-### Mock-0
+### Mach-0
 Trivial 2-3 node always up cloud for testing
 
 __Todo:__
@@ -6,7 +6,7 @@ __Todo:__
 * plan architecture (look here)
 * get running with puppet, single puppet master
 
-### Mock-1
+### Mach-1
 Fully automated deployment
 
 __Todo/Explore:__
@@ -20,7 +20,7 @@ __Todo/Explore:__
 * (secondary) think about metering 
 
 ### Applications
-Running test on the Mocks
+Running test on the Machs
 
 __Todo/Explore:__
  
