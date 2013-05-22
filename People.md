@@ -10,7 +10,7 @@ Ian Denhardt
 
 ## Northeastern University
 
-Peter Desnoyers
+Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
 
 Yiyun Ma
 
