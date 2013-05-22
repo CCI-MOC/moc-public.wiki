@@ -49,7 +49,7 @@ You'll want to set the root password:
 
     # passwd
 
-We also need to compile a new kernel; the stock ubuntu kernel is missing a few things, including support for PXE booting and NFS as a root filesystem. Starting from the generic kernel, you'll need to enable the following additional options:
+We also need to compile a new kernel; the stock ubuntu kernel is missing a few things, including support for PXE booting and NFS as a root filesystem. Starting from the generic kernel, you'll need to enable the following additional options (each of which should be built into the kernel, not as a module):
 
  - Networking Options -> Networking Support -> IP: Kernel level autoconfiguration (and the subordinate options (bootp, rarp, dhcp))
  - File Systems -> Network File Systems -> NFS Client Support
