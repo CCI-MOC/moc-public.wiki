@@ -4,6 +4,8 @@ useful reference: http://gmplib.org/~tege/qemu.html
 
 1. Set up public and private networks for VMS to bridge to (Ian's file net.sh). Public and private nics must be set to promiscuous. 
 
+_Questions:_ Do we need to install bridge-utils?
+
 auto br0
 iface br0 inet dhcp
     hwaddress ether 00:06:5B:3C:44:BF
@@ -12,6 +14,18 @@ iface br0 inet dhcp
     bridge_maxwait  0
     bridge_fd       0
 
+ # Set up interfaces manually, avoiding conflicts with, e.g., network manager
+ iface eth0 inet manual
+
+ iface eth1 inet manual
+
+ # Bridge setup
+ iface br1 inet dhcp
+        hwaddress ether 00:06:5B:3C:44:BF
+        bridge_ports eth1 
+
+ iface br2 inet static
+        hwaddress ether 00:06:5B:3C:44:BE
 
 2. 
     $ apt-get install qemu-kvm
@@ -53,11 +67,11 @@ Example, to netboot a kvm instance. and redirect serial to stdio:
 
 Example, to boot from iso and start a vnc server on display 1:
 
-qemu-system-x86_64\
-	-enable-kvm\
-	-hda single.qcow2\
-	-m 4096\
-	-net nic,vlan=0\
-	-net tap,vlan=0,ifname=tap0,script=no,downscript=no\
+    qemu-system-x86_64\
+    	-enable-kvm\
+    	-hda single.qcow2\
+    	-m 4096\
+    	-net nic,vlan=0\
+    	-net tap,vlan=0,ifname=tap0,script=no,downscript=no\
         -cdrom <path/to/iso>\
         -display vnc 1
