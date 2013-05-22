@@ -55,6 +55,7 @@ We also need to compile a new kernel; the stock ubuntu kernel is missing a few t
  - File Systems -> Network File Systems -> NFS Client Support
    - It probably makes sense to enable both version 3 and 4.
    - Also want "Root file system on NFS"
+      - Note that NFS Client Support must be built-in (not a module) for the root fs option to appear.
 
 TODO: document making a debian package out of this
 
