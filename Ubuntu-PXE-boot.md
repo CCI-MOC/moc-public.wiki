@@ -73,7 +73,7 @@ Then, regenerate the initrd:
 
 where `<kernel-name>` is appropriate for the kernel you just built (should match the name of a subdirectory of `/lib/modules`
 
-Now, tar up the chroot, and copy it to the nfs server. make sure the server's /etc/exports has a line such as:
+Now, unmount /proc, tar up the chroot, and copy it to the nfs server. make sure the server's /etc/exports has a line such as:
 
     /path/to/chroot 192.168.3.0/255.255.255.0(rw,fsid=0,no_subtree_check,sync,no_root_sqaush)
 
