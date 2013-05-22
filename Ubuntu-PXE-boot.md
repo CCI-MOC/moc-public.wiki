@@ -55,3 +55,34 @@ We also need to compile a new kernel; the stock ubuntu kernel is missing a few t
  - File Systems -> Network File Systems -> NFS Client Support
    - It probably makes sense to enable both version 3 and 4.
    - Also want "Root file system on NFS"
+
+TODO: document making a debian package out of this
+
+You'll need to edit /etc/initramfs-tools/initramfs.conf. in particular, ensure that you have
+
+    MODULES=netboot
+
+and
+
+    BOOT=nfs
+
+Then, regenerate the initrd:
+
+    mkinitramfs -o initrd.img <kernel-name>
+
+where `<kernel-name>` is appropriate for the kernel you just built (should match the name of a subdirectory of `/lib/modules`
+
+Now, tar up the chroot, and copy it to the nfs server. make sure the server's /etc/exports has a line such as:
+
+    /path/to/chroot 192.168.3.0/255.255.255.0(rw,fsid=0,no_subtree_check,sync,no_root_sqaush)
+
+Then, edit `${tftpdir}/pxelinux.cfg/default` where `${tftpdir}` is the root of your tftp server (in the case of bccd, this is `/srv/tftp`.) It should look as follows:
+
+    default ubuntu
+    label ubuntu
+        kernel vmlinuz
+        append ETHERNET=eth0 initrd=initrd.img root=/dev/nfs nfsroot=<nfs-ip-addr>:/path/to/chroot ip=dhcp rw
+
+Also copy your kernel image to `${tftpdir}/vmlinuz` and your new initrd to `${tftpdir}/initrd.img`.
+
+From here, you should be able to power on an appropriately-networked machine and have it boot ubuntu.
