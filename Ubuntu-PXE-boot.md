@@ -30,7 +30,7 @@ In our case, we'll run:
 
 This should install the base system. from here, we'll need to do some configuration.
 
-First, we modify `/etc/fstab` to look something like this:
+First, we modify `/etc/fstab` within the chroot to look something like this:
 
     proc	/proc	proc	defaults	0	0
     sys         /sys	sysfs 	defaults 	0	0
