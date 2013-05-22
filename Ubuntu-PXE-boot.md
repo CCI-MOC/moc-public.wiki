@@ -87,3 +87,30 @@ Then, edit `${tftpdir}/pxelinux.cfg/default` where `${tftpdir}` is the root of y
 Also copy your kernel image to `${tftpdir}/vmlinuz` and your new initrd to `${tftpdir}/initrd.img`.
 
 From here, you should be able to power on an appropriately-networked machine and have it boot ubuntu.
+
+# Aufs Root
+
+This section is derived from: <http://debianaddict.com/2012/06/19/diskless-debian-linux-booting-via-dhcppxenfstftp/>. The steps we actually need (which aren't already taken care of) are:
+
+aufs module:
+
+    echo aufs >> /srv/nfsroot/etc/initramfs-tools/modules
+
+Create the file /srv/nfsroot/etc/initramfs-tools/scripts/init-bottom/aufs give it executable permissions and fill it with the following
+
+    modprobe aufs
+    mkdir /ro /rw /aufs
+    mount -t tmpfs tmpfs /rw -o noatime,mode=0755
+    mount --move $rootmnt /ro
+    mount -t aufs aufs /aufs -o noatime,dirs=/rw:/ro=ro
+    mkdir -p /aufs/rw /aufs/ro
+    mount --move /ro /aufs/ro
+    mount --move /rw /aufs/rw
+    mount --move /aufs /root
+    exit 0
+
+Then, regenerate the initrd:
+
+    mkinitramfs -o initrd.img <kernel-name>
+
+and copy it to `${tftpdir}`.
