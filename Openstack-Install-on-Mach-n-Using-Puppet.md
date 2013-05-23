@@ -1,4 +1,4 @@
-This wiki page documents the process of setting up OpenStack using Puppet Lab's OpenStack module. It primarily contains notes related to the specific hardware set up of the Mock-1 cloud, therefore acts only as a supplement to the original documentation (found [here](https://github.com/stackforge/puppet-openstack)). 
+This wiki page documents the process of setting up OpenStack using Puppet Lab's OpenStack module. It primarily contains notes related to the specific hardware set up of the Mach-1 test cloud/is only as a supplement to the original documentation (found [here](https://github.com/stackforge/puppet-openstack)). 
 
 ## Using Ubuntu 12.04
 ### Installing Puppet
@@ -70,3 +70,11 @@ The `--certname` flag specifies the configuration of the `openstack_all` node. T
 Notes:
 
 * set ephemeral storage to use local disk (root file system is NFS for all compute nodes). Use `instance path` flag in nova.conf ([nova conf documentation](http://docs.openstack.org/folsom/openstack-compute/admin/content/list-of-compute-config-options.html))
+
+### Configuring an unusual OpenStack install:
+
+* You can use the nova_config type outside of the openstack modules to set any additional nova.conf parameter. For example:
+
+    nova_config { 'instances_path': value => '/path/to/instances' }
+
+* Each OpenStack component has its own *_config type. Grep the manifests in the openstack module to see more examples.
