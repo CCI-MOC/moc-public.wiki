@@ -10,3 +10,4 @@
 * figure out how to make each NIC appears as two
 
 ## Longer term
+* figure out how we are going to configure stateless servers so we don't blow up ramdisk... huge install through puppet
