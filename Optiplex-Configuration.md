@@ -1,8 +1,8 @@
-In the standard BIOS config:
+-In the standard BIOS config:
   -Enable Intel virtualization extensions
   -Set PXE boot first in boot order
 
-In the Intel MSE config (which has default password 'admin'):
+-In the Intel MSE config (which has default password 'admin'):
   -Set 'provision model' to 'small business'
   -In TCP setup:
     -Turn DHCP off
