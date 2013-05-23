@@ -4,4 +4,4 @@
 * turn off graphics board in BIOS
 * make extra ethernet cables
 * figure out how to make each NIC appears as two
-
+* automate configureatin of pXE with puppet
