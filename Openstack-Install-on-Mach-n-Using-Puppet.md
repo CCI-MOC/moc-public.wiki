@@ -71,8 +71,6 @@ Notes:
 
 * set ephemeral storage to use local disk (root file system is NFS for all compute nodes). Use `instance path` flag in nova.conf ([nova conf documentation](http://docs.openstack.org/folsom/openstack-compute/admin/content/list-of-compute-config-options.html))
 
-### Configuring an unusual OpenStack install:
-
 * You can use the nova_config type outside of the openstack modules to set any additional nova.conf parameter. For example:
 
     nova_config { 'instances_path': value => '/path/to/instances' }
