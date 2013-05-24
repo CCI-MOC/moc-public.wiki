@@ -1,10 +1,10 @@
 ## immediate
 * Assign fixed ip to NFS server, tftp server
-* document and put in /etc/network/interfaces the networking for deathstar
-* have DHCP server assign fixed IP address to each
-* script the BIOS power cycle
-* figure out how to make each NIC appears as two, test open stack
-* automate configureatin of pXE with puppet
+* automate networking: edit /etc/network/interfaces the networking for deathstar (george?)
+* have DHCP server assign fixed IP address for each MAC address (george + Dan)
+* script the BIOS power cycle (Andrew is python-ing it)
+* use nova-networking single host flat DHCP server
+* automate configuration of PXE? with out BCCD. Expand documentation here: [[Ubuntu PXE boot]]
 
 
 ## Longer term
