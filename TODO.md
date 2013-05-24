@@ -3,8 +3,8 @@
 * automate networking: edit /etc/network/interfaces the networking for deathstar (george?)
 * have DHCP server assign fixed IP address for each MAC address (george + Dan)
 * script the BIOS power cycle (Andrew is python-ing it)
-* use nova-networking single host flat DHCP server
-* automate configuration of PXE? with out BCCD. Expand documentation here: [[Ubuntu PXE boot]]
+* use nova-networking single host flat DHCP server, puppet install openstack on some nodes
+* automate configuration of PXE? without BCCD. Expand documentation here: [[Ubuntu PXE boot]]
 
 
 ## Longer term
