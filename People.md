@@ -1,6 +1,6 @@
 ## Boston University
 
-* Orran Krieger
+* Orran Krieger okrieg@bu.edu, 617-901-5483 (cell)
 * Dan Kamalic
 * Valerie Young vryoung@bu.edu
 * Ian Denhardt
@@ -12,5 +12,4 @@
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
 * Yiyun Ma
 * Zhaoliang Liu (pronounced Joe-leon)  zliu@ccs.neu.edu 617-838-8312
-
 
