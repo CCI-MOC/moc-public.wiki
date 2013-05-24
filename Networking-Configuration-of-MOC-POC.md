@@ -11,8 +11,9 @@ No DHCP on this subnet
 ### Private Network Static IPs
 
  - Deathstar
-   - 192.168.3.254
-   - 10.0.0.254
+   - private: 192.168.3.254
+   - private (for accessing compute node bios): 10.0.0.254
+   - public: 128.197.44.203
 
 ### MOCPOC network configuration
 
