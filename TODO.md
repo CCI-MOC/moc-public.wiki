@@ -7,7 +7,7 @@
 * Get bios unlocked on Luey (need to get from Paul)
 
 ## Done
-* script the BIOS power cycle (Andrew is python-ing it)
+* script the BIOS power cycle (Andrew pythoned it: [[Power Cycle]])
 
 ## Longer term
 * figure out how we are going to configure stateless servers so we don't blow up ramdisk... huge install through puppet
