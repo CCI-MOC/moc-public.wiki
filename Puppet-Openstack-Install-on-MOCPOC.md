@@ -1,6 +1,12 @@
 This wiki page documents the process of setting up OpenStack using Puppet Lab's OpenStack module. It primarily contains notes related to the specific hardware set up of the MOCPOC test cloud and is only a supplement to the original documentation (found [here](https://github.com/stackforge/puppet-openstack)). 
 
-## Using Ubuntu 12.04
+## Contents
+[Start](#start)
+[Single-Node OpenStack](#single-node)
+[Multi-Node Openstack](#multi-node)
+
+<a name="start"></a>
+## Start
 ### Installing Puppet
 To get the most recent release of Puppet for Ubuntu Precise, do not use apt-get install. Instead, download straight from the Puppet repository:
 
@@ -13,7 +19,8 @@ Install the most recent release (1.1.0) from the forge:
 
     $ puppet module install puppetlabs-openstack
 
-## All-in-One Configuration (a test install) 
+<a name="single-node"></a>
+## Single-Node OpenStack (a test install) 
 Used: A single desktop machine running Ubuntu 12.04 with two nics.
 
 ### Network Configuration
@@ -47,7 +54,6 @@ After this formatting, you might have to run `partprobe` to update the kernel's 
 
 After creating and attaching cinder storage, configure (with mkfs) and mount. 
 
-
 ### RabbitMQ
 Do not set rabbit user (correctly defaults to nova user)
 This breaks authentication with rabbit -- I don't know why
@@ -65,7 +71,8 @@ Now, to begin OpenStack:
 
 The `--certname` flag specifies the configuration of the `openstack_all` node. This file includes the configuration of only one type of node, where as the original site.pp has includes classes to configure a control node and compute node separately.  You do not have to include the `--certname` flag if the hostname of the machine is the same as `openstack_all`.
 
-## Separate Control and Compute Node Configuration 
+<a name="multi-node"></a>
+## Multi-Node Openstack (with Puppet Master)
 
 Notes:
 
