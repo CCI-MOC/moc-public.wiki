@@ -1,1 +1,0 @@
-The MOC web page is [[MOC]]
