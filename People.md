@@ -4,7 +4,7 @@ Orran Krieger
 
 Dan Kamalic
 
-Valerie Young
+Valerie Young vryoung@bu.edu
 
 Ian Denhardt
 
