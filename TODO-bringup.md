@@ -9,4 +9,5 @@
 
 ## Longer term
 * figure out how we are going to configure stateless servers so we don't blow up ramdisk... huge install through puppet
-* 
+* scalable model for PXE, bittorrent...?
+* monitoring open stack deployment
