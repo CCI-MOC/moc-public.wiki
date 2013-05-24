@@ -1,4 +1,4 @@
-This wiki page documents the process of setting up OpenStack using Puppet Lab's OpenStack module. It primarily contains notes related to the specific hardware set up of the Mach-1 test cloud/is only as a supplement to the original documentation (found [here](https://github.com/stackforge/puppet-openstack)). 
+This wiki page documents the process of setting up OpenStack using Puppet Lab's OpenStack module. It primarily contains notes related to the specific hardware set up of the MOCPOC test cloud and is only a supplement to the original documentation (found [here](https://github.com/stackforge/puppet-openstack)). 
 
 ## Using Ubuntu 12.04
 ### Installing Puppet
