@@ -13,9 +13,8 @@ and <http://www.techienote.com/2010/11/pxe-boot-server-on-ubuntu.html>
    - syslinux (boot loader)
  - edit /etc/dhcp/dhcpd.conf, adding:
 
-allow booting;
-allow bootp;
-
+    allow booting;
+    allow bootp;
     subnet 10.0.0.0 netmask 255.255.255.0 {
              range 10.0.0.11 10.0.0.200
              filename "/pxelinux.0"
