@@ -84,6 +84,10 @@ Notes:
 
 * Each OpenStack component has its own *_config type. Grep the manifests in the openstack module to see more examples.
 
+### Physical Configuration
+* Puppet Master will run on Deathstar in the moc-nova VM (see: [[Networking Configuration of MOC POC]])
+* Puppet Slave is in the PXE booted cluster, using Temple with ip address 192.168.3.1
+
 <a name="multi-node-vms"></a>
 ## Multi-Node Openstack,on VMs (with Puppet Master)
 
