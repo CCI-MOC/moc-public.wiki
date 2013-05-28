@@ -14,7 +14,7 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * 
 * 
 
-### General Tutorials
+### How things work
 
-* [[Ubuntu PXE boot]]
-* [[Power Cycling]]
+* [[Ubuntu PXE boot]] - how we set up nodes to be stateless and PXE booted with ro NFS root file system
+* [[Power Cycling]] - how to power cycle the servers
