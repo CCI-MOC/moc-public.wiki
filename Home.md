@@ -17,3 +17,4 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 ### General Tutorials
 
 * [[Ubuntu PXE boot]]
+* [[Power Cycling]]
