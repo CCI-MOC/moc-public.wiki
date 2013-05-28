@@ -9,7 +9,7 @@
 * Name: moc-compute.bu.edu, Address: 128.197.44.203
 * Name: moc-control.bu.edu, Address: 128.197.44.202
 
-### MOCPOC cluster IPS:
+#### MOCPOC cluster IPs:
 
  - Deathstar ([[Death Star VM configuration]])
    - private: 192.168.3.254
