@@ -15,6 +15,16 @@
    - private (for accessing compute node bios): 10.0.0.254
    - public: 128.197.44.203
 
+ - mov-dhcp
+   - private 192.168.3.253
+
+ - mov-nfs
+   - private 192.168.3.252
+
+ - moc-nova
+   - private: 192.168.3.251
+   - private (for accessing compute node bios): 10.0.0.251
+   - public:  128.197.44.202
 ### MOCPOC network configuration
 
 eth0 is assigned from our DHCP server (because it is closer than BU DHCP). On the private network, PXE boot this network.
