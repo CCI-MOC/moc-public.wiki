@@ -16,10 +16,10 @@ and <http://www.techienote.com/2010/11/pxe-boot-server-on-ubuntu.html>
 allow booting;
 allow bootp;
 
-  subnet 10.0.0.0 netmask 255.255.255.0 {
-           range 10.0.0.11 10.0.0.200
-           filename "/pxelinux.0"
-  }
+    subnet 10.0.0.0 netmask 255.255.255.0 {
+             range 10.0.0.11 10.0.0.200
+             filename "/pxelinux.0"
+    }
 
 
  - copy boot files to tftp directory:
