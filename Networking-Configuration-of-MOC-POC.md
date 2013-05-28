@@ -11,7 +11,7 @@
 
 ### MOCPOC cluster IPS:
 
- - Deathstar (see Deathstar configuration here: [[Death Star VM configuration]])
+ - Deathstar ([[Death Star VM configuration]])
    - private: 192.168.3.254
    - private (for accessing compute node bios): 10.0.0.254
    - public: 128.197.44.203
