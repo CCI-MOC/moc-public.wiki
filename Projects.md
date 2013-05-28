@@ -1,3 +1,9 @@
+Three main concurrent efforts:
+* small scale production cloud always up
+* fully automated cloud infrastructure, take over a cluster for periods of time...
+* application experiments for big data and life sciences
+
+
 ### Mach-0
 Trivial 2-3 node always up cloud for testing
 
