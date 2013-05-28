@@ -88,9 +88,16 @@ Notes:
 ## Multi-Node Openstack,on VMs (with Puppet Master)
 
 steps: 
+
 1. set up networking, two bridges.
     * br1: public,  bridged to eth1 and master's tap1 interface
     * br0: private, bridged only to master's tap0 interface and slave's tap2 interfaces
+
+Other notes:
+ sudo apt-get install bridge-utils uml-utilities qemu-kvm
+
 2. set up tap interfaces and add to bridge? can we do this in /etc/network/interfaces?
+
 3. create disk for VMS
+
 4. create vms
