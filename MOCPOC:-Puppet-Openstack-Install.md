@@ -83,3 +83,14 @@ Notes:
     nova_config { 'instances_path': value => '/path/to/instances' }
 
 * Each OpenStack component has its own *_config type. Grep the manifests in the openstack module to see more examples.
+
+<a name="multi-node-vms"></a>
+## Multi-Node Openstack,on VMs (with Puppet Master)
+
+steps: 
+1. set up networking, two bridges.
+    * br1: public,  bridged to eth1 and master's tap1 interface
+    * br0: private, bridged only to master's tap0 interface and slave's tap2 interfaces
+2. set up tap interfaces and add to bridge? can we do this in /etc/network/interfaces?
+3. create disk for VMS
+4. create vms
