@@ -28,7 +28,7 @@
      - private [eth1:1](for accessing compute node bios): 10.0.0.251
      - public [eth0]:  128.197.44.202
 
- - All compute nodes: eth0 is connected to the private network and the IP assigned from the moc-dhcp DHPC server.
+ - All compute nodes: 
+   - eth0 is connected to the private network and the IP assigned from the moc-dhcp DHPC server.
 
-eth0:1 generate a file of local-public IPs on NFS root. Public IPs taken from pool of BU route-able static IPS.
 
