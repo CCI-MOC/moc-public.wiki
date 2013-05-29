@@ -75,7 +75,9 @@ The `--certname` flag specifies the configuration of the `openstack_all` node. T
 <a name="multi-node"></a>
 ## Multi-Node Openstack (with Puppet Master)
 
-Notes:
+Again, working through the official tutorial [here](https://github.com/stackforge/puppet-openstack).
+
+Notes/Todos:
 
 * set ephemeral storage to use local disk (root file system is NFS for all compute nodes). Use `instance path` flag in nova.conf ([nova conf documentation](http://docs.openstack.org/folsom/openstack-compute/admin/content/list-of-compute-config-options.html))
 
@@ -87,10 +89,28 @@ Notes:
 
 ### Physical Configuration
 * Puppet Master will run on Deathstar in the moc-nova VM (see: [[Networking Configuration of MOC POC]])
-* Puppet Slave is in the PXE booted cluster, using Temple with ip address 192.168.3.11
+* Puppet Slave is in the PXE booted cluster, using Temple with ip address 192.168.3.11, nat'ed through Deathstar to outside world
+
+### Puppet Slave
+* will eventually be booted with openstack, for now, individually download openstack
+
+### Steps done
+* configured cinder-volumes volume group on moc-nova
+* configured moc-nova as puppet master
+  * apt-get install rake git puppetmaster
+* DID NOT enable to mess with [storeconfigs](http://projects.puppetlabs.com/projects/1/wiki
+/Using_Stored_Configuration), needed for openstack puppet master, according to docs
+* installed puppet on moc-nova
+* installed puppet on Temple
+
+
+
+
+
 
 <a name="multi-node-vms"></a>
 ## Multi-Node Openstack,on VMs (with Puppet Master)
+NO LONGER BEING WORKED ON
 
 steps: 
 
