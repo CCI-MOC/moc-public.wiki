@@ -17,7 +17,7 @@ Fully automated deployment
 
 __Todo/Explore:__
 
-* PXE
+* automate PXE
 * two puppet masters
 * how do we change the software configurations of a running cloud
 * how do we change the hardware configurations of a running cloud
