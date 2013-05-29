@@ -18,3 +18,4 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 
 * [[Ubuntu PXE boot]] - how we set up nodes to be stateless and PXE booted with ro NFS root file system
 * [[Power Cycling]] - how to power cycle the servers
+* [[KVM How To] - some notes on using KVM
