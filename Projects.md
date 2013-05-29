@@ -4,7 +4,7 @@ Three main concurrent efforts:
 * application experiments for big data and life sciences
 
 
-### Mach-0
+### MOCPOC 1
 Trivial 2-3 node always up cloud for testing
 
 __Todo:__
@@ -12,7 +12,7 @@ __Todo:__
 * plan architecture (look here)
 * get running with puppet, single puppet master
 
-### Mach-1
+### MOCPOC 2
 Fully automated deployment
 
 __Todo/Explore:__
