@@ -22,4 +22,3 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[Power Cycling]] - how to power cycle the servers
 * [[KVM How To]] - some notes on using KVM
 * [[MOCPOC: Puppet Openstack Install]] - how we configured Puppet to configure OpenStack.
-* [[PXE tftp dhcp server setup]]
