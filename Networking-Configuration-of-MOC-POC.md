@@ -28,6 +28,9 @@
      - private [eth1:1](for accessing compute node bios): 10.0.0.251
      - public [eth0]:  128.197.44.202
 
+   - moc-gateway
+     - private 192.168.3.250
+
  - All compute nodes: 
    - eth0 is connected to the private network and the IP assigned from the moc-dhcp DHPC server.
    - moc-dhcp gives private address in range 192.168.3.1-31
