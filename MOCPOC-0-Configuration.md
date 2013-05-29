@@ -4,6 +4,7 @@ __Deathstar__: 1 desktop with 32 GB memory, 2 nics, public and private network. 
 * _moc-dhcp_: PXE server, see [[Ubuntu PXE boot image]] and [[PXE-tftp-dhcp-server-setup]]
 * _moc-nova_: Puppet master and Openstack Control Node (with all services other than nova-compute)
 * _moc-nfs_: NFS file server
+* _moc-gateway_: gateway for NAT'ed compute nodes
 
 __Compute Nodes__: 6 Optiplex desktops with 4 GB ram each, 2 nics, private network. Will run only Openstack compute. 
 
