@@ -2,7 +2,7 @@
 
 * automate configuration of PXE? without BCCD. Expand documentation here: [[Ubuntu PXE boot]]
 * use nova-networking single host flat DHCP server, puppet install openstack on some nodes
-  * set up a puppet master node on nova-network VM on (Deathstar)[[Death Star VM configuration]]! use tutorial: https://github.com/stackforge/puppet-openstack and document [[MOCPOC:-Puppet-Openstack-Install]]
+  * set up a puppet master node on nova-network VM on [Deathstar](Death Star VM configuration)! use tutorial: https://github.com/stackforge/puppet-openstack and document [here](MOCPOC:-Puppet-Openstack-Install)
 * Get bios unlocked on Luey (need to get from Paul)
 
 ## Done
