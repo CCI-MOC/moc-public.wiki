@@ -9,3 +9,6 @@ These three machines are all clones of ubuntu-base, and I recommend that any fut
 
 There is one more VM, moc-test-machine.  It's set up to PXE boot, to check that our boot VMs are in a sane state.
 
+__USING VIRTMANAGER__
+
+Can access or start machines on Deathstar through File>Add Connection
