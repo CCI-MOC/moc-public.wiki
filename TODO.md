@@ -15,5 +15,4 @@
 ## Longer term
 * figure out how we are going to configure stateless servers so we don't blow up ramdisk... huge install through puppet
 * scalable model for PXE, bittorrent...?
-* monitoring open stack deployment
-
+* monitoring open stack deployment, a good place to start is here: http://docs.openstack.org/folsom/openstack-ops/content/logging_monitoring.html
