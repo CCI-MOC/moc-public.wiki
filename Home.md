@@ -12,10 +12,13 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) configuration pages.
 
 * [[Death-Star-VM-configuration]] - how VMs on front end deathstar server are configured
-* 
+* [[Networking Configuration of MOC POC]] - Primarily, the IP space of the MOCPOC (public, private and management)
 
 ### How things work
 
-* [[Ubuntu PXE boot]] - how we set up nodes to be stateless and PXE booted with ro NFS root file system
+* [[Ubuntu PXE boot image]] - how to create an Ubuntu Image to PXE boot from
+* [[PXE tftp dhcp server setup]] - how we set up nodes to be stateless and PXE booted with root NFS root file system
 * [[Power Cycling]] - how to power cycle the servers
-* [[KVM How To] - some notes on using KVM
+* [[KVM How To]] - some notes on using KVM
+* [[MOCPOC: Puppet Openstack Install]] - how we configured Puppet to configure OpenStack.
+* [[PXE tftp dhcp server setup]]
