@@ -31,6 +31,9 @@
    - moc-gateway
      - private 192.168.3.250
 
+   - moc-puppeteer
+     - private 192.168.3.71
+
  - All compute nodes: 
    - eth0 is connected to the private network and the IP assigned from the moc-dhcp DHPC server.
    - moc-dhcp gives private address in range 192.168.3.1-31
