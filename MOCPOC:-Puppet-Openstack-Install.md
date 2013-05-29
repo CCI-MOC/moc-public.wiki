@@ -13,6 +13,7 @@ To get the most recent release of Puppet for Ubuntu Precise, do not use apt-get 
     $ wget http://apt.puppetlabs.com/puppetlabs-release-precise.deb
     $ sudo dpkg -i puppetlabs-release-precise.deb
     $ sudo apt-get update
+    $ apt-get install puppet
 
 ### Openstack Module
 Install the most recent release (1.1.0) from the forge:
