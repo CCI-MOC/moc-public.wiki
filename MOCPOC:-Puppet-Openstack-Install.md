@@ -102,7 +102,7 @@ Notes/Todos:
 
 * Similarly ensure that /etc/hosts on the master includes
 
-    127.0.1.1      moc-puppet-client.bu.edu        moc-puppet-client
+    127.0.1.1      moc-puppet-master
 
 ### Steps done
 * configured cinder-volumes volume group on moc-nova
