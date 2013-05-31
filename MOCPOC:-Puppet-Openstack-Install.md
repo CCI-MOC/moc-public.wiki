@@ -91,8 +91,18 @@ Notes/Todos:
 * Puppet Master will run on Deathstar in the moc-nova VM (see: [[Networking Configuration of MOC POC]])
 * Puppet Slave is in the PXE booted cluster, using Temple with ip address 192.168.3.11, nat'ed through Deathstar to outside world
 
-### Puppet Slave
-* will eventually be booted with openstack, for now, individually download openstack
+### Installing puppet master and connecting to client
+* Follow the  Installing Puppet instructions in this wiki
+* Follow the Install Puppet instructions in https://github.com/stackforge/puppet-openstack 
+* When editing /etc/puppet/puppet.conf on the client, change <CONTROLLER_HOSTNAME> to moc-puppet-master.bu.edu or whatever else the puppet master is called
+* Ensure that /etc/hosts on the client includes 127.0.1.1 moc-puppet-client and a line with the ip and alias for moc-puppet-master.bu.edu and moc-puppet-master:
+
+    127.0.1.1       moc-puppet-client
+    192.168.3.74	moc-puppet-master.bu.edu	moc-puppet-master
+
+* Similarly ensure that /etc/hosts on the master includes
+
+    127.0.1.1      moc-puppet-client.bu.edu        moc-puppet-client
 
 ### Steps done
 * configured cinder-volumes volume group on moc-nova
