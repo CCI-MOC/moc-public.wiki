@@ -20,6 +20,9 @@
    - moc-dhcp
      - private 192.168.3.253
 
+   - moc-dns
+     - private 192.168.3.248
+
    - moc-nfs
      - private 192.168.3.252
 
