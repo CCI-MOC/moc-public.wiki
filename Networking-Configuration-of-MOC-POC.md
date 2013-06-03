@@ -38,4 +38,9 @@
    - eth0 is connected to the private network and the IP assigned from the moc-dhcp DHPC server.
    - moc-dhcp gives private address in range 192.168.3.1-31
 
+   - moc-puppet-master
+     - private: 192.168.3.249
+     - public: 128.197.44.202
 
+   - moc-puppet-client
+     - private: 192.168.3.80
