@@ -18,10 +18,18 @@ Install and run the Puppet Master, configure to run on startup:
     $ /etc/init.d/puppetmaster start
     $ puppet resource service puppetmaster ensure=running enable=true
 
+Install rake and git on the master:
+
+    $ yum install -y rake git
+
 Install puppet in the client:
 
     $ sed -i 's/enabled=1/enabled=0/g' /etc/yum.repos.d/puppetlabs.repo
     $ yum install -y puppet --enablerepo=puppetlabs*
+
+On the puppet master open port 8140 for signing certs:
+
+    $ iptables -I INPUT -s <CLIENT-IP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
 GOTO Installing puppet master and connecting to client, skipping the initial installation instructions
 
