@@ -22,4 +22,5 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[PXE tftp dhcp server setup]] - how we set up nodes to be stateless and PXE booted with root NFS root file system
 * [[Power Cycling]] - how to power cycle the servers
 * [[KVM How To]] - some notes on using KVM
-* [[MOCPOC: Puppet Openstack Install]] - how we configured Puppet to configure OpenStack.
+* [[MOCPOC: Puppet Openstack Install (on Ubuntu)]] - how we configured Puppet to configure OpenStack, before transitioning to CentOS.
+* [[MOCPOC: Puppet Openstack Install (on Centos)]] - using Packstack to install Openstack on CentOS
