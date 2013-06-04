@@ -7,31 +7,6 @@ This wiki page documents the process of setting up OpenStack using Puppet Lab's 
 
 <a name="start"></a>
 ## Start
-### Installing Puppet on centos 6.4
-Add the puppet labs repo on master and client
-
-    $ rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
-
-Install and run the Puppet Master, configure to run on startup:
-
-    $ yum install -y puppet-server
-    $ /etc/init.d/puppetmaster start
-    $ puppet resource service puppetmaster ensure=running enable=true
-
-Install rake and git on the master:
-
-    $ yum install -y rake git
-
-Install puppet in the client:
-
-    $ sed -i 's/enabled=1/enabled=0/g' /etc/yum.repos.d/puppetlabs.repo
-    $ yum install -y puppet --enablerepo=puppetlabs*
-
-On the puppet master open port 8140 for signing certs:
-
-    $ iptables -I INPUT -s <CLIENT-IP> -m tcp -p tcp --dport 8140 -j ACCEPT
-
-GOTO Installing puppet master and connecting to client, skipping the initial installation instructions
 
 ### Installing Puppet on Ubuntu (maybe don't even works tho)
 To get the most recent release of Puppet for Ubuntu Precise, do not use apt-get install. Instead, download straight from the Puppet repository:
