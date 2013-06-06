@@ -1,7 +1,4 @@
-## Controller+Compute, single machine, on hardware (GEORGE et al)
-
-
-## Controller on VM, Compute on PXE booted ramdisk hardware. (VAL+ANDREW)
+### Controller on VM, Compute on PXE booted ramdisk hardware. (VAL+ANDREW)
 
 ### Did
 Created a VM with public and private nic to be the controller node. 
