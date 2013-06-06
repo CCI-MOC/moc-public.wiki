@@ -26,6 +26,9 @@
    - moc-nfs
      - private 192.168.3.252
 
+   - moc-ntp
+     - private 192.168.3.249
+
    - moc-nova
      - private [eth1]: 192.168.3.251
      - private [eth1:1](for accessing compute node bios): 10.0.0.251
