@@ -31,15 +31,17 @@ When running packstack with the edit answer file, and we ran into!
 
 ### Problems!
 
-1. First notable problem: packstack stalled in state `Testing if puppet apply is finished : 192.168.3.3_quantum.pp` for >12 hours.
+1. Horizon did not work immediately after making new project. Continues to have error "unable to retrieve quota information". This is fixed by logging out and logging back in.
 
-2. after `crtl-c`-ing the install, we got the message _Kernel package with netns support has been installed on host 192.168.3.89. Please note that with this action you are loosing Red Hat support for this host. Because of the kernel update host mentioned above requires reboot._
+2. First notable problem: packstack stalled in state `Testing if puppet apply is finished : 192.168.3.3_quantum.pp` for >12 hours.
+
+3. after `crtl-c`-ing the install, we got the message _Kernel package with netns support has been installed on host 192.168.3.89. Please note that with this action you are loosing Red Hat support for this host. Because of the kernel update host mentioned above requires reboot._
  * BUT! we cannot reboot the BORG machines 
 
-3. the BORG machine wrote _Message from syslogd@moc-compute-03 at Jun  6 13:15:28 ...
+4. the BORG machine wrote _Message from syslogd@moc-compute-03 at Jun  6 13:15:28 ...
  kernel:journal commit I/O error_ to stdout at the time of the second packstack run.
 
-3. We noticed the time is wrong on our compute machine
+5. We noticed the time is wrong on our compute machine
  * __FIXED__: reboot with ntp on of the BORG
  * this particular solution had not effect on the part (1) or part (2) above.
 
@@ -48,13 +50,23 @@ How to:
 
 1. get repos and yum install openstack-packstack (here: http://openstack.redhat.com/Quickstart)
 2. run `packstack --gen-answer-file=~/answers.cfg`
-3. edit answer file. See the git hub
+3. edit answer file. See the ans.txt file save in the github (all passwords set to "GEN")"[[https://github.com/CCI-MOC/moc-public/blob/master/packstack/ans.txt]]
 
-Learned:
+Problems:
 
-* multihost is left to default setting in nova.conf (multi_host=false). THIS IS PERFECT, as out BORG nodes only have 1 NIC
-* packstack wrote: _Time synchronization installation was skipped. Please note that unsynchronized time on server instances might be problem for some OpenStack components._
+When using a BORG machine, we had to manually start libvirt and messagebus and openstack-nova compute. We then get this error printed to stdout: _Message from syslogd@moc-compute-03 at Jun  6 13:15:28 ...kernel:journal commit I/O error_ 
+
+Problem with squash nfs?
+
+#### Now trying physical machine for compute, instead of BORG!
 
 
 
-Horizon did not work. Rebooted the controller VM. Continues to have error "unable to retrieve quota information". This is fixed by logging out and logging back in.
+##### Notes on NOT using quantum:
+
+* Default nova network settings: FlatDHCP server with multi_host=false (the default setting of multi_host -- variable not set in /etc/nova/nova.conf). THIS IS PERFECT, as out BORG nodes only have 1 NIC
+
+
+
+
+
