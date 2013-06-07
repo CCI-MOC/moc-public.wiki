@@ -45,22 +45,22 @@ When running packstack with the edit answer file, and we ran into!
  * __FIXED__: reboot with ntp on of the BORG
  * this particular solution had not effect on the part (1) or part (2) above.
 
-#### Now trying, packstack w/out Quantum!
+### Now trying, packstack w/out Quantum!
 How to:
 
 1. get repos and yum install openstack-packstack (here: http://openstack.redhat.com/Quickstart)
 2. run `packstack --gen-answer-file=~/answers.cfg`
 3. edit answer file. See the ans.txt file save in the github (all passwords set to "GEN")"[[https://github.com/CCI-MOC/moc-public/blob/master/packstack/ans.txt]]
 
-Problems:
+#### Problems:
 
 When using a BORG machine, we had to manually start libvirt and messagebus and openstack-nova compute. We then get this error printed to stdout: _Message from syslogd@moc-compute-03 at Jun  6 13:15:28 ...kernel:journal commit I/O error_ 
 
 Problem with squash nfs?
 
-#### Now trying physical machine for compute, instead of BORG!
+### Now trying physical machine for compute, instead of BORG!
 
-
+After restating libvirt, messagebus and openstack-nova-compute, can boot machines!
 
 ##### Notes on NOT using quantum:
 
