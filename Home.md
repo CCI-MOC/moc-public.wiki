@@ -3,9 +3,10 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[Getting Started]]
 
 ### Project Pages
-
+* [[Status]]: Current status
 * [[TODO]]: Current, continually edited todo list.
 * [[Projects]]: Long term project page.
+* [[Related]]: Projects we should read up on
 
 ### MOC-POC
 
