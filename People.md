@@ -1,7 +1,7 @@
 ## Boston University
 
 * Orran Krieger okrieg@bu.edu, 617-901-5483 (cell)
-* Dan Kamalic kamalic.at.takethisout.bu.edu
+* Dan Kamalic kamalic@takethisout.bu.edu
 * Valerie Young vryoung@bu.edu
 * Ian Denhardt
 * George Silvis gsilvis@bu.edu
