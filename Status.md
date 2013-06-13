@@ -11,3 +11,5 @@ We then had to bring up the eth1 NICs manually on both machines
     ifconfig eth1 up promisc
 
 Everything works!!!!
+
+If you want to use floating IPs, you should use the nova command-line tool to set the.  (Use float-ip-bulk-list, floating-ip-bulk-delete, floating-ip-bulk-create.  The latter two take CIDR notation.)  Then remember that you must edit the security rule to allow incoming connections.  We allowed TCP on port 22 from 0.0.0.0/0:  SSH connections from anywhere on the internet.  This works!
