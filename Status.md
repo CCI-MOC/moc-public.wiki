@@ -1,4 +1,4 @@
-We are running a two-node openstack solution on moc-compute-01 and moc-compute-0B, the latter being a compute node.  Each machine has two NICs; eth0 is the public network (that is, the MOC network behind moc-nat), and eth1 is the private network.  The private network comprises a single ethernet cable between the two NICs.
+We are running a two-node openstack solution on moc-compute-01 and moc-compute-0B, the latter being a compute node.  Each machine has two NICs; eth0 is the public network (that is, the MOC network behind moc-gateway's NAT), and eth1 is the private network.  The private network comprises a single ethernet cable between the two NICs.
 
 We installed with packstack, with both quantum and cinder disabled.  eth1 was set as the private network both times, and eth0 as the public.
 
