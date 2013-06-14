@@ -9,4 +9,5 @@ Most communication will happen over #moc at server chat.freenode.net
 Fill out your information on [[People]]
 
 ### Mailing lists
-* developers that want to see everything (e.g., late in today) should join the mod-developers mailing list on google groups
+* technical discussions will be held on the moc-technical mailing list on google groups
+* the developers that want to see everything (e.g., late in today) should join the mod-developers mailing list on google groups
