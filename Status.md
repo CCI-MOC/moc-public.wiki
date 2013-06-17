@@ -1,14 +1,10 @@
 We are running a three-node openstack solution with controller moc-compute-01 and compute nodes moc-compute-05 and moc-compute-0B.  Each machine has two NICs; eth0 is the public network (that is, the MOC network behind moc-gateway's NAT), and eth1 is the private network.  The private network comprises three ethernet cables and a dumb switch.
 
-We installed with packstack, with both quantum and cinder disabled.  eth1 was set as the private network both times, and eth0 as the public.
+Networking has to be set up independently, to make sure the private network is set up correctly.  Do this as follows:
 
-After rebooting, you can optionally run the iptables udp checksum fix, but it looks unnecessary
+    IAN PUT SOME STUFF HERE
 
-    iptables -A POSTROUTING -t mangle -p udp --dport bootpc -j CHECKSUM --checksum-fill
-
-However, every time you boot, you must bring up the eth1 NICs manually on both machines
-
-    ifconfig eth1 up promisc
+We installed with packstack, with both quantum and cinder disabled.  The private network was set as eth1 and the public as eth0.
 
 Everything works!!!!
 
