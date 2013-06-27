@@ -1,6 +1,4 @@
-
-* Started with a purely Fuel Web install using parameters:
-  * 
+* Started with a purely Fuel Web install
 * This works inconsistently with not very helpful debug information
   * Specifically, we were getting timeouts on the machines which would disconnect and later reconnect
   * Our solution was to simply kill the environment, reboot the machines, and rerun
