@@ -27,3 +27,4 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[MOCPOC: Puppet Openstack Install (on Ubuntu)]] - how we configured Puppet to configure OpenStack, before transitioning to CentOS.
 * [[MOCPOC: Puppet Openstack Install (on Centos)]] - using Packstack to install Openstack on CentOS
 * [[Fuel Openstack Install (on Centos)]] - using Fuel to install Openstack on CentOS
+* [[VLAN settings on the switch]] - VLAN settings
