@@ -13,4 +13,4 @@ death-star can reach the management interface of the managed switch at 192.168.0
 
 death-star can reach the Intel management extensions of the Optiplexes (Optiplices?) at 10.0.0.1 through 10.0.0.12 .  It has a specific route in its routing table for each of these IP addresses.
 
-Again, the public network is NATted behind the moc-gateway VM on death-star.  If you DHCP on that network, you will get an address in 192.168.3.0/24 .  Currently, you will get an unpredictable address, which is annoying.  This is because the DHCP server looks at the MAC address of the client, which used to be the onboard ethernet and is now the PCI card.  So, the table is out of date.  This should be fixed at some point, but it will be rather painful.
+Again, the public network is NATted behind the moc-gateway VM on death-star.  If you DHCP on that network, you will get an address in 192.168.3.0/24 .  Currently, you will get an unpredictable address, which is annoying.  This is because the DHCP server looks at the MAC address of the client, which used to be the onboard ethernet and is now the PCI card.  So, the table is out of date.  This is being fixed right now, by Ian.
