@@ -45,20 +45,20 @@ This is	based on the above.
 
 We started with two kickstart-clean boxes: 8, 10.
 
-We added the puppetlabs rpm to both, and installed puppet-server on 8.  We
+As above, we added the puppetlabs rpm to both, and installed puppet-server on 8.  We
 then enabled puppet-server to start on boot, and started it.  Additionally
 installed git and rake on the master.
 
-We installed the client on 10, as in the instructions.
+We installed the client on 10, as above.
 
-We ensured that port 8140 is open.  We DID run the following iptables command
+We ensured that port 8140 is open, but DID have to run the following iptables command
 
     iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
-In /etc/hosts on both	machines added 127.0.1.1 as their respective hostnames
+In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames
 On the client we also added the	ip and hostname	of the master
 
-We edited /etc/puppet/puppet.conf on BOTH client and master.
+We edited /etc/puppet/puppet.conf on BOTH client and master, adding the following lines under the agent section:
 
     server=<puppet-master-hostname>
     report=true
@@ -70,19 +70,34 @@ On the client, we ran
 
     puppet agent --test --waitforcert 20
 
-to wait for 20 seconds.  Then on the master, we ran 'puppet cert list' to find the cert
-needing a signature, and then 
+to send a cert to the master and wait 20 seconds to pull a response.  Then on the master, we ran 'puppet cert list' to find the cert needing a signature, and signed it with
 
     puppet cert sign <hostname of client>
 
-The puppet master-client connection is now complete and	we're ready for	OpenStack.
+The puppet master-client connection is now complete and	we're ready for installation of OpenStack.
 
 
-We installed the puppetlabs/openstack module on the master.
+We stated by installing the puppetlabs/openstack module on the master.
 
-Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site.pp
+    puppet module install puppetlabs/openstack
+
+Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site.pp, (final version of this will be uploaded), and deployed the install using
+
+    puppet agent -t --certname <controller-hostname>
+    puppet agent -t --certname <compute-hostname>
 
 Errors we ran into and fixed:
-
-
+  - Running "puppet agent -t" on the master
+    - Error: Failed to apply catalog: getaddrinfo: Name or service not known
+    - Had to edit master's puppet.conf to include who the master is. This is fixed above
+  - Running "puppet agent -t --certname moc-node-8"
+    -Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Invalid parameter export_resources at /etc/puppet/manifests/site.pp:86 on node moc-node-8
+      - Apparently export_resources isn't a valid option? Current fix is to simply remove it
+      - Should look more into
+    - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Must pass secret_key to Class[Openstack::Controller] at /etc/puppet/manifests/site.pp:86 on node moc-node-8
+      - The default site.pp doesn't include passing secret_key in the controller, the included site.pp has this fixed
+      - Should look more into
+    - Error: Failed to apply catalog: Parameter name failed on Database_user[root@]: Invalid database user root@ at /etc/puppet/modules/mysql/manifests/server/account_security.pp:13
+      - Not solved yet
+  
 
