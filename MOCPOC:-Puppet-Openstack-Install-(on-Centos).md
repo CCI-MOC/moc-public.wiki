@@ -63,7 +63,8 @@ Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site
     - Error: Failed to apply catalog: getaddrinfo: Name or service not known
       - Had to edit master's puppet.conf to include who the master is. This is fixed above
     - Lots of cert errors: specifically master not seeing / responding to client cert request, but generate says that the client has an unsigned cert waiting
-      - Tried to sign all certs. Cleaned all certs. Removed "/var/lib/puppet/ssl/" on both master and client. Restarted puppetmaster service. Worked from there.
+      - This is just SSL problems, the solution is just destroy and remake all offending files
+      - Try to sign all certs. Clear all certs. Remove "/var/lib/puppet/ssl/" on both master and client. Restart puppetmaster service. Should work from there.
   - Running "puppet agent -t --certname moc-node-8" 
     - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Invalid parameter export_resources at /etc/puppet/manifests/site.pp:86 on node moc-node-8
       - Apparently export_resources isn't a valid option? Current fix is to simply remove it
