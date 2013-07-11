@@ -73,4 +73,5 @@ Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site
       - Not solved yet
     - Error: Could not request certificate: The certificate retrieved from the master does not match the agent's private key.
       - Not solved yet
-
+    - Lots of cert errors: specifically master not seeing / responding to client cert request, but generate says that the client has an unsigned cert waiting
+      - Tried to sign all certs. Cleaned all certs. Removed "/var/lib/puppet/ssl/" on both master and client. Restarted puppetmaster service. Worked from there.
