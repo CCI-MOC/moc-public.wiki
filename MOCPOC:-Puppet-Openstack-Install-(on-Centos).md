@@ -61,8 +61,7 @@ W ensured that port 8140 is open for signing certs, but still DID have to run th
 
     $ iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
-In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames
-On the client we also added the	ip and hostname	of the master
+In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames. On the client we also added the ip and hostname of the master
 
 We edited /etc/puppet/puppet.conf on BOTH client and master, adding the following lines under the agent section:
 
