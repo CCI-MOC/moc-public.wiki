@@ -14,6 +14,8 @@ Install rake and git on the master:
 
     $ yum install -y rake git
 
+XXX:  rake is not in the repo, and is not installed.  It has not yet been a problem, though
+
 Install puppet in the client:
 
     $ sed -i 's/enabled=1/enabled=0/g' /etc/yum.repos.d/puppetlabs.repo
