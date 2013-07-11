@@ -71,6 +71,7 @@ Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site
       - Should look more into
     - Error: Failed to apply catalog: Parameter name failed on Database_user[root@]: Invalid database user root@ at /etc/puppet/modules/mysql/manifests/server/account_security.pp:13
       - Not solved yet
+      - We have a perhaps partial workaround, which is to eliminate the two lines near the beginning of the file that contain {::fqdn}.  George suspects that this may be because we are not setting fqdn anywhere, and that perhaps we should be.
     - Error: Could not request certificate: The certificate retrieved from the master does not match the agent's private key.
       - Not solved yet
     - Lots of cert errors: specifically master not seeing / responding to client cert request, but generate says that the client has an unsigned cert waiting
