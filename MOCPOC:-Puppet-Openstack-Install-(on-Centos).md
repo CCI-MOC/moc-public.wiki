@@ -52,20 +52,25 @@ installed git and rake on the master.
 We installed the client on 10, as in the instructions.
 
 We ensured that port 8140 is open.  We DID run the following iptables command"
-  iptables -I INPUT -s <clientIP> -m tcp -p tcp	--dport	8140 -j ACCEPT
+
+    iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
 In /etc/hosts on both	machines added 127.0.1.1 as their respective hostnames
 On the client we also added the	ip and hostname	of the master
 
 We edited /etc/puppet/puppet.conf on BOTH client and master.
-  server=<puppet-master-hostname>
-  report=true
-  pluginsync=true
+
+    server=<puppet-master-hostname>
+    report=true
+    pluginsync=true
 
 Make sure /not/ to use a FQDN in /etc/hosts or /etc/puppet/puppet.conf
 
-On the client, we ran 'puppet agent --test --waitforcert 20', to wait for 20
-seconds.  Then on the master, we ran 'puppet cert list' to find the cert
+On the client, we ran
+
+    puppet agent --test --waitforcert 20'
+
+to wait for 20 seconds.  Then on the master, we ran 'puppet cert list' to find the cert
 needing a signature, and then 'puppet cert sign <hostname of client>'
 
 The puppet master-client connection is now complete and	we're ready for	OpenStack.
