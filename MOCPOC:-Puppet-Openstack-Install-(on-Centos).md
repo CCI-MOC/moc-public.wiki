@@ -91,7 +91,7 @@ Errors we ran into and fixed:
     - Error: Failed to apply catalog: getaddrinfo: Name or service not known
     - Had to edit master's puppet.conf to include who the master is. This is fixed above
   - Running "puppet agent -t --certname moc-node-8" 
-    -Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Invalid parameter export_resources at /etc/puppet/manifests/site.pp:86 on node moc-node-8
+    - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Invalid parameter export_resources at /etc/puppet/manifests/site.pp:86 on node moc-node-8
       - Apparently export_resources isn't a valid option? Current fix is to simply remove it
       - Should look more into
     - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Must pass secret_key to Class[Openstack::Controller] at /etc/puppet/manifests/site.pp:86 on node moc-node-8
