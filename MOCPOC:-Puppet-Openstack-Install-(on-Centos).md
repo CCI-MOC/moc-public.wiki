@@ -40,20 +40,26 @@ Similarly ensure that /etc/hosts on the master includes
 
 -----------
 
-
-This is	based on the above.
-
 We started with two kickstart-clean boxes: 8, 10.
 
-As above, we added the puppetlabs rpm to both, and installed puppet-server on 8.  We
-then enabled puppet-server to start on boot, and started it.  Additionally
-installed git and rake on the master.
+Add the puppet labs repo on master and client
 
-We installed the client on 10, as above.
+    $ rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
 
-We ensured that port 8140 is open, but DID have to run the following iptables command
+Install and run the Puppet Master, rake, and git. Run the Puppet Master, and configure it to run on startup:
 
-    iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
+    $ yum install -y puppet-server rake git
+    $ /etc/init.d/puppetmaster start
+    $ puppet resource service puppetmaster ensure=running enable=true
+
+Install puppet on the client:
+
+    $ sed -i 's/enabled=1/enabled=0/g' /etc/yum.repos.d/puppetlabs.repo
+    $ yum install -y puppet --enablerepo=puppetlabs*
+
+W ensured that port 8140 is open for signing certs, but still DID have to run the following iptables command
+
+    $ iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
 In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames
 On the client we also added the	ip and hostname	of the master
@@ -100,4 +106,3 @@ Errors we ran into and fixed:
     - Error: Failed to apply catalog: Parameter name failed on Database_user[root@]: Invalid database user root@ at /etc/puppet/modules/mysql/manifests/server/account_security.pp:13
       - Not solved yet
   
-
