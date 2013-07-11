@@ -3,7 +3,7 @@
 
 We started with two kickstart-clean boxes: 8, 10.
 
-Add the puppet labs repo on master and client
+Add the puppet labs, RDO, and EPEL repos on master and client, using the following command and two other similar ones.
 
     $ rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
 
