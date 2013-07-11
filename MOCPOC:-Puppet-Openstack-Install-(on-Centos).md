@@ -6,6 +6,8 @@ We started with two kickstart-clean boxes: 8, 10.
 Add the puppet labs, RDO, and EPEL repos on master and client, using the following command and two other similar ones.
 
     $ rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
+    $ yum install -y http://rdo.fedorapeople.org/openstack/openstack-grizzly/rdo-release-grizzly.rpm
+    $ rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
 
 Install and run the Puppet Master, rake, and git. Run the Puppet Master, and configure it to run on startup:
 
