@@ -8,7 +8,7 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[TODO]]: Current, continually edited todo list.
 * [[Projects]]: Long term project page.
 * [[Related]]: Projects we should read up on
-* MOC provisiong layer [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
+* Google document describing current thinking on shared provisioning layer is available [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
 
 ### MOC-POC
 
