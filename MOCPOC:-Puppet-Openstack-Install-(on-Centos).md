@@ -15,20 +15,21 @@ Install and run the Puppet Master, rake, and git. Run the Puppet Master, and con
     $ /etc/init.d/puppetmaster start
     $ puppet resource service puppetmaster ensure=running enable=true
 
-NOTE: this step does not correctly install rake. It is not in the repo and is not currently installed, however hasn't been a problem yet.
-
 Install puppet on the client:
 
-    $ sed -i 's/enabled=1/enabled=0/g' /etc/yum.repos.d/puppetlabs.repo
-    $ yum install -y puppet --enablerepo=puppetlabs*
+    $ yum install -y puppet
 
-We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs
+We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Here, clientIP is the IP of the puppet CLIENT;  run this on the puppet SERVER
 
     $ iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
-In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames. On the client we also added the ip and hostname of the master
+In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames. On the client we also added the ip and hostname of the master.  For example, on client moc-node-9 with server moc-node-11,
 
-We edited /etc/puppet/puppet.conf on BOTH client and master, adding the following lines to the agent section:
+    127.0.1.1    moc-node-9
+    192.168.3.9  moc-node-9
+    192.168.3.11 moc-node-11
+
+We edited /etc/puppet/puppet.conf on BOTH client and master, adding the following lines to the agent section, with puppet-master-hostname (for example) as moc-node-9.
 
     server=<puppet-master-hostname>
     report=true
