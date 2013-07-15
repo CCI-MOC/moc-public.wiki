@@ -82,5 +82,7 @@ Put your site manifest file at /etc/puppet/manifests/site.pp .  Ours is a highly
       - Not solved yet
       - We have a perhaps partial workaround, which is to eliminate the two lines near the beginning of the file that contain {::fqdn}.  George suspects that this may be because we are not setting fqdn anywhere, and that perhaps we should be.
   - After finishing the install, Horizon is broken.  This is due to SELinux preventing httpd from communicating with keystone.  Brute-force solution:
+
     setenforce 0
+
 Only do this if you want Adam to kill you.
