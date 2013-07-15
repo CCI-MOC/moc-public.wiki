@@ -19,7 +19,7 @@ Install puppet on the client:
 
     yum install -y puppet
 
-We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Run this on the puppet SERVER
+We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Run this on the puppet SERVER.  This command opens up the port more than is necessary, but it is the simplest thing which we have found to work consistently.
 
     iptables -I INPUT -m tcp -p tcp --dport 8140 -j ACCEPT
 
@@ -58,10 +58,9 @@ We stated by installing the puppetlabs/openstack module on the master.
 
     puppet module install puppetlabs/openstack
 
-Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site.pp. We edited this file to our system's configuration (final version of this will be uploaded), and deployed the install by running the following on the master:
+Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site.pp. We edited this file to our system's configuration (final version of this will be uploaded), and deployed the install by running on BOTH machines
 
-    puppet agent -t --certname <controller-hostname>
-    puppet agent -t --certname <compute-hostname>
+    puppet agent -t
 
 
 ### Errors we've encountered
