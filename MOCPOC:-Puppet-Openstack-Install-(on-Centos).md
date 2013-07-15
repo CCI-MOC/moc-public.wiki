@@ -19,17 +19,17 @@ Install puppet on the client:
 
     yum install -y puppet
 
-We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Run this on the puppet SERVER.  This command opens up the port more than is necessary, but it is the simplest thing which we have found to work consistently.
+Run the following iptables command on the SERVER to ensure that the port is open for signing certs. This command opens up the port more than is necessary, but it is the simplest thing which we have found to work consistently.
 
     iptables -I INPUT -m tcp -p tcp --dport 8140 -j ACCEPT
 
-In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames. On the client we also added the ip and hostname of the master.  For example, on client moc-node-9 with server moc-node-11,
+In /etc/hosts on both machines add 127.0.1.1 as their respective hostnames. On the client also add the IP and hostname of the master.  For example, on client moc-node-9 with server moc-node-11, add
 
     127.0.1.1    moc-node-9
     192.168.3.9  moc-node-9
     192.168.3.11 moc-node-11
 
-We edited /etc/puppet/puppet.conf on BOTH client and master, adding the following lines to the agent section, with puppet-master-hostname (for example) as moc-node-9.
+Add to /etc/puppet/puppet.conf (on BOTH client and master) the following lines to the agent section.  (For example, in our setup, puppet-master-hostname is moc-node-9.)
 
     server=<puppet-master-hostname>
     report=true
@@ -37,15 +37,15 @@ We edited /etc/puppet/puppet.conf on BOTH client and master, adding the followin
 
 Make sure /not/ to use a FQDN in /etc/hosts or /etc/puppet/puppet.conf
 
-On the client, we ran
+On the client, run
 
     puppet agent --test --waitforcert 20
 
-to send a cert to the master and wait 20 seconds to pull a response.  Then on the master, we ran
+to send a cert to the master and wait 20 seconds to pull a response.  Then on the master, run
 
     puppet cert list
 
-to find the cert needing a signature, and signed it with
+to find the cert needing a signature, and sign it with
 
     puppet cert sign <hostname of client>
 
@@ -54,11 +54,11 @@ The puppet master-client connection is now complete, and we're ready for install
 
 ### Installing Openstack
 
-We stated by installing the puppetlabs/openstack module on the master.
+Start by installing the puppetlabs/openstack module on the master.
 
     puppet module install puppetlabs/openstack
 
-Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site.pp. We edited this file to our system's configuration (final version of this will be uploaded), and deployed the install by running on BOTH machines
+Put your site manifest file at /etc/puppet/manifests/site.pp .  Ours is a highly edited version of /etc/puppet/modules/openstack/tests/site.pp, which will be added to the repo eventually.  Finally, deploy the install by running the following on BOTH machines.
 
     puppet agent -t
 
