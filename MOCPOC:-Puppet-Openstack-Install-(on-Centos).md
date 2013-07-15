@@ -19,9 +19,9 @@ Install puppet on the client:
 
     yum install -y puppet
 
-Run the following iptables command on the SERVER to ensure that the port is open for signing certs. This command opens up the port more than is necessary, but it is the simplest thing which we have found to work consistently.
+Run the following iptables command on the SERVER to ensure that the port is open for signing certs. This command is moronically excessive, but it is the only thing which we have found to work consistently.  It also prevents an annoying MySQL error during installation.
 
-    iptables -I INPUT -m tcp -p tcp --dport 8140 -j ACCEPT
+    iptables -I INPUT -m tcp -p tcp -j ACCEPT
 
 In /etc/hosts on both machines add 127.0.1.1 as their respective hostnames. On the client also add the IP and hostname of the master.  For example, on client moc-node-9 with server moc-node-11, add
 
