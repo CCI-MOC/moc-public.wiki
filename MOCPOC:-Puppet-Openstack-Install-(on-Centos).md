@@ -19,9 +19,9 @@ Install puppet on the client:
 
     yum install -y puppet
 
-We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Here, clientIP is the IP of the puppet CLIENT;  run this on the puppet SERVER
+We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Run this on the puppet SERVER
 
-    iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
+    iptables -I INPUT -m tcp -p tcp --dport 8140 -j ACCEPT
 
 In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames. On the client we also added the ip and hostname of the master.  For example, on client moc-node-9 with server moc-node-11,
 
@@ -41,11 +41,15 @@ On the client, we ran
 
     puppet agent --test --waitforcert 20
 
-to send a cert to the master and wait 20 seconds to pull a response.  Then on the master, we ran 'puppet cert list' to find the cert needing a signature, and signed it with
+to send a cert to the master and wait 20 seconds to pull a response.  Then on the master, we ran
+
+    puppet cert list
+
+to find the cert needing a signature, and signed it with
 
     puppet cert sign <hostname of client>
 
-The puppet master-client connection is now complete and	we're ready for installation of OpenStack.
+The puppet master-client connection is now complete, and we're ready for installation of OpenStack.
 
 
 ### Installing Openstack
