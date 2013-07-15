@@ -5,23 +5,23 @@ We started with two kickstart-clean boxes: 8, 10.
 
 Add the puppet labs, RDO, and EPEL repos on master and client, using the following command and two other similar ones.
 
-    $ rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
-    $ yum install -y http://rdo.fedorapeople.org/openstack/openstack-grizzly/rdo-release-grizzly.rpm
-    $ rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+    rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
+    yum install -y http://rdo.fedorapeople.org/openstack/openstack-grizzly/rdo-release-grizzly.rpm
+    rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
 
 Install and run the Puppet Master, rake, and git. Run the Puppet Master, and configure it to run on startup:
 
-    $ yum install -y puppet-server rake git
-    $ /etc/init.d/puppetmaster start
-    $ puppet resource service puppetmaster ensure=running enable=true
+    yum install -y puppet-server rake git
+    /etc/init.d/puppetmaster start
+    puppet resource service puppetmaster ensure=running enable=true
 
 Install puppet on the client:
 
-    $ yum install -y puppet
+    yum install -y puppet
 
 We ensured that port 8140, but still DID have to run the following iptables command to ensure the port was open for signing certs.  Here, clientIP is the IP of the puppet CLIENT;  run this on the puppet SERVER
 
-    $ iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
+    iptables -I INPUT -s <clientIP> -m tcp -p tcp --dport 8140 -j ACCEPT
 
 In /etc/hosts on both machines we added 127.0.1.1 as their respective hostnames. On the client we also added the ip and hostname of the master.  For example, on client moc-node-9 with server moc-node-11,
 
@@ -39,11 +39,11 @@ Make sure /not/ to use a FQDN in /etc/hosts or /etc/puppet/puppet.conf
 
 On the client, we ran
 
-    $ puppet agent --test --waitforcert 20
+    puppet agent --test --waitforcert 20
 
 to send a cert to the master and wait 20 seconds to pull a response.  Then on the master, we ran 'puppet cert list' to find the cert needing a signature, and signed it with
 
-    $ puppet cert sign <hostname of client>
+    puppet cert sign <hostname of client>
 
 The puppet master-client connection is now complete and	we're ready for installation of OpenStack.
 
@@ -52,12 +52,12 @@ The puppet master-client connection is now complete and	we're ready for installa
 
 We stated by installing the puppetlabs/openstack module on the master.
 
-    $ puppet module install puppetlabs/openstack
+    puppet module install puppetlabs/openstack
 
 Copied /etc/puppet/modules/openstack/tests/site.pp to /etc/puppet/manifests/site.pp. We edited this file to our system's configuration (final version of this will be uploaded), and deployed the install by running the following on the master:
 
-    $ puppet agent -t --certname <controller-hostname>
-    $ puppet agent -t --certname <compute-hostname>
+    puppet agent -t --certname <controller-hostname>
+    puppet agent -t --certname <compute-hostname>
 
 
 ### Errors we've encountered
