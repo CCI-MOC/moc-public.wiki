@@ -23,19 +23,19 @@ Run the following iptables command on the SERVER to ensure that the port is open
 
     iptables -I INPUT -m tcp -p tcp -j ACCEPT
 
-In /etc/hosts on both machines add 127.0.1.1 as their respective hostnames. On the client also add the IP and hostname of the master.  For example, on client moc-node-9 with server moc-node-11, add
+In `/etc/hosts` on both machines add `127.0.1.1` as their respective hostnames. On the client also add the IP and hostname of the master.  For example, on client moc-node-9 with server moc-node-11, add
 
     127.0.1.1    moc-node-9
     192.168.3.9  moc-node-9
     192.168.3.11 moc-node-11
 
-Add to /etc/puppet/puppet.conf (on BOTH client and master) the following lines to the agent section.  (For example, in our setup, puppet-master-hostname is moc-node-9.)
+Add to `/etc/puppet/puppet.conf` (on BOTH client and master) the following lines to the agent section.  (For example, in our setup, puppet-master-hostname is moc-node-9.)
 
     server=<puppet-master-hostname>
     report=true
     pluginsync=true
 
-Make sure /not/ to use a FQDN in /etc/hosts or /etc/puppet/puppet.conf.  It would be better to use FQDNs, to avoid a problem later that has a truly terrible solution, but we haven't yet found a nice setup that uses them.
+Make sure NOT to use a FQDN in `/etc/hosts` or `/etc/puppet/puppet.conf`.  It would be better to use FQDNs, to avoid a problem later that has a truly terrible solution, but we haven't yet found a nice setup that uses them.
 
 On the client, run
 
@@ -54,7 +54,7 @@ The puppet master-client connection is now complete, and we're ready for install
 
 ### Installing Openstack
 
-Start by installing the puppetlabs/openstack module on the master.
+Start by installing the `puppetlabs/openstack` module on the master.
 
     puppet module install puppetlabs/openstack
 
