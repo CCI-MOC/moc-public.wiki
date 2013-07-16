@@ -1,9 +1,9 @@
 ## Start
 ### Installing Puppet on centos 6.4
 
-We started with two kickstart-clean boxes: 8, 10.
+(For illustrative purposes, we started with two kickstart-clean boxes: 8, 10.)
 
-Add the puppet labs, RDO, and EPEL repos on master and client, using the following command and two other similar ones.
+Add the puppet labs, RDO, and EPEL repos on master and client, using the following commands.
 
     rpm -ivh http://yum.puppetlabs.com/el/6/products/i386/puppetlabs-release-6-6.noarch.rpm
     yum install -y http://rdo.fedorapeople.org/openstack/openstack-grizzly/rdo-release-grizzly.rpm
@@ -35,7 +35,7 @@ Add to /etc/puppet/puppet.conf (on BOTH client and master) the following lines t
     report=true
     pluginsync=true
 
-Make sure /not/ to use a FQDN in /etc/hosts or /etc/puppet/puppet.conf
+Make sure /not/ to use a FQDN in /etc/hosts or /etc/puppet/puppet.conf.  It would be better to use FQDNs, to avoid a problem later that has a truly terrible solution, but we haven't yet found a nice setup that uses them.
 
 On the client, run
 
@@ -58,27 +58,27 @@ Start by installing the puppetlabs/openstack module on the master.
 
     puppet module install puppetlabs/openstack
 
-Put your site manifest file at /etc/puppet/manifests/site.pp .  Ours is a highly edited version of /etc/puppet/modules/openstack/tests/site.pp, which will be added to the repo eventually.  Finally, deploy the install by running the following on BOTH machines.
+Put your site manifest file at `/etc/puppet/manifests/site.pp` .  Ours is a highly edited version of `/etc/puppet/modules/openstack/tests/site.pp`, which is in the repo as `site.pp`.  Finally, deploy the install by running the following on BOTH machines.
 
     puppet agent -t
 
 
 ### Errors we've encountered
 
-  - Running "puppet agent -t" on the master or client
+  - Running `puppet agent -t` on the master or client
     - Error: Failed to apply catalog: getaddrinfo: Name or service not known
-      - Had to edit master's puppet.conf to include who the master is. This is fixed above
+      - Had to edit master's `puppet.conf` to include who the master is. This is fixed above
     - Lots of cert errors: specifically master not seeing / responding to client cert request, but generate says that the client has an unsigned cert waiting
       - This is just SSL problems, the solution is just destroy and remake all offending files
-      - Try to sign all certs. Clear all certs. Remove "/var/lib/puppet/ssl/" on both master and client. Restart puppetmaster service. Should work from there.
-  - Running "puppet agent -t --certname moc-node-8" 
-    - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Invalid parameter export_resources at /etc/puppet/manifests/site.pp:86 on node moc-node-8
-      - Apparently export_resources isn't a valid option? Current fix is to simply remove it
+      - Try to sign all certs. Clear all certs. Remove `/var/lib/puppet/ssl/` on both master and client. Restart puppetmaster service. Should work from there.
+  - Running `puppet agent -t --certname moc-node-8"`
+    - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Invalid parameter export_resources at `/etc/puppet/manifests/site.pp:86` on node moc-node-8
+      - Apparently `export_resources` isn't a valid option? Current fix is to simply remove it
       - Should look more into
-    - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Must pass secret_key to Class[Openstack::Controller] at /etc/puppet/manifests/site.pp:86 on node moc-node-8
-      - The default site.pp doesn't include passing secret_key in the controller, the included site.pp has this fixed
+    - Error: Could not retrieve catalog from remote server: Error 400 on SERVER: Must pass `secret_key` to `Class[Openstack::Controller]` at `/etc/puppet/manifests/site.pp:86` on node moc-node-8
+      - The default site.pp doesn't include passing `secret_key` in the controller, the included `site.pp` has this fixed
       - Should look more into
     - Error: Failed to apply catalog: Parameter name failed on Database_user[root@]: Invalid database user root@ at /etc/puppet/modules/mysql/manifests/server/account_security.pp:13
       - Not solved yet
-      - We have a perhaps partial workaround, which is to eliminate the two lines near the beginning of the file that contain {::fqdn}.  George suspects that this may be because we are not setting fqdn anywhere, and that perhaps we should be.
-  - After finishing the install, Horizon is broken.  This is due to SELinux preventing httpd from communicating with keystone.  Brute-force solution: setenforce 0.  Only do this if you want Adam to kill you.
+      - We have a perhaps partial workaround, which is to eliminate the two lines near the beginning of the file that contain `{::fqdn}`.  George suspects that this may be because we are not setting fqdn anywhere, and that perhaps we should be.
+  - After finishing the install, Horizon is broken.  This is due to SELinux preventing httpd from communicating with keystone.  Brute-force solution: `setenforce 0`.  Only do this if you want Adam to kill you.
