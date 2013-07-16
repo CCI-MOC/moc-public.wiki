@@ -26,6 +26,7 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[PXE tftp dhcp server setup]] - how we set up nodes to be stateless and PXE booted with root NFS root file system
 * [[Power Cycling]] - how to power cycle the servers
 * [[VLAN settings on the switch]] - VLAN settings
+* [[Vlan Head Nodes]] - Vlan head node configuration.
 
 ### Openstack
 
