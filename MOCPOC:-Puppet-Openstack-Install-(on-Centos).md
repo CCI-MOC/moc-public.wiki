@@ -23,19 +23,19 @@ Run the following iptables command on the SERVER to ensure that the port is open
 
     iptables -I INPUT -m tcp -p tcp -j ACCEPT
 
-In `/etc/hosts` on both machines add `127.0.1.1` as their respective hostnames. On the client also add the IP and hostname of the master.  For example, on client moc-node-9 with server moc-node-11, add
+In `/etc/hosts` on both machines add `127.0.1.1` as their respective hostnames. On the client also add the IP and hostname of the master.  For example, on client moc-node-9 with server moc-node-11, under domain name `moc.bu.edu`, add
 
-    127.0.1.1    moc-node-9
-    192.168.3.9  moc-node-9
-    192.168.3.11 moc-node-11
+    127.0.1.1    moc-node-9.moc.bu.edu
+    192.168.3.9  moc-node-9.moc.bu.edu
+    192.168.3.11 moc-node-11.moc.bu.edu
 
-Add to `/etc/puppet/puppet.conf` (on BOTH client and master) the following lines to the agent section.  (For example, in our setup, puppet-master-hostname is moc-node-9.)
+Add to `/etc/puppet/puppet.conf` (on BOTH client and master) the following lines to the agent section.  (For example, in our setup, `puppet-master-hostname` is `moc-node-9.moc.bu.edu`.)
 
     server=<puppet-master-hostname>
     report=true
     pluginsync=true
 
-Make sure NOT to use a FQDN in `/etc/hosts` or `/etc/puppet/puppet.conf`.  It would be better to use FQDNs, to avoid a problem later that has a truly terrible solution, but we haven't yet found a nice setup that uses them.
+Make sure to use FQDNs in `/etc/hosts` and `/etc/puppet/puppet.conf`.  Furthermore, make sure that your DHCP server or static network configuration sets both the domain name and the domain name to search correctly.
 
 On the client, run
 
@@ -79,6 +79,6 @@ Put your site manifest file at `/etc/puppet/manifests/site.pp` .  Ours is a high
       - The default site.pp doesn't include passing `secret_key` in the controller, the included `site.pp` has this fixed
       - Should look more into
     - Error: Failed to apply catalog: Parameter name failed on Database_user[root@]: Invalid database user root@ at /etc/puppet/modules/mysql/manifests/server/account_security.pp:13
-      - Not solved yet
       - We have a perhaps partial workaround, which is to eliminate the two lines near the beginning of the file that contain `{::fqdn}`.  George suspects that this may be because we are not setting fqdn anywhere, and that perhaps we should be.
+      - This is now fully solved, and integrated into the text.
   - After finishing the install, Horizon is broken.  This is due to SELinux preventing httpd from communicating with keystone.  Brute-force solution: `setenforce 0`.  Only do this if you want Adam to kill you.
