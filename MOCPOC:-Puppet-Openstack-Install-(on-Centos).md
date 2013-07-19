@@ -87,7 +87,8 @@ Put your site manifest file at `/etc/puppet/manifests/site.pp` .  Ours is a high
 
   - The floating IP range is incorrect.
      - It should be able to be a range of IPs in a larger subnet:  ideally something like 192.168.3.170-172.  The problem:  I don't know how to make it not be a CIDR, and I don't understand how it's being set.  The given CIDR eventually ends up in `/etc/nova/nova.conf` as the option `floating_range`.  But this option does not exist, according to the Grizzly documentation at http://docs.openstack.org/grizzly/openstack-compute/admin/content/list-of-compute-config-options.html .  Interestingly, the corresponding `fixed_range` is deprecated, and I'm not sure what's supposed to replace its functionality yet.
-     - Because of this, access to VMs has not been tested.
+     - It turns out that this is no longer managed in `nova.conf`.  Instead, floating IP addresses can be added to a pool on the command line.  Therefore, our site.pp no longer tries to create any floating IP addresses.
+     - It is indeed possible to reach VMs, with these floating IP addresses.
   - Instance VNC consoles are broken:  error code 1006 while connecting.
 
 ### Future areas of improvement in configuration
