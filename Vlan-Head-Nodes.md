@@ -2,33 +2,32 @@ Here we describe how the default vlan head nodes are configured
 
 # virtual machine setup
 
-The Vm is given 2 nics, one attached to our public network (eth0), and
-one attached to the vlan for which it is responsible (eth1).
+The Vm is given 2 nics, one attached to our public network (eth1), and
+one attached to the vlan for which it is responsible (eth0).
 
 # OS
 
-We use centos 6.4. In addition to the base install, we need to add the
+We use ubuntu 12.04. In addition to the base install, we need to add the
 following packages:
 
- - dhcpd
- - tftp-server
- - syslinux-tftpboot
+ - isc-dhcp-server
+ - tftpd-hpa
+ - python-pkg-resources
+ - python-requests
+ - syslinux-common
 
-We only want the dhcp server listening on eth1, so modify
-`/etc/sysconfig/dhcpd` to look like:
+We only want the dhcp server listening on eth0, so modify
+`/etc/default/isc-dhcp-server` to contain:
 
-    DHCPDARGS=eth1
+    INTERFACES="eth0"
 
-The `syslinux-tftpboot` package installs the pxelinux bootloader in
-`/tftpboot`, but by default tftpd is configured to serve files from
-`/var/lib/tftpboot`. Therefor we should edit`/etc/xinet.d/tftp`,
-changing:
+copy these files from `/usr/lib/syslinux` to `/var/lib/tftpboot`:
 
-    server_args = -s /var/lib/tftpboot
-
-to:
-
-    server_args = -s /tftpboot
+ - `pxelinux.0`
+ - `menu.c32`
+ - `memdisk`
+ - `mboot.c32`
+ - `chain.c32`
 
 /etc/dhcp/dhcpd.conf looks like:
 
@@ -38,36 +37,48 @@ to:
     allow bootp;
     authoritative;
 
-    subnet 192.168.12.0 netmask 255.255.255.0 {
-        range 192.168.12.0 192.168.12.127;
-        option broadcast-address 192.168.12.255;
+    subnet 192.168.10.0 netmask 255.255.255.0 {
+        range 192.168.10.0 192.168.10.127;
+        option broadcast-address 192.168.10.255;
         filename "/pxelinux.0";
     }
 
-set up the services to start on boot:
+We need to make sure our network is set up correctly. `/etc/network/interfaces` might look like:
 
-    chkconfig dhcpd on
-    chkconfig --type xinetd tftp on
+    # This file describes the network interfaces available on your system
+    # and how to activate them. For more information, see interfaces(5).
+    
+    # The loopback network interface
+    auto lo
+    iface lo inet loopback
+    
+    # The private network interface - hosts
+    auto eth0
+    iface eth0 inet static
+        address 192.168.10.0
+        netmask 255.255.255.0
+    
+    # The private network interface - firmware
+    auto eth0:1
+    iface eth0:1 inet static
+        address 10.0.0.0
+        netmask 255.255.255.0
+    
+    # The public network interface
+    auto eth1
+    iface eth1 inet dhcp
 
-Note that the tftp server is launched via xinetd.
+eth0:1 is used for power-cycling machines.
 
-Before dhcpd will start, we need to configure eth1 so that it's on the
-specified subnet. Do this by edting
-`/etc/sysconfig/network-scripts/ifcfg-eth1` to include the following:
+start the dhcp server:
 
-    ONBOOT=yes
-    BOOTPROTO=none
-    BROADCAST=192.168.12.255
-    NETWORK=192.168.12.0
-    NETMASK=255.255.255.0
-    IPADDR=192.168.12.254
-    USERCTL=no
-
-Then, make sure all requisite serves are running:
-
-    service network restart
-    service dhcpd start
-    service xinetd start
+    service isc-dhcp-server start
 
 To actually boot something, you'll need to create a config file for
-pxelinux under `/tftpboot/pxelinux.cfg/`.
+pxelinux under `/tftpboot/pxelinux.cfg/`. The following will boot from the local disk:
+
+    default disk
+    label disk
+        LOCALBOOT 0
+    
+
