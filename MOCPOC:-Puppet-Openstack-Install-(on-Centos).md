@@ -82,6 +82,7 @@ Put your site manifest file at `/etc/puppet/manifests/site.pp` .  Ours is a high
       - We have a perhaps partial workaround, which is to eliminate the two lines near the beginning of the file that contain `{::fqdn}`.  George suspects that this may be because we are not setting fqdn anywhere, and that perhaps we should be.
       - This is now fully solved, and integrated into the text.
   - After finishing the install, Horizon is broken.  This is due to SELinux preventing httpd from communicating with keystone.  Brute-force solution: `setenforce 0`.  Only do this if you want Adam to kill you.
+  - If you get an error, that nova/rabbitmq.pp is looking for rabbitmq::server and it doesn't exist, it's because you're using too recent of a release of the puppetlabs/rabbitmq module.  v2.1.0 works and v3.0.0-rc1 and rc2 both do NOT work.
 
 ### Things that are currently mis-configured
 
