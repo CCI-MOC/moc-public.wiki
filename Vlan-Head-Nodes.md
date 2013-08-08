@@ -5,6 +5,21 @@ Here we describe how the default vlan head nodes are configured
 The Vm is given 2 nics, one attached to our public network (eth1), and
 one attached to the vlan for which it is responsible (eth0).
 
+We also add a filesystem device, mode should be 'mapped', source should be
+`/var/lib/headnode-config/${vlan_number}`, we're using `/etc/moc` as a target
+(note that this is just a tag; it doesn't place any constraints on where the vm
+actually mounts the filesystem), and we make the filesystem readonly
+
+Note that the directory in question *must* exist, or the vm will not start,
+giving an error message along the lines of 'Connection reset by peer'.
+
+Also, (on ubuntu) the apparmor profile for libvirt needs to be adjusted to provide read
+access to this directory. We did this by simply adding:
+
+    /var/lib/headnode-config/** r,
+
+To the end of `/etc/apparmor.d/abstractions/libvirt-qemu`.
+
 # OS
 
 We use ubuntu 12.04. In addition to the base install, we need to add the
@@ -81,4 +96,6 @@ pxelinux under `/tftpboot/pxelinux.cfg/`. The following will boot from the local
     label disk
         LOCALBOOT 0
     
+You can mount the virtio filesystem we set up via (e.g.):
 
+    mount -t 9p -o ro,trans=virtio /etc/moc /etc/moc
