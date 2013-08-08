@@ -55,13 +55,13 @@ We need to make sure our network is set up correctly. `/etc/network/interfaces` 
     # The private network interface - hosts
     auto eth0
     iface eth0 inet static
-        address 192.168.10.0
+        address 192.168.10.1
         netmask 255.255.255.0
     
     # The private network interface - firmware
     auto eth0:1
     iface eth0:1 inet static
-        address 10.0.0.0
+        address 10.0.0.254
         netmask 255.255.255.0
     
     # The public network interface
