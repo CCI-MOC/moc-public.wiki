@@ -8,18 +8,18 @@ This wiki page documents the process of setting up OpenStack using Puppet Lab's 
 <a name="start"></a>
 ## Start
 
-### Installing Puppet on Ubuntu (maybe don't even works tho)
-To get the most recent release of Puppet for Ubuntu Precise, do not use apt-get install. Instead, download straight from the Puppet repository:
+### Installing Puppet on Ubuntu
+The standard Ubuntu Precise repositories are too old, so enable the Puppetlabs repo, and then install Puppet.
 
-    $ wget http://apt.puppetlabs.com/puppetlabs-release-precise.deb
-    $ sudo dpkg -i puppetlabs-release-precise.deb
-    $ sudo apt-get update
-    $ apt-get install puppet
+    wget http://apt.puppetlabs.com/puppetlabs-release-precise.deb
+    sudo dpkg -i puppetlabs-release-precise.deb
+    sudo apt-get update
+    apt-get install puppet
 
 ### Openstack Module
 Install the most recent release (1.1.0) from the forge:
 
-    $ puppet module install puppetlabs-openstack
+    puppet module install puppetlabs-openstack
 
 <a name="single-node"></a>
 ## Single-Node OpenStack (a test install) 
