@@ -22,7 +22,7 @@ SPL is now done. The rest is managed by each head-node individually.
 
 While this isn't specifically relevant to SPL, it was too short to put in it's own file.
 
-After SPL restarts a VM to be a head-node, the VM has in /etc/rc.local to mount /etc/moc from death-star. This is the file containing the list of machines this head-node controls, it includes the mac address and management ip of each machine. It then runs (linky.py)[https://github.com/CCI-MOC/moc-public/blob/master/python-mocutils/scripts/linky.py]. Linky will first create the symbolic links for the PXE booting of machines, explained more in the next wiki on PXE booting, and the power cycles the machines it controls.
+After SPL restarts a VM to be a head-node, the VM has in /etc/rc.local to mount /etc/moc from death-star. This is the file containing the list of machines this head-node controls, it includes the mac address and management ip of each machine. It then runs [[linky.py|https://github.com/CCI-MOC/moc-public/blob/master/python-mocutils/scripts/linky.py]]. Linky will first create the symbolic links for the PXE booting of machines, explained more in the next wiki on PXE booting, and the power cycles the machines it controls.
 
 # Using SPL
 
