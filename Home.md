@@ -22,10 +22,8 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 
 * [[Ubuntu PXE boot image]] - how to create an Ubuntu Image to PXE boot from
 * [[PXE tftp dhcp server setup]] - how we set up nodes to be stateless and PXE booted with root NFS root file system
-* [[Power Cycling]] - how to power cycle the servers
 * [[VLAN settings on the switch]] - VLAN settings
 * [[Vlan Head Nodes]] - Vlan head node configuration.
-* [[Vlan Isolation]]
 
 ### Openstack
 
