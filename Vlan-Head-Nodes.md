@@ -108,6 +108,14 @@ The `noauto` option prevents the filesystem to be  mounted during the boot proce
 
 At the beginning of `/etc/rc.local` to achieve the same effect.
 
+To get the various scripts we need onto the headnode, we can do:
+
+    git clone git://github.com/CCI-MOC/moc-public
+    cd moc-public/python-mocutils
+    python setup.py build && sudo python setup.py install
+
+This includes things like power_cycle, linky.py, etc.
+
 # TODO:
 
 explain:
