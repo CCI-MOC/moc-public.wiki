@@ -108,4 +108,9 @@ The `noauto` option prevents the filesystem to be  mounted during the boot proce
 
 At the beginning of `/etc/rc.local` to achieve the same effect.
 
+# TODO:
 
+explain:
+ - http server config
+ - boot-default.py
+ - kickstarting centos
