@@ -30,6 +30,7 @@ following packages:
  - python-pkg-resources
  - python-requests
  - syslinux-common
+ - git
 
 We only want the dhcp server listening on eth0, so modify
 `/etc/default/isc-dhcp-server` to contain:
