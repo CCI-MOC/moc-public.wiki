@@ -12,6 +12,11 @@
 The values are as follows
 active(1), notInService(2), notReady(3), createAndGo(4), createAndWait(5), destroy(6)
 
+So, similarly
+
+    snmpset -v1 -cadmin 192.168.0.1 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.6.300 i 4
+
+will remove vlan 300.
 3.Add some untagPort to vlan
 
     snmpset -v1 -cadmin 192.168.0.1 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.4.300 s "1,3,5"
