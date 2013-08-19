@@ -1,52 +1,52 @@
-#### Owned Floating IP Range
-* 10.241.4.130-142
-* Gateway: 10.241.4.129
-* Mask: 255.255.255.240
-* No DHCP on this subnet
-* Route-able within BU only
+This page outlines the networking configuration of the MOC POC.
 
-#### Owned static ips
+# Overview
+
+The network consists of the following:
+
+ - A VM host called death-star, with 32 GiB of ram, 4 CPU cores, and 6 NICs.
+   - Hosts several VMs with important roles in the network, all named moc-*.
+ - One 16-port unmanaged switch
+ - One 16-port managed switch
+ - 12 inherited Dell Optiplex 760 workstations, with 4 GiB of RAM and 2 NICs each
+
+The unmanaged switch provides a "public," (but behind a NAT) network. We treat this as if it were on the public internet; The NAT's purpose is to ensure that we don't cause problems for other users of our BU subnet if we e.g. misconfigure a dhcp server. Machines on this network are in the 192.168.3.0/24 range, and we refer to this as "nat-public".
+
+The managed switch is used to isolate "tenants" in the network - each of which consists of a [[head node|Vlan Head Nodes]], and a subset of the dell workstations. It uses vlans for this purpose. port 16 is hooked in to death-star, and configured as trunking. (the relevant nic on death-star is vlan aware, and death-star is responsible for routing vlan traffic to the correct head node.)
+
+A few machines are connected directly to BU, and have globally routable ip addresses. These are "public" ip addresses.
+
+# Individual machine configurations.
+
+## Owned static ips
 * Name: moc-compute.bu.edu, Address: 128.197.44.203
 * Name: moc-control.bu.edu, Address: 128.197.44.202
 
-#### MOCPOC cluster IPs:
+## MOCPOC cluster IPs:
 
- - Deathstar ([[Death Star VM configuration]])
-   - private: 192.168.3.254
-   - private (for accessing compute node bios): 10.0.0.254
+ - death-star ([[Death Star VM configuration]])
+   - nat-public : 192.168.3.254
    - public: 128.197.44.203
 
- - VMs on Deathstar:
+ - VMs on death-star:
    - moc-dhcp
-     - private 192.168.3.253
+     - nat-public 192.168.3.253
+     - serves reserved ip addresses to each of the hardware nodes, along with a few virtual machines
+     - serves the range 192.168.3.64-127 to other machines.
 
    - moc-dns
-     - private 192.168.3.248
+     - nat-public 192.168.3.248
 
    - moc-nfs
-     - private 192.168.3.252
+     - nat-public 192.168.3.252
 
    - moc-ntp
-     - private 192.168.3.249
-
-   - moc-nova
-     - private [eth1]: 192.168.3.251
-     - private [eth1:1](for accessing compute node bios): 10.0.0.251
-     - public [eth0]:  128.197.44.202
+     - nat-public 192.168.3.249
 
    - moc-gateway
-     - private 192.168.3.250
-
-   - moc-puppeteer
-     - private 192.168.3.71
+     - nat-public 192.168.3.250
 
  - All compute nodes: 
-   - eth0 is connected to the private network and the IP assigned from the moc-dhcp DHPC server.
+   - eth0 is connected to the private network and the IP assigned from the moc-dhcp DHCP server.
    - moc-dhcp gives private address in range 192.168.3.1-31
 
-   - moc-puppet-master
-     - private: 192.168.3.249
-     - public: 128.197.44.202
-
-   - moc-puppet-client
-     - private: 192.168.3.80
