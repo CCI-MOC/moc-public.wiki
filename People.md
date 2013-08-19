@@ -3,7 +3,7 @@
 * Orran Krieger okrieg@bu.edu, 617-901-5483 (cell)
 * Dan Kamalic kamalic@takethisout.bu.edu
 * Valerie Young vryoung@bu.edu
-* Ian Denhardt
+* Ian Denhardt isd@bu.edu
 * George Silvis gsilvis@bu.edu
 * Andrew Mohn amohn9@bu.edu
 
