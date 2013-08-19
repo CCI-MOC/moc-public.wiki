@@ -98,7 +98,7 @@ You can mount the virtio filesystem we set up via (e.g.):
 
     mount -t 9p -o ro,trans=virtio /etc/moc /etc/moc
 
-We have the following in /etc/fstab
+We have the following in /etc/fstab:
 
     /etc/moc /etc/moc 9p noauto,ro,trans=virtio 0 0
 
