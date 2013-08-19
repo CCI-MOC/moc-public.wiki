@@ -18,6 +18,12 @@ Once the db is configured how desired, the deploy command parses the state of th
 
 SPL is now done. The rest is managed by each head-node individually.
 
+# Post SPL
+
+While this isn't specifically relevant to SPL, it was too short to put in it's own file.
+
+After SPL restarts a VM to be a head-node, the VM has in /etc/rc.local to mount /etc/moc from death-star. This is the file containing the list of machines this head-node controls, it includes the mac address and management ip of each machine. It then runs (linky.py)[https://github.com/CCI-MOC/moc-public/blob/master/python-mocutils/scripts/linky.py]. Linky will first create the symbolic links for the PXE booting of machines, explained more in the next wiki on PXE booting, and the power cycles the machines it controls.
+
 # Using SPL
 
 SPL is an interactive script. Run it passing the db location as an argument (if not it will prompt you for one, creating it if necessary). If a new db is created, it will ask you for the file containing a listing of machines in the pool, a list of initial vlans to create, and a file containing a listing of head-nodes. Each of these fields can be added to or pruned as necessary.
