@@ -52,7 +52,7 @@ copy these files from `/usr/lib/syslinux` to `/var/lib/tftpboot`:
     allow bootp;
     authoritative;
 
-    subnet 192.168.10.0 netmask 255.255.255.0 {
+    subnet 192.168.10.1 netmask 255.255.255.0 {
         range 192.168.10.0 192.168.10.127;
         option broadcast-address 192.168.10.255;
         filename "/pxelinux.0";
