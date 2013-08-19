@@ -1,8 +1,8 @@
 Here we describe What the SPL is and technical details
 
-# What it is / does
-
 Relevant files, including SPL, can be found [HERE](https://github.com/CCI-MOC/moc-public/tree/master/python-mocutils/scripts)
+
+# What it is / does
 
 SPL is a tool for the dynamic editing of your cloud. There is a database of which machines are in the pool, their availability, which vlans are currently on the switch, which head-nodes exist, and their availability. Any of these fields can be pruned as necessary.
 
