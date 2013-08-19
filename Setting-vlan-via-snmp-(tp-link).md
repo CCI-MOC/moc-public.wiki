@@ -3,7 +3,6 @@ Mibble is a great tool to parse MIB files.
  1. Add a new vlan id, for example 300
 
     snmpset -v1 -cadmin 192.168.0.1 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.1.300 i 300
-
 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.1 is the OID for portVlanId
 
  2. Set the new vlan id status as "createAndGo(4)",initially it is notReady, and won't allow you to add ports to it. 
