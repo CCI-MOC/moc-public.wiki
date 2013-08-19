@@ -19,3 +19,5 @@ active(1), notInService(2), notReady(3), createAndGo(4), createAndWait(5), destr
 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.4 is the OID for vlanUntagPortMemberAdd
 
 Now we have a new vlan 300 with port 1,3,5 good to go. 
+
+Note: Mibble is a tool to parse MIB files.
