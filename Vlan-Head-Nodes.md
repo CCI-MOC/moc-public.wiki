@@ -114,3 +114,4 @@ explain:
  - http server config
  - boot-default.py
  - kickstarting centos
+ - puppet
