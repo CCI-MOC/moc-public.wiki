@@ -14,7 +14,7 @@ active(1), notInService(2), notReady(3), createAndGo(4), createAndWait(5), destr
 
 So, similarly
 
-    snmpset -v1 -cadmin 192.168.0.1 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.6.300 i 4
+    snmpset -v1 -cadmin 192.168.0.1 1.3.6.1.4.1.11863.1.1.4.3.1.1.2.1.6.300 i 6
 
 will remove vlan 300.
 
