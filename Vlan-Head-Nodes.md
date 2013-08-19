@@ -60,20 +60,18 @@ copy these files from `/usr/lib/syslinux` to `/var/lib/tftpboot`:
 
 We need to make sure our network is set up correctly. `/etc/network/interfaces` might look like:
 
-    # This file describes the network interfaces available on your system
-    # and how to activate them. For more information, see interfaces(5).
-    
     # The loopback network interface
     auto lo
     iface lo inet loopback
     
-    # The private network interface - hosts
+    # Our ip address on the private network, shared with the workstations.
     auto eth0
     iface eth0 inet static
-        address 192.168.10.1
+        address 192.168.10.254
         netmask 255.255.255.0
     
-    # The private network interface - firmware
+    # This affords us an ip address on the workstations' management subnet.
+    # We need this for e.g. power cycling.
     auto eth0:1
     iface eth0:1 inet static
         address 10.0.0.254
@@ -83,19 +81,31 @@ We need to make sure our network is set up correctly. `/etc/network/interfaces` 
     auto eth1
     iface eth1 inet dhcp
 
-eth0:1 is used for power-cycling machines.
-
 start the dhcp server:
 
     service isc-dhcp-server start
 
 To actually boot something, you'll need to create a config file for
-pxelinux under `/tftpboot/pxelinux.cfg/`. The following will boot from the local disk:
+pxelinux under `/var/lib/tftpboot/pxelinux.cfg/`. The following will boot from the local disk:
 
     default disk
     label disk
         LOCALBOOT 0
+
+We use this as `/var/lib/tftpboot/pxelinux.cfg/default`, which is the config file for machines that don't have a more specific config provided.
     
 You can mount the virtio filesystem we set up via (e.g.):
 
     mount -t 9p -o ro,trans=virtio /etc/moc /etc/moc
+
+We have the following in /etc/fstab
+
+    /etc/moc /etc/moc 9p noauto,ro,trans=virtio 0 0
+
+The `noauto` option prevents the filesystem to be  mounted during the boot process. This is a workaround for an as yet unexplained issue where the filesystem will fail to mount during boot, but mounts fine once the machine is up. we put:
+
+    mount /etc/moc
+
+At the beginning of `/etc/rc.local` to achieve the same effect.
+
+
