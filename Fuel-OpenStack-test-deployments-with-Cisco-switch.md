@@ -3,9 +3,9 @@ Fuel Master is at 10.20.0.2, web interface at http://10.20.0.2:8000 .  This netw
 
 On the Fuel Web GUI, you can see how the HA Compact installation is set up:
 
-Home-->Environments-->HA Compact single-ethernet
-Network Settings tab
-Choose VLAN Manager
+* Home-->Environments-->HA Compact single-ethernet
+* Network Settings tab
+* Choose VLAN Manager
 
 Networks set up as follows:
 
