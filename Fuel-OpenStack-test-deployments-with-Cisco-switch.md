@@ -9,41 +9,41 @@ On the Fuel Web GUI, you can see how the HA Compact installation is set up:
 
 Networks set up as follows:
 
-public:
-192.168.3.129-150
+> public:
+> 192.168.3.129-150
+> vlan tag 100
+> nm 255.255.255.0
+> gw 192.168.3.250
+
+floating:
+192.168.3.151-200
 vlan tag 100
-nm 255.255.255.0
-gw 192.168.3.250
 
-`floating:`
-`192.168.3.151-200`
-`vlan tag 100`
+mgmt:
+172.18.0.0./24
+vlan tag 101
 
-`mgmt:`
-`172.18.0.0./24`
-`vlan tag 101`
+storage:
+172.16.0.0/24
+vlan tag 102
 
-`storage:`
-`172.16.0.0/24`
-`vlan tag 102`
-
-`vm networks (fixed):`
-`10.0.0.0/18`
-`networks 64`
-`size 256`
-`vlan id range start 103 end 166`
+vm networks (fixed):
+10.0.0.0/18
+networks 64
+size 256
+vlan id range start 103 end 166
 
 
 There is currently another HA Compact installation as well, using FlatDHCP Manager instead of VLAN manager.  I am about to blow it away, though, to work on a Neutron (formerly Quantum) deployment.  The FlatDHCP Manager settings were set up as follows:
 
-`Public: 192.168.3.2-64`
-`nm 255.255.255.0`
-`gw 192.168.3.250`
+Public: 192.168.3.2-64
+nm 255.255.255.0
+gw 192.168.3.250
 
-`Floating: 192.168.3.65-128`
-`Management: 172.19.0.0/24`
-`Storage: 172.19.1.0/24`
-`VM Networks (Fixed): 172.19.2.0/24`
+Floating: 192.168.3.65-128
+Management: 172.19.0.0/24
+Storage: 172.19.1.0/24
+VM Networks (Fixed): 172.19.2.0/24
 
 ...and no VLAN tagging checked for any of them.  On each individual machine's network setup in this deployment (cloud tab-->click bottom of machine box-->network configuration), public, floating, management, storage, and fixed networks are all dragged up to eth0, and eth4 is left solely for PXE.  The switch is set up separately with two completely distinct vlans that have no contact with each other (see switch config below.)  I should be able to use this same switch setup for Neutron networking, though Fuel still can't do that with the GUI, only the CLI. 
 
@@ -51,67 +51,60 @@ The Cisco switch is currently tethered directly to Will's workstation at 192.168
 
 All of the VLANs needed by the VM networks are set up here.  You can see them with "show vlan".  (Remember, Cisco IOS can use shorthand, so you'll see me writing a lot of it -- here, I just type "sh vlan".  To see the full expansions of things, use the "?" key).
 
-`Switch>sh vlan`
+Switch>sh vlan
 
-`VLAN Name                             Status    Ports`
-`---- -------------------------------- --------- -------------------------------`
-`1    default                          active    Gi1/0/7, Gi1/0/8, Gi1/0/9`
-`                                                Gi1/0/10, Gi1/0/11, Gi1/0/12`
-`                                                Gi1/0/27, Gi1/0/28`
-`2    PXE                              active    Gi1/0/1, Gi1/0/2, Gi1/0/6`
-`                                                Gi1/0/13, Gi1/0/14, Gi1/0/15`
-`                                                Gi1/0/16, Gi1/0/17`
-`3    HA                               active`
-`100  Public/Floating                  active    Gi1/0/18, Gi1/0/19, Gi1/0/20`
-`                                                Gi1/0/21, Gi1/0/22, Gi1/0/23`
-`                                                Gi1/0/24, Gi1/0/25, Gi1/0/26`
-`101  Management                       active`
-`102  Storage                          active`
-`103  VLAN0103                         active`
-`104  VLAN0104                         active`
-`105  VLAN0105                         active`
-`106  VLAN0106                         active`
-`107  VLAN0107                         active`
-`108  VLAN0108                         active`
-`109  VLAN0109                         active`
-`110  VLAN0110                         active`
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Gi1/0/7, Gi1/0/8, Gi1/0/9
+                                                Gi1/0/10, Gi1/0/11, Gi1/0/12
+                                                Gi1/0/27, Gi1/0/28
+2    PXE                              active    Gi1/0/1, Gi1/0/2, Gi1/0/6
+                                                Gi1/0/13, Gi1/0/14, Gi1/0/15
+                                                Gi1/0/16, Gi1/0/17
+3    HA                               active
+100  Public/Floating                  active    Gi1/0/18, Gi1/0/19, Gi1/0/20
+                                                Gi1/0/21, Gi1/0/22, Gi1/0/23
+                                                Gi1/0/24, Gi1/0/25, Gi1/0/26
+101  Management                       active
+102  Storage                          active
+103  VLAN0103                         active
+104  VLAN0104                         active
+105  VLAN0105                         active
+106  VLAN0106                         active
+107  VLAN0107                         active
+108  VLAN0108                         active
+109  VLAN0109                         active
+110  VLAN0110                         active
 ...and so on for the rest of the VLANs needed.
 
 You'll see ports 1, 2, and 6 are on VLAN2, for the PXE network.  These are ports on Will's machine, my machine, and the Fuel master.  To do this, we did:
 
-`enable`
-`configure terminal`
-`int gi1/0/1`
-`switchport mode access`
-`sw ac vlan 2`
+enable
+configure terminal
+int gi1/0/1
+switchport mode access
+sw ac vlan 2
 
 For the dual-ethernet-card machines without VLAN tagging, we used the same set of commands to set the switchport access for their private PXE cards (ports 13-17) to vlan 2, and their public access cards (ports 18-21) to VLAN 100.
 
 To set the ports for the single-ethernet-card machines (for the HA-Compact Single Ethernet deployment), let's demonstrate by adding ports 7 and 8 (the two new machines I added to reprovision Will's Multi-Node deployment into an HA-Compact deployment).  Note that we'll use "interface range" to set both ports identically but only have to set them once:
 
-`Switch>en`
-`Switch#conf t`
-`Enter configuration commands, one per line.  End with CNTL/Z.`
-`Switch(config)#int range gi1/0/7-8`
-`Switch(config-if-range)#sw trunk allowed vlan 2,100-166`
-`Switch(config-if-range)#sw trunk native vlan 2`
-`Switch(config-if-range)#sw trunk pruning vlan 2,100-166`
-`Switch(config-if-range)#sw trunk encap dot1q`
-`Switch(config-if-range)#sw mo trunk`
-`Switch(config-if-range)#exit`
-`Switch(config)#exit`
-`Switch#`
+Switch>en
+Switch#conf t
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#int range gi1/0/7-8
+Switch(config-if-range)#sw trunk allowed vlan 2,100-166
+Switch(config-if-range)#sw trunk native vlan 2
+Switch(config-if-range)#sw trunk pruning vlan 2,100-166
+Switch(config-if-range)#sw trunk encap dot1q
+Switch(config-if-range)#sw mo trunk
+Switch(config-if-range)#exit
+Switch(config)#exit
+Switch#
 
 Now our two new machines have their networking set up identically to our existing machines.  We can test things now.  In this case, I had set up the HA Compact single-ethernet configuration with the three existing machines as redundant controllers, so I added the two more as a compute node and a cinder.  Once you're satisfied that everything is working properly, you should save the configuration on the switch:
 
-`Switch#copy running-config startup-config`
-`Destination filename [startup-config]?`
-`Building configuration...`
-`[OK]`
-
-
-
-
-
-
-
+Switch#copy running-config startup-config
+Destination filename [startup-config]?
+Building configuration...
+[OK]
