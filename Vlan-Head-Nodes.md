@@ -124,3 +124,4 @@ explain:
  - boot-default.py
  - kickstarting centos
  - puppet
+ - iptables setup
