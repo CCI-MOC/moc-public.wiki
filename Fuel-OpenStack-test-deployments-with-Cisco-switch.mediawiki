@@ -9,11 +9,11 @@ On the Fuel Web GUI, you can see how the HA Compact installation is set up:
 
 Networks set up as follows:
 
-> public:
-> 192.168.3.129-150
-> vlan tag 100
-> nm 255.255.255.0
-> gw 192.168.3.250
+public:
+192.168.3.129-150
+vlan tag 100
+nm 255.255.255.0
+gw 192.168.3.250
 
 floating:
 192.168.3.151-200
