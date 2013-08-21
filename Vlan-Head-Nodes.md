@@ -110,6 +110,14 @@ The `noauto` option prevents the filesystem to be  mounted during the boot proce
 
 At the beginning of `/etc/rc.local` to achieve the same effect.
 
+This directory contains a file `machines.txt`, which looks like:
+
+    <mac-address> <management-ip-address>
+    <mac-address> <management-ip-address>
+    ...
+
+With one line per slave node. The mac address corresponds to the interface on the private network, and the ip address is the bio's management ip.
+
 To get the various scripts we need onto the headnode, we can do:
 
     git clone git://github.com/CCI-MOC/moc-public
