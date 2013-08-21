@@ -18,6 +18,7 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[Networking Configuration of MOC POC]] - Primarily, the IP space of the MOCPOC (public, private and management)
 * [[Optiplex Configuration]] - compute node bios configuration
 * [[ Setting VLAN via SNMP (TP-Link)]]
+* [[ Setting VLAN via SNMP (Cisco)]]
 * [[ Fuel OpenStack test deployments with Cisco switch]]
 * [[Vlan Head Nodes]] - Vlan head node configuration.
 
