@@ -31,6 +31,7 @@ following packages:
  - python-requests
  - syslinux-common
  - git
+ - fcgiwrap
 
 We only want the dhcp server listening on eth0, so modify
 `/etc/default/isc-dhcp-server` to contain:
@@ -132,11 +133,96 @@ To this end, we configure our server as follows:
 We're currently using nginx as our web server, though there isn't a particular reason for that. the bulk of our configuration is in `/etc/nginx/sites-enabled/tftp`, which looks like:
 
 
+    server {
+        # We only want to listen on the private interface; the public internet
+        # doesn't need access.
+        listen 192.168.10.254:80;
+    
+        root /var/lib/tftpboot;
+        index index.html index.htm;
+    
+        # Make site accessible from http://localhost/
+        server_name localhost;
+    
+        location / {
+            # First attempt to serve request as file, then
+            # as directory, then fall back to index.html
+            try_files $uri $uri/ /index.html;
+        }
+    
+        # This allows the kickstart post-install script to inform us that it
+        # should boot to the disk going forward, rather than starting the
+        # installer.
+        location /boot-default/ {
+            fastcgi_pass  unix:/var/run/fcgiwrap.socket;
+            fastcgi_param SCRIPT_FILENAME /usr/local/bin/boot-default.py;
+            fastcgi_param QUERY_STRING $query_string;
+            fastcgi_param REQUEST_METHOD $request_method;
+            fastcgi_param CONTENT_TYPE $content_type;
+            fastcgi_param CONTENT_LENGTH $content_length;
+        }
+    
+    }
+
+For the second block to work, We need fcgiwrap installed and running.
+
+The script itself is installed with the rest of python-mocutils. for it to
+work, the webserver user needs write access to
+`/var/lib/tftpboot/pxelinux.cfg`.
+
+# Kickstarting CentOS
+
+In order to do a PXE based install of centos, we created a directory
+`/var/lib/tftpboot/centos`, with the following contents:
+
+ - our [ks.cfg][1]. This sets up CentOS, puppetizes it, and adds the repos we
+   need for openstack (and puppet, of course).
+ - The centos kernel and initrd. These can be obtained from the CentOS 6.4
+   install cd - they are the files `vmlinuz` and `initrd.img` in the
+   `isolinux` directory.
+ - A file `pxelinux.cfg`, which looks like:
+
+    default rhel
+    label rhel
+        kernel centos/vmlinuz
+        append initrd=centos/initrd.img quiet ksdevice=eth0 ks=http://192.168.10.254/centos/ks.cfg
+
+The `ksdevice` parameter makes sure the machine grabs `ks.cfg` via the private
+network. It may not actually be necessary to specify this.
+
+To actually start an install we need to make symlinks to this file in
+`/var/lib/tftpboot/pxelinux.cfg/`. As an example, if we want to kickstart a
+machine who's mac address is `aa:bb:cc:dd:ee:ff`, We could do:
+
+    cd /var/lib/tftpboot/pxelinux.cfg
+    ln -s ../centos/pxelinux.cfg 01-aa-bb-cc-dd-ee-ff
+
+(In general, replace the colons in the mac with dashes, and prepend an `01-`).
+Then, We can power-cycle the machine, and it will do an install, then reboot.
+The last line in `ks.cfg` invokes the cgi script mentioned above, which will
+delete our symlink. We want machines not doing an install to boot from disk,
+so `/var/lib/tftpboot/pxelinux.cfg/default` should look like:
+
+    default disk
+    label disk
+        LOCALBOOT 0
+
+The script [linky.py][2] will automate creating links for all of the machines
+listed in `/etc/moc/machines.txt`, and then power cycling them to start the
+install.
+
+# iptables setup
+
+We have a number of services running on the headnode, and while most of them
+are configured to only listen on the private interface, it would be prudent to
+ensure that we're not accepting unwanted traffic from the outside. to that
+end, we configure iptables to drop everything coming from outside, except ssh
+traffic.
+
 # TODO:
 
 explain:
- - http server config
- - boot-default.py
- - kickstarting centos
  - puppet
- - iptables setup
+
+[1]: /CCI-MOC/moc-public/blob/master/ks.cfg
+[2]: /CCI-MOC/moc-public/python-mocutils/scripts/linky.py
