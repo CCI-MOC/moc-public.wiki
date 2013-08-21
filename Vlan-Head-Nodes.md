@@ -117,6 +117,21 @@ To get the various scripts we need onto the headnode, we can do:
 
 This includes things like power_cycle, linky.py, etc.
 
+## HTTP Server
+
+We have an http server running on our head nodes as well, for two reasons:
+
+1. We want to use kickstart to do centos installs, and it can't grab the ks.cfg file from tftp
+2. We need a way for the installer to notify the head node that the installation is complete, so that the next time the machine boots, pxelinux will chainload to the disk, rather than start another install.
+
+To this end, we configure our server as follows:
+
+ - our document root is `/var/lib/tftpboot`.
+ - We have a cgi script ready to handle notifications from the installer.
+
+We're currently using nginx as our web server, though there isn't a particular reason for that. the bulk of our configuration is in `/etc/nginx/sites-enabled/tftp`, which looks like:
+
+
 # TODO:
 
 explain:
