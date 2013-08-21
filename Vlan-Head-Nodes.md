@@ -231,7 +231,6 @@ traffic.
 
 explain:
  - puppet
- - /etc/moc
 
 [1]: /CCI-MOC/moc-public/blob/master/ks.cfg
 [2]: /CCI-MOC/moc-public/python-mocutils/scripts/linky.py
