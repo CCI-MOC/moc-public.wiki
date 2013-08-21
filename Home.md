@@ -19,13 +19,13 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[Optiplex Configuration]] - compute node bios configuration
 * [[ Setting VLAN via SNMP (TP-Link)]]
 * [[ Fuel OpenStack test deployments with Cisco switch]]
+* [[Vlan Head Nodes]] - Vlan head node configuration.
 
 ### Tools we're using
 
 * [[Ubuntu PXE boot image]] - how to create an Ubuntu Image to PXE boot from
 * [[PXE tftp dhcp server setup]] - how we set up nodes to be stateless and PXE booted with root NFS root file system
 * [[VLAN settings on the switch]] - VLAN settings
-* [[Vlan Head Nodes]] - Vlan head node configuration.
 
 ### Openstack
 
