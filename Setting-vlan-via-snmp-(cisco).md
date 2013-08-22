@@ -6,17 +6,17 @@ Set the vtpVlanEditOperation to the copy state (integer 2). This allows you to c
 
     snmpset -v2c -c private 192.168.0.254 vtpVlanEditOperation.1 i 2
 
-This example is VLAN 11, create a row and set the type and name.
+This example is VLAN 7, create a row and set the type and name.
 
     snmpset -v2c -c private 192.168.0.254 vtpVlanEditRowStatus.1.7 i 4
     snmpset -v2c -c private 192.168.0.254 vtpVlanEditType.1.7 i 1
     snmpset -v2c -c private 192.168.0.254 vtpVlanEditName.1.7 s "vlan_7"
 
-Set the vtpVlanEditDot10Said. This is the VLAN number + 100000 translated to hexadecimal. This example creates VLAN 11, so the vtpVlanEditDot10Said should be: 11 + 100000 = 100007 -> Hex: 000186A7
+Set the vtpVlanEditDot10Said. This is the VLAN number + 100000 translated to hexadecimal. This example creates VLAN 7, so the vtpVlanEditDot10Said should be: 11 + 100000 = 100007 -> Hex: 000186A7
 
     snmpset -v2c -c private 192.168.0.254 vtpVlanEditDot10Said.1.7 x 000186A7
 
-When you have created VLAN 11, you must apply the modifications.
+When you have created VLAN 7, you must apply the modifications.
 
     snmpset -v2c -c private 192.168.0.254 vtpVlanEditOperation.1 i 3
 
