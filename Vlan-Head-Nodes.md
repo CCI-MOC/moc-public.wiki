@@ -104,7 +104,7 @@ We have the following in /etc/fstab:
 
     /etc/moc /etc/moc 9p noauto,ro,trans=virtio 0 0
 
-The `noauto` option prevents the filesystem to be  mounted during the boot process. This is a workaround for an as yet unexplained issue where the filesystem will fail to mount during boot, but mounts fine once the machine is up. we put:
+The mount type, '9p', is a Plan 9 network protocol by which the host filesystem is being exported.  The `noauto` option prevents the filesystem from being mounted during the boot process. This is a workaround for an as yet unexplained issue where the filesystem will fail to mount during boot, but mounts fine once the machine is up. we put:
 
     mount /etc/moc
 
@@ -116,7 +116,7 @@ This directory contains a file `machines.txt`, which looks like:
     <mac-address> <management-ip-address>
     ...
 
-With one line per slave node. The mac address corresponds to the interface on the private network, and the ip address is the bio's management ip.
+with one line per slave node. The mac address corresponds to the interface on the private network, and the ip address is the AMT management BIOS's management ip.
 
 To get the various scripts we need onto the headnode, we can do:
 
@@ -138,7 +138,7 @@ To this end, we configure our server as follows:
  - our document root is `/var/lib/tftpboot`.
  - We have a cgi script ready to handle notifications from the installer.
 
-We're currently using nginx as our web server, though there isn't a particular reason for that. the bulk of our configuration is in `/etc/nginx/sites-enabled/tftp`, which looks like:
+We're currently using nginx as our web server, though there isn't a particular reason for that. The bulk of our configuration is in `/etc/nginx/sites-enabled/tftp`, which looks like:
 
 
     server {
