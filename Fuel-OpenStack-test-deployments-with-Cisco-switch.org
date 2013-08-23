@@ -15,8 +15,8 @@ Networks set up as follows:
 public:
 192.168.3.129-150
 vlan tag 100
-nm 255.255.255.0
-gw 192.168.3.250
+netmask 255.255.255.0
+gateway 192.168.3.250
 
 
 floating:
@@ -42,8 +42,8 @@ There is currently another HA Compact installation as well, using FlatDHCP Manag
 
 #+BEGIN_EXAMPLE
 Public: 192.168.3.2-64
-nm 255.255.255.0
-gw 192.168.3.250
+netmask 255.255.255.0
+gateway 192.168.3.250
 
 Floating: 192.168.3.65-128
 Management: 172.19.0.0/24
