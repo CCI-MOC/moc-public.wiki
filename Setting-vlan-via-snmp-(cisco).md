@@ -1,6 +1,6 @@
 http://www.cisco.com/en/US/tech/tk648/tk362/technologies_tech_note09186a00801c6035.shtml
 
-This steps are well documented. But some details still need trial and error. It is not exactly the same (neither the OID nor the pattern) with TP-Link.
+These steps are well documented, but some details still required trial and error. It is not exactly the same (neither the OID nor the pattern) as TP-Link.
 
 Set the vtpVlanEditOperation to the copy state (integer 2). This allows you to create the VLAN.
 
