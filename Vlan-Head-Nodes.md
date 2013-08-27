@@ -227,10 +227,12 @@ ensure that we're not accepting unwanted traffic from the outside. to that
 end, we configure iptables to drop everything coming from outside, except ssh
 traffic.
 
-# TODO:
+# Puppet
 
-explain:
- - puppet
+We have a puppetmaster set up, as described at [[MOCPOC: Puppet Openstack Install (on Ubuntu)]] and 
+[[MOCPOC: Puppet Openstack Install (on Centos)]]
+
+# TODO:
 
 [1]: /CCI-MOC/moc-public/blob/master/ks.cfg
 [2]: /CCI-MOC/moc-public/python-mocutils/scripts/linky.py
