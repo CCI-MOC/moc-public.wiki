@@ -114,6 +114,39 @@ Switch(config)#exit
 Switch#
 #+END_EXAMPLE
 
+We can show what the switchport configuration on the interface looks like:
+#+BEGIN_EXAMPLE
+Switch>sh int gi1/0/8 sw
+Name: Gi1/0/8
+Switchport: Enabled
+Administrative Mode: trunk
+Operational Mode: trunk
+Administrative Trunking Encapsulation: dot1q
+Operational Trunking Encapsulation: dot1q
+Negotiation of Trunking: On
+Access Mode VLAN: 1 (default)
+Trunking Native Mode VLAN: 2 (PXE)
+Administrative Native VLAN tagging: enabled
+Voice VLAN: none
+Administrative private-vlan host-association: none 
+Administrative private-vlan mapping: none 
+Administrative private-vlan trunk native VLAN: none
+Administrative private-vlan trunk Native VLAN tagging: enabled
+Administrative private-vlan trunk encapsulation: dot1q
+Administrative private-vlan trunk normal VLANs: none
+Administrative private-vlan trunk private VLANs: none
+Operational private-vlan: none
+Trunking VLANs Enabled: 2,100-166
+Pruning VLANs Enabled: 2,100-166
+Capture Mode Disabled
+Capture VLANs Allowed: ALL
+          
+Protected: false
+Unknown unicast blocked: disabled
+Unknown multicast blocked: disabled
+Appliance trust: none
+#+END_EXAMPLE
+
 Now our two new machines have their networking set up identically to our existing machines.  We can test things now.  In this case, I had set up the HA Compact single-ethernet configuration with the three existing machines as redundant controllers, so I added the two more as a compute node and a cinder.  Once you're satisfied that everything is working properly, you should save the configuration on the switch:
 
 #+BEGIN_EXAMPLE
