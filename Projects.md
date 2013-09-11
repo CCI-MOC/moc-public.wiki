@@ -1,41 +1,23 @@
-Three main concurrent efforts:
-* small scale production cloud always up
-* fully automated cloud infrastructure, take over a cluster for periods of time...
-* application experiments for big data and life sciences
+## Explorations:
+* understand infiniband support in OpenStack
+* understanding HEAT and Nova scheduling
+* neutron, open daylight
+* Explore different metering and billing services
+* mounting luster (NFS...?)
 
-
-### MOCPOC 1
-Trivial 2-3 node always up cloud for testing
-
-__Todo:__
-
-* plan architecture (look here)
-* get running with puppet, single puppet master
-
-### MOCPOC 2
-Fully automated deployment
-
-__Todo/Explore:__
-
-* automate PXE
-* two puppet masters
-* how do we change the software configurations of a running cloud
-* how do we change the hardware configurations of a running cloud
-* automate rebooting nodes with script
-* monitoring a cloud for performance and debugging
-* (secondary) think about metering 
-
-### Applications
-Running test on the Machs
-
-__Todo/Explore:__
- 
-* discuss applications with Glen
-* genetic sequencing and other life science apps
-* Get state data set
-* map reduce infrastructure  
-
-### Misc
-* understand infiniban support in OpenStack
-* (second) set up star cluster. 
-
+## Undergraduate projects:
+* Determine a model for quickly booting machines - both bare-metal and virtual machines.
+* stand up two:
+ * Cinder services
+ * Swift
+ * Nova
+ * model for multilple neutron istances that cooperate
+* setting up nagios, simple NOC, pulls logs together...
+* UI for SDL
+* UI for marketplace, reputions, virtual machines... new compute services...
+* pulls down datasets from open data initiative...
+* Applications:
+ * Sage
+ * Hadoop
+ * biolinux
+ * (second) set up star cluster. 
