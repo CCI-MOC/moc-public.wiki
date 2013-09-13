@@ -12,3 +12,4 @@
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
 * Yiyun Ma  yiyunma@ccs.neu.edu
 * Zhaoliang Liu (pronounced Joe-leon)  zliu@ccs.neu.edu 
+* Will Tome willt@ccs.neu.edu
