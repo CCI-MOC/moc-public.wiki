@@ -9,7 +9,7 @@ Network Settings tab
 Choose VLAN Manager
 #+END_EXAMPLE
 
-Networks set up as follows:
+Cluster 1 network set up as follows:
 
 #+BEGIN_EXAMPLE
 public:
@@ -38,20 +38,19 @@ size 256
 vlan id range start 103 end 166
 #+END_EXAMPLE
 
-There is currently another HA Compact installation as well, using FlatDHCP Manager instead of VLAN manager.  I am about to blow it away, though, to work on a Neutron (formerly Quantum) deployment.  The FlatDHCP Manager settings were set up as follows:
+Cluster 2 is running FlatDHCP and is configured as follows 
 
 #+BEGIN_EXAMPLE
-Public: 192.168.3.2-64
+Public: 192.168.3.2-64 (VLAN 100)
 netmask 255.255.255.0
 gateway 192.168.3.250
 
-Floating: 192.168.3.65-128
-Management: 172.19.0.0/24
-Storage: 172.19.1.0/24
-VM Networks (Fixed): 172.19.2.0/24
+Floating: 192.168.3.65-128 (VLAN 100)
+Management: 172.19.0.0/24 (VLAN 201)
+Storage: 172.19.1.0/24 (VLAN 202)
+VM Networks (Fixed): 172.19.2.0/24 (VLAN 203)
 #+END_EXAMPLE
 
-...and no VLAN tagging checked for any of them.  On each individual machine's network setup in this deployment (cloud tab-->click bottom of machine box-->network configuration), public, floating, management, storage, and fixed networks are all dragged up to eth0, and eth4 is left solely for PXE.  The switch is set up separately with two completely distinct vlans that have no contact with each other (see switch config below.)  I should be able to use this same switch setup for Neutron networking, though Fuel still can't do that with the GUI, only the CLI. 
 
 The Cisco switch is currently tethered directly to Will's workstation at 192.168.3.251.  screen /dev/ttyS0 and hit enter a couple of times to open it.
 
