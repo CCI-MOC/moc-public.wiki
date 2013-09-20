@@ -1,3 +1,4 @@
+#+BEGIN_EXAMPLE
 #as root (sudo)
 cd ~moc-public/python-mocutils/scripts ./sply.py provision.db
 #possible commands
@@ -26,3 +27,4 @@ deploy
 
 #head nodes ip: 192.168.3.28
 #the boot files are under /var/lib/tftboot/pxelinux
+#+BEGIN_EXAMPLE
