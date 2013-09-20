@@ -1,6 +1,14 @@
 #+BEGIN_EXAMPLE
+
+#To get the SPL
+git clone http://github.com/cci-moc/moc-public.git
+
+export PYTHONPATH=/home/mocuser/moc-public/python-mocutils
+
 #as root (sudo)
-cd ~moc-public/python-mocutils/scripts ./sply.py provision.db
+cd ~moc-public/python-mocutils/scripts 
+./sply.py provision.db
+
 #possible commands
 
 #help
@@ -27,4 +35,4 @@ deploy
 
 #head nodes ip: 192.168.3.28
 #the boot files are under /var/lib/tftboot/pxelinux
-#+BEGIN_EXAMPLE
+#+END_EXAMPLE
