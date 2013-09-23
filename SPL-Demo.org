@@ -64,4 +64,10 @@ sudo ./openstack-kickoff
 # Now a web browser on Death Star's 3-net pointed at 192.168.3.8 will show us a Horizon window.
 # Grab a disk image such as the qcow image from https://launchpad.net/cirros/+download
 
+# Something may be wrong with the puppet config for yum installing nova network on the controller.  
+yum install openstack-nova-network ; service openstack-nova-network start
+# Everything else has the RPM already but will need to be rebooted or have the network restarted
+# now that the controller is happily running nova network:
+service openstack-nova-network restart
+
 #+END_EXAMPLE
