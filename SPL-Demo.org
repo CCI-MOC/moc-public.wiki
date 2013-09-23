@@ -50,9 +50,13 @@ deploy
 #head nodes ip: 192.168.3.28
 ssh mocuser@192.168.3.28
 
-power_cycle 10.0.0.8
-power_cycle 10.0.0.10
-power_cycle 10.0.0.12
+#To power-cycle and deploy OpenStack from within the head node:
+sudo ./openstack-kickoff
+
+# To power cycle nodes additionally if needed:
+#power_cycle 10.0.0.8
+#power_cycle 10.0.0.10
+#power_cycle 10.0.0.12
 
 #the links to pxelinux.cfg files have now been made for each mac address 
 #under /var/lib/tftboot/pxelinux.cfg
