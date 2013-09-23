@@ -62,4 +62,6 @@ sudo ./openstack-kickoff
 #under /var/lib/tftboot/pxelinux.cfg
 
 # Now a web browser on Death Star's 3-net pointed at 192.168.3.8 will show us a Horizon window.
+# Grab a disk image such as the qcow image from https://launchpad.net/cirros/+download
+
 #+END_EXAMPLE
