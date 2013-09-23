@@ -57,6 +57,5 @@ power_cycle 10.0.0.12
 #the links to pxelinux.cfg files have now been made for each mac address 
 #under /var/lib/tftboot/pxelinux.cfg
 
-# Does anything else need to get run at this point, or will a web browser pointed at 192.168.3.28
-# show us Horizon?  What is the deal with the "openstack-kickoff" in the user's home directory?
+# Now a web browser on Death Star's 3-net pointed at 192.168.3.8 will show us a Horizon window.
 #+END_EXAMPLE
