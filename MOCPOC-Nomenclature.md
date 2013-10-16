@@ -1,5 +1,5 @@
-We have a few seperable setups in Harriri. It's a bit of a pain to keep
-reffering to them as e.g. "the one with the head nodes", or "the one the
+We have a few separable setups in Hariri. It's a bit of a pain to keep
+referring to them as e.g. "the one with the head nodes", or "the one the
 ebbrt guys are using". This is especially true when trying to write
 documentation. To this end, I (Ian) propose the following names for the
 clusters:
