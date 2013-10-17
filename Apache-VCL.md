@@ -10,5 +10,8 @@ For testing we have OpenStack Grizzly deployed using Mirantis Fuel 5.1 on 5 Dell
 # Install
 ## VCL Controller
 To install the VCL controller,I followed the instructions located [here](http://vcl.apache.org/docs/VCL232InstallGuide.html).
+The install is very straight forward and easy provided you are connected to the internet. I installed all roles (DB,Web,Mgmt) on the same machine.
+## OpenStack Integration
+
 
 
