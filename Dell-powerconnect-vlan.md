@@ -1,0 +1,1 @@
+http://www.dell.com/downloads/global/products/pwcnt/en/app_note_8.pdf
