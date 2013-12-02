@@ -23,7 +23,7 @@ The Massachusetts Open Cloud Proof of Concept (MOC-POC (pronounced mock-pock)) c
 * [[ Fuel OpenStack test deployments with Cisco switch]]
 * [[Vlan Head Nodes]] - Vlan head node configuration.
 * [[SPL RESTful API]] -RESTful API by Python Flask
-
+* [[Dell powerconnect VLAN]]
 
 ### Tools we're using
 
