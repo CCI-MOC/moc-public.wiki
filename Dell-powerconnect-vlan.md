@@ -11,10 +11,10 @@ Add
 
     mibs +ALL
 
-The following create vlan 108 on The switch. 
+The following creates vlan 108 with name "vlan108" on the switch.
 
     snmpset -v1 -cDell_Network_Manager 192.168.3.245 \
-    dot1qVlanStaticName.108 s "hahaha" \
+    dot1qVlanStaticName.108 s "vlan108" \
     dot1qVlanStaticEgressPorts.108  x        '00' \
     dot1qVlanForbiddenEgressPorts.108 x  '00' \
     dot1qVlanStaticUntaggedPorts.108  x   '00' \
