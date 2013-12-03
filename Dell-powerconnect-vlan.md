@@ -11,6 +11,7 @@ Add
 
     mibs +ALL
 
+The following create vlan 108 on The switch. 
 
     snmpset -v1 -cDell_Network_Manager 192.168.3.245 \
     dot1qVlanStaticName.108 s "hahaha" \
