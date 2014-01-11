@@ -22,7 +22,7 @@ If you see something that interests you, ask the folks who are working on it how
 # Implement a compatibility layer that implements other popular APIs (like AWS and openstack) on top of the OCX API.
 #* User might have to preconfigure certain choices (like which XSP to use for a particular service) through the UI prior to using.
 # Wire up the extra desktop boxes in the 5th floor lab to be used as for experimenting
- 
+
 == Design / Architecting ==
 There are several components which need to be designed. These include:
 
