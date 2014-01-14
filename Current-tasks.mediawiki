@@ -5,6 +5,8 @@ If you see something that interests you, ask the folks who are working on it how
 # Production cluster
 #* Dan & Ian
 #* Get a stable openstack cluster running @ MGHPCC that we can use for development purposes
+#** dhcp for "external" network
+#** tightening up switch settings
 # Hardware reservation system
 #* Zhaoliang & Peter
 #* System to allocate boxen to different users while also managing their network connectivity/VLANs.
