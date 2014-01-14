@@ -16,7 +16,7 @@ If you see something that interests you, ask the folks who are working on it how
 # Documentation
 #* This is a great way to get introduced to the project. There are several mediums in which to share what you learn, including wikis, blogs and regular web pages.
 # Create/configure/document virtual appliances for hadoop on top of the MOC
-#* [https://kashyapc.wordpress.com/2012/01/14/nested-virtualization-with-kvm-intel/ Savanna]
+#* [https://wiki.openstack.org/wiki/Savanna/ Savanna]
 # Design a UI
 #* Will has done some work on this
 # Implement a compatibility layer that implements other popular APIs (like AWS and openstack) on top of the OCX API.
