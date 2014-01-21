@@ -6,6 +6,8 @@
 * Ian Denhardt isd@bu.edu
 * George Silvis gsilvis@bu.edu
 * Andrew Mohn amohn9@bu.edu
+* Jonathan Bell jbell@bu.edu
+* Jason Hennessey henn@bu.edu
 
 ## Northeastern University
 
