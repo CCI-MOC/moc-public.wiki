@@ -96,8 +96,21 @@ sw ac vlan 2
 
 For the dual-ethernet-card machines without VLAN tagging, we used the same set of commands to set the switchport access for their private PXE cards (ports 13-17) to vlan 2, and their public access cards (ports 18-21) to VLAN 100.
 
-To set the ports for the single-ethernet-card machines (for the HA-Compact Single Ethernet deployment), let's demonstrate by adding ports 7 and 8 (the two new machines I added to reprovision Will's Multi-Node deployment into an HA-Compact deployment).  Note that we'll use "interface range" to set both ports identically but only have to set them once:
+To set the ports for the single-ethernet-card machines (for the HA-Compact Single Ethernet deployment), let's demonstrate by adding ports 7 and 8 (the two new machines I added to reprovision Will's Multi-Node deployment into an HA-Compact deployment).  Note that we'll use "interface range" to set both ports identically but only have to set them once.
 
+We have to actually enter the VLAN database before we make the VLANs on a Cisco:
+#+BEGIN_EXAMPLE
+vlan database
+vlan 101 name Management
+#+END_EXAMPLE
+
+We do not have to do this on a Dell PowerConnect switch -- on the Dell, they get made simply as "interfaces".  If you do this on a Cisco, it will not actually create the VLAN tag entries in the VLAN database.
+#+BEGIN_EXAMPLE
+interface vlan 101
+name Management
+#+END_EXAMPLE
+
+Now we can add the VLAN tags to the switchports:
 #+BEGIN_EXAMPLE
 Switch>en
 Switch#conf t
