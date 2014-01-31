@@ -110,6 +110,8 @@ interface vlan 101
 name Management
 #+END_EXAMPLE
 
+See http://www.cisco.com/en/US/tech/tk389/tk689/technologies_configuration_example09186a008009478e.shtml#confthevlancat
+
 Now we can add the VLAN tags to the switchports:
 #+BEGIN_EXAMPLE
 Switch>en
