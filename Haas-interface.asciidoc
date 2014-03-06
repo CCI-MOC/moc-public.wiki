@@ -44,18 +44,17 @@ the switch.
 An administrator can perform "User" activities on any group. 
 
 Objects on the (new model) are:
-o node          - physical nodes
-o master_node   - a controlling machine for a group, today a VM
-o NIC		- network cards, identified by a user-specified label (e.g.,
+* node - a physical node
+* master_node   - a controlling machine for a group, today a VM
+* NIC		- network cards, identified by a user-specified label (e.g.,
 		  PXE, ipmi, user1, silly) will have a visible
 		  ethernet mac address (or equivalent unique number
 		  for other network types), and is always part of one node
-o switch	- a physical network switch, note not visible to
+* switch	- a physical network switch, note not visible to
 		  users, just admins
-o port		- a port on a switch, note, not visible to users, just
+* port		- a port on a switch, note, not visible to users, just
 		  to admins 
-o network	- a network, today implemented as a VLAN
-
+* network	- a network, today implemented as a VLAN
 
 user operations:
    user_create			<user name> <password>
