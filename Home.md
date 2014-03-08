@@ -4,6 +4,7 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[People]]
 * [[Current Tasks]]
 * [[Releases]]
+* [[OpenStack Notes]]
 
 ### Project Pages
 * [[Short Term Projects]]
