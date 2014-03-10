@@ -1,4 +1,4 @@
-To force usage of the v3 API:
+To force usage of keystone's v3 API:
 * Download openrc
 * Adjust OS_AUTH_URL to use "v3" instead of "v2.0". From:
  * `export OS_AUTH_URL=http://192.168.100.100:5000/v2.0`
