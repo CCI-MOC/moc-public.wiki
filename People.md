@@ -8,6 +8,7 @@
 * Andrew Mohn amohn9@bu.edu
 * Jonathan Bell jbell@bu.edu
 * Jason Hennessey henn@bu.edu
+* Logan Bernard bernardl@bu.edu
 
 ## Northeastern University
 
