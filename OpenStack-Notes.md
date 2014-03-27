@@ -9,3 +9,7 @@ To force usage of keystone's v3 API:
  * `openstack  --os-identity-api-version=3 server list`
  * Other commands (like nova) may not be updated to use the v3 keystone authentication API.
 
+To receive DHCP packets in a VM under KVM (for instance, as one would want to do for a FUEL server):
+* One must disable iptables from running on the bridge interface.
+ * Add `net.bridge.bridge-nf-call-iptables = 0` to /etc/sysctl.conf
+ *  http://wiki.libvirt.org/page/Networking
