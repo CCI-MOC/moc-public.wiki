@@ -10,4 +10,4 @@ Fill out your information on [[People]]
 
 ### Mailing lists
 * technical discussions will be held on the moc-technical mailing list on google groups
-* the developers that want to see everything (e.g., late in today) should join the mod-developers mailing list on google groups
+* the developers that want to see everything (e.g., late in today) should join the moc-developers mailing list on google groups
