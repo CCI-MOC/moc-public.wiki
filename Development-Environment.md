@@ -1,5 +1,3 @@
-#MOC Development Environment
-
 For our development environment, we use the puppetlabs-openstack package to deploy our development environment, along with vagrant and libvirt to manage the virtual machines.
 
 ##Steps to launch a new openstack environment:
