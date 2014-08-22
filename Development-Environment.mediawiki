@@ -1,8 +1,5 @@
 For our development environment, we use vagrant to create the base virtual machines with libvirt, then use a modified version of the puppetlabs-openstack git repo to deploy Openstack on top of the virtual machines.
 
-Current shortcomings:
-Only one development environment can exist on a machine. The private IP addresses are hard-coded into the vagrant file, so duplicate vm's networks would conflict.
-
 To launch a new virtualized Openstack environment:
 # Install pre-requesits
 ## vagrant - go to https://www.vagrantup.com/downloads and choose the correct package for you platform
@@ -25,3 +22,6 @@ Versions we are using for tools and plugins:
 # Vagrant-hostmanager 1.5.0
 # Vagrant-libvirt 0.0.16
 # Puppet 3.6.2
+
+Current shortcomings:
+Only one development environment can exist on a machine. The private IP addresses are hard-coded into the vagrant file, so duplicate vm's networks would conflict.
