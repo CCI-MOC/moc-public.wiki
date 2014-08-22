@@ -1,7 +1,7 @@
 For our development environment, we use vagrant to create the base virtual machines with libvirt, then use a modified version of the puppetlabs-openstack git repo to deploy Openstack on top of the virtual machines.
 
 Current shortcomings:
-
+Only one development environment can exist on a machine. The private IP addresses are hard-coded into the vagrant file, so duplicate vm's networks would conflict.
 
 To launch a new virtualized Openstack environment:
 # Install pre-requesits
@@ -13,8 +13,13 @@ To launch a new virtualized Openstack environment:
 # Run install_requirements.sh
 # Run firstrun.sh
 
-To add an additional service to be automatically installed using puppet:
+To rebuild:
+# Run 50_destroy_nodes.sh
+# Run firstrun.sh
 
+To add an additional service to be automatically installed using puppet:
+# Add a new entry to the Puppetfile at the top level of the puppetlabs-openstack directory
+# Add the correct pointer to the puppet module you added to the role for the machine you want in in, specified under puppetlabs-openstack/manifests/roles
 Versions we are using for tools and plugins:
 # Vagrant 1.6.3
 # Vagrant-hostmanager 1.5.0
