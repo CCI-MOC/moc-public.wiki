@@ -2,13 +2,15 @@ For our development environment, we use vagrant to create the base virtual machi
 
 To launch a new virtualized Openstack environment:
 # Install pre-requesits
-#. vagrant - go to https://www.vagrantup.com/downloads and choose the correct package for you platform
-#. apt-get install kvm libvirt-bin git
+## vagrant - go to https://www.vagrantup.com/downloads and choose the correct package for you platform
+## apt-get install kvm libvirt-bin git
 # Obtain the MOC puppetlabs-openstack code
-#. Git pull https://github.com/CCI-MOC/puppetlabs-openstack.git
-# Navigate to puppetlabs-openstack/examples/libvirt
+## Git pull https://github.com/CCI-MOC/puppetlabs-openstack.git
+# Navigate to the subdirectory puppetlabs-openstack/examples/libvirt
 # Run install_requirements.sh
 # Run firstrun.sh
+
+To add an additional service to be automatically installed using puppet:
 
 Versions we are using for tools and plugins:
 Vagrant 1.6.3
