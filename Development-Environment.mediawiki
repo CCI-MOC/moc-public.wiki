@@ -4,7 +4,7 @@ To launch a new virtualized Openstack environment:
 # Install pre-requesits
 ## vagrant - go to https://www.vagrantup.com/downloads and choose the correct package for you platform
 ## apt-get install kvm libvirt-bin git
-## add your user to the libvirtd group
+## adduser $USER libvirtd
 # Obtain the MOC puppetlabs-openstack code
 ## Git pull https://github.com/CCI-MOC/puppetlabs-openstack.git
 # Navigate to the subdirectory puppetlabs-openstack/examples/libvirt
