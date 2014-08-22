@@ -26,3 +26,7 @@ Versions we are using for tools and plugins:
 
 Current shortcomings:
 Only one development environment can exist on a machine. The private IP addresses are hard-coded into the vagrant file, so duplicate vm's networks would conflict.
+
+Issues I encountered:
+# Vagrant-libvirt does not install the most recent version by default, and needs to be specified in the install. This is in install-requirements.txt. If it is not the most recent version, removing domains will not work correctly, and you will have to manually remove virtual machines.
+# 
