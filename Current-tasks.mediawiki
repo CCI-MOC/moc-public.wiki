@@ -2,28 +2,18 @@ This page contains ongoing projects and tasks that could use help.
 
 If you see something that interests you, ask the folks who are working on it how you can get plugged in! Don't see a name? List yours and talk to the devs about how to get started!!
 
-# Production cluster
-#* Dan & Ian
-#* Get a stable openstack cluster running @ MGHPCC that we can use for development purposes
-#** dhcp for "external" network
-#** tightening up switch settings
+Software Dev
+# Haas Development
+#* [ https://github.com/CCI-MOC/Haas Repo ] 
+#* Bug Tracker - 
+# UI
+#* Repo - 
+#* 
+
+Systems Dev
 # Hardware reservation system
-#* Zhaoliang & Peter
 #* System to allocate boxen to different users while also managing their network connectivity/VLANs.
-# Virtualized Open Stack appliances
-#* Jon
-#* Configure a set of VMs on our production hardware to work as a virtual openstack cluster running on top of a regular open stack deployment. See if there are any gotchas
-#* [https://kashyapc.wordpress.com/2012/01/14/nested-virtualization-with-kvm-intel/ Related link on nested kvm]
-# Research & configure monitoring for the production open stack. Document best practices
-# Documentation
-#* This is a great way to get introduced to the project. There are several mediums in which to share what you learn, including wikis, blogs and regular web pages.
-# Create/configure/document virtual appliances for hadoop on top of the MOC
-#* [https://wiki.openstack.org/wiki/Savanna Savanna]
-# Design a UI
-#* Will has done some work on this
-# Implement a compatibility layer that implements other popular APIs (like AWS and openstack) on top of the OCX API.
-#* User might have to preconfigure certain choices (like which XSP to use for a particular service) through the UI prior to using.
-# Wire up the extra desktop boxes in the 5th floor lab to be used as for experimenting
+# 
 
 == Design / Architecting ==
 There are several components which need to be designed. These include:
