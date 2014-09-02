@@ -5,15 +5,13 @@ If you see something that interests you, ask the folks who are working on it how
 Software Dev
 # Haas Development
 #* [ https://github.com/CCI-MOC/Haas Repo ] 
-#* Bug Tracker - 
+#* [ https://github.com/CCI-MOC/Haas/issues Bug Tracker ] 
 # UI
-#* Repo - 
-#* 
+#* [ https://github.com/CCI-MOC/UI Repo ] 
+#* [ https://github.com/CCI-MOC/UI/issues Bug Tracker ] 
 
 Systems Dev
-# Hardware reservation system
-#* System to allocate boxen to different users while also managing their network connectivity/VLANs.
-# 
+# Automate testing on PRB machines
 
 == Design / Architecting ==
 There are several components which need to be designed. These include:
