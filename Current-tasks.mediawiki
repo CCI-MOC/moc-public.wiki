@@ -3,7 +3,7 @@ This page contains ongoing projects and tasks that could use help.
 If you see something that interests you, ask the folks who are working on it how you can get plugged in! Don't see a name? List yours and talk to the devs about how to get started!!
 
 Software Dev
-# Haas Development
+# Haas
 #* [ https://github.com/CCI-MOC/Haas Repo ] 
 #* [ https://github.com/CCI-MOC/Haas/issues Bug Tracker ] 
 # UI
