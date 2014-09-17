@@ -10,6 +10,7 @@ To launch a new virtualized Openstack environment:
 # Navigate to the subdirectory puppetlabs-openstack/examples/libvirt
 # Run install_requirements.sh
 # Run firstrun.sh
+# The authentication credentials are on the control node, in /root/openrc
 
 To rebuild:
 # Run 50_destroy_nodes.sh
