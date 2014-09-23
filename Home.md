@@ -9,7 +9,6 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 
 ### Project Pages
 * [[Short Term Projects]]
-* [[Haas interface]]
 * [[Projects]]: Long term project page.
 * [[Related]]: Projects we should read up on
 * Google document describing current thinking on shared provisioning layer is available [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
