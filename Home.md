@@ -6,6 +6,7 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[Development Environment]]
 * [[Releases]]
 * [[OpenStack Notes]]
+* [[Debugging VNC access]]
 
 ### Project Pages
 * [[Short Term Projects]]
