@@ -6,6 +6,7 @@
 * Jonathan Bell jbell@bu.edu
 * Jason Hennessey henn@bu.edu
 * Logan Bernard bernardl@bu.edu
+* Sahil Tikale tikale@bu.edu
 
 ## Northeastern University
 
