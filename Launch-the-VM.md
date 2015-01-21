@@ -1,10 +1,10 @@
 ## OpenStack Dashboard Overview
-   * On the top: Project Admin Settings
-   * If you are on Projects you can OpenStack project panels like: Compute,Network, Object, Store, Orchestration
+   * On the top you can the some tabs: Project, Admin and Settings
+   * If you are on Projects you can see OpenStack project panels like: Compute,Network, Object, Store, Orchestration
   
 ## Lets Create a Project
 This will help you in allocating resources to your project and building you own cluster or launching VMs.   
-Admin-> Identity Panel -> Projects -> Create a new Project  
+Navigate to: Admin-> Identity Panel -> Projects -> Create a new Project  
 Fill in details under Project Info -> Click Launch  
 
 ## Instructions to Follow before you can launch the VM    
