@@ -56,6 +56,6 @@ Goto Project -> Access and Security -> Floating IPs tab
 2. Under Pool list choose the external network , in my case it is Pubnet1.  
 3. Click on Allocate IP below the Project Quotas.  
 
-### Go back to the main instructions
-[[EC500 Instructions]]
+### Launch VM instructions
+[[Launch the VM]]
      
