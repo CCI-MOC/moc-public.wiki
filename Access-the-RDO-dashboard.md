@@ -20,5 +20,5 @@ Use your openstack user credentials to login.
 
 
    
-### Go back to the main instructions
+### Setup Instructions
 [[EC500 Instructions]]
