@@ -12,7 +12,7 @@ target.machine: Floating IP of VM
 ## Cirros VM
 For a Cirros VM you can look at the log file which states the cirros username and pwd 
 2. On a new terminal:
- $ ssh <vm-name>@localhost -p 2222 // where in this example vm-name is “cirros"  
+ $ ssh "vm-name"@localhost -p 2222 // where in this example vm-name is “cirros"  
 4. $ cirros@localhost's password: “type in the pwd"
 >      //if you see this prompt Awesome you have successfully logged into the VM on RDO cluster from your local machine.  
 
