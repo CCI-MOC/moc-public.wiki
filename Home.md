@@ -9,11 +9,8 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[Ceph]]
 * [[Debugging VNC access]]
 
-
 ### Cloud Computing Class
-* [[Access Prerequisites]]
-* [[Access the RDO dashboard]]
-* [[Launch a VM on RDO]]
+* [[EC500 ]]
 
 ### Project Pages
 * [[Short Term Projects]]
