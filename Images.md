@@ -27,5 +27,5 @@ You can see a list of Images which can be accessed by anyone.
 Note: Do not delete this images. If you want to , then create your own images and delete those.  
 You can click on Images and see more details about the same.
 
-### Go back to the main instructions
-[[EC500 Instructions]]  
+### Launch the VM instructions
+[[Launch the VM]]
