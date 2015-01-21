@@ -16,5 +16,8 @@ The TA's should provide you the required credentials for the following things.
 * Confirm you have a RDO user-account credentials.
 
 
-### Setup Instructions
+### NEXT
+[[Access the RDO dashboard]]
+
+### BACK
 [[EC500 Instructions]]
