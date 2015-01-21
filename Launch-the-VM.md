@@ -18,3 +18,6 @@ Fill in details under Project Info -> Click Launch
 [[Set Up Private Network]]
 ## Create an Instance
 [[Spin up VM]]
+
+## Assign Floating IP to Instance
+[[Assign Floating IP]]
