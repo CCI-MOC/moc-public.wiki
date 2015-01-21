@@ -4,7 +4,7 @@
   
 ## Lets Create a Project
 This will help you in allocating resources to your project and building you own cluster or launching VMs.   
-Navigate to: Admin-> Identity Panel -> Projects -> Create a new Project  
+Navigate to:  Admin-> Identity Panel -> Projects -> Create a new Project  
 Fill in details under Project Info -> Click Launch  
 
 ## Instructions to Follow before you can launch the VM    
