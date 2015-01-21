@@ -7,9 +7,9 @@
     Admin-> Identity Panel -> Projects -> Create a new Project
     -> Fill in details under Project Info -> Click Launch
 
-# Instructions to Follow before you can launch the VM    
+## Instructions to Follow before you can launch the VM    
 ## Configure Security Group
-   Need to configure the Security Group , Set up a KeyPair for Authentication and allocate Floating IP's to Project  
+   Need to configure the Security Group , Set up a KeyPair for Authentication and allocate Floating IP's to Project.  
    [[Access and Security]]
 ## Create an Image
 ## Network Setup
