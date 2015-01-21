@@ -21,3 +21,7 @@ Fill in details under Project Info -> Click Launch
 
 ## Assign Floating IP to Instance
 [[Assign Floating IP]]
+
+
+## Setup Instructions
+[[EC500 Instructions]]
