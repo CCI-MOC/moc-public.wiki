@@ -18,15 +18,3 @@ The TA's should provide you the required credentials for the following things.
 
 ### Setup Instructions
 [[EC500 Instructions]]
-
-
-
-
-
-
-
-
-
-
-## Go back to the Main Instructions
-[[EC500 Instructions]]
