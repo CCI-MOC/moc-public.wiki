@@ -19,6 +19,8 @@ Use your openstack user credentials to login.
 
 
 
-   
+### NEXT
+[[Launch the VM]]
+  
 ### Setup Instructions
 [[EC500 Instructions]]
