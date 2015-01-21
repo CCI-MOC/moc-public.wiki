@@ -28,3 +28,7 @@ You can see the new router created under Routers
 Need to setup a gateway to attach router to the Public Network.  
 1. For the new router you just created, click on "Set Gateway" under Actions box.  
 2. Choose the external network from the drop down list.  
+
+### Checklist
+1. Under Routers you can see the external network listed next to the new router.
+2. Under Network Topology you can see the Router connected to the external network.
