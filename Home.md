@@ -10,7 +10,7 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[Debugging VNC access]]
 
 ### Cloud Computing Class
-* [[EC500 ]]
+* [[EC500 Instructions]]
 
 ### Project Pages
 * [[Short Term Projects]]
