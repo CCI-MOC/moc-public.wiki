@@ -32,7 +32,7 @@ Options:
 #### Import a Key Pair
 Prerequisite ssh is installed in your system
 $ cd  ~/.ssh/  
-$ ssh-keygen -t rsa -f "your-name".cloud.key   # DO WE NEED ANY NAMING CONVENTION  
+$ ssh-keygen -t rsa -f "your-name".cloud.key  
 You would be prompted for passphrase  # Remember this (Important).  
 This creates two files:  
 cloud.key //private key - don’t share this with anyone  
