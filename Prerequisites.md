@@ -1,5 +1,5 @@
 ## Background:
-   To get access the Cloud Computing environment - we have Red Hat’s OpenStack (RDO) running on our infrastructure, you would need to have your ssh keys installed. Talk to TA or refer to Piazza board on the same.
+   To get access the Cloud Computing environment - we have Red Hat’s OpenStack (RDO) running on our infrastructure, you would need to have your ssh keys installed. Talk to TA or refer to BlackBoard on the same.
 
 Once you have followed instructions on this page you should have the credentials to access the RDO's dashboard form your browser.
 
@@ -16,7 +16,8 @@ The TA's should provide you the required credentials for the following things.
 * Confirm you have a RDO user-account credentials.
 
 
-
+### Setup Instructions
+[[EC500 Instructions]]
 
 
 
