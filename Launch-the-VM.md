@@ -3,9 +3,9 @@
    * If you are on Projects you can OpenStack project panels like: Compute,Network, Object, Store, Orchestration
   
 ## Lets Create a Project
-    This will help you in allocating resources to your project and building you own cluster or launching VMs. 
-    Admin-> Identity Panel -> Projects -> Create a new Project
-    -> Fill in details under Project Info -> Click Launch
+This will help you in allocating resources to your project and building you own cluster or launching VMs.   
+Admin-> Identity Panel -> Projects -> Create a new Project  
+Fill in details under Project Info -> Click Launch  
 
 ## Instructions to Follow before you can launch the VM    
 ## Configure Security Group
