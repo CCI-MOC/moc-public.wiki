@@ -1,4 +1,4 @@
-Goto dashboard -> project -> access_and_security
+Goto Dashboard -> Project -> Access and Security
 
 ## Security Groups
 You should see a ‘default’ security group existing.  
