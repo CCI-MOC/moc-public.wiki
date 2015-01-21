@@ -23,5 +23,5 @@ Fill in details under Project Info -> Click Launch
 [[Assign Floating IP]]
 
 
-## Setup Instructions
+### Setup Instructions
 [[EC500 Instructions]]
