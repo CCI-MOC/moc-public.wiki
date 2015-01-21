@@ -11,7 +11,7 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 
 
 ### Cloud Computing Class
-* [[Prerequisites]]
+* [[Access Prerequisites]]
 * [[Access the RDO dashboard]]
 * [[Launch a VM on RDO]]
 
