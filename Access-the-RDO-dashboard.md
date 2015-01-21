@@ -1,5 +1,5 @@
 ## SetUp Proxy Server on your browser
-* Firefox:
+### Firefox 
 
 Goto Firefox -> Preferences -> Advanced -> Network  
 Click on Settings -> Enable Manual Proxy Config  
