@@ -16,5 +16,5 @@ Point your browser(with proxy server enabled) to http://140.247.152.207
 
 
    
-### Go back to the Main Instructions
+### Go back to the main instructions
 [[EC500 Instructions]]
