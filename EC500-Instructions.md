@@ -8,3 +8,4 @@ But first things first, there are a few pre-requisites. Please review the instru
 * [[Access the RDO dashboard]]
 * [[Launch the VM]]
 
+
