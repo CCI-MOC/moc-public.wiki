@@ -7,5 +7,6 @@ But first things first, there are a few pre-requisites. Please review the instru
 * [[Prerequisites]]
 * [[Access the RDO dashboard]]
 * [[Launch the VM]]
+* [[SSH to Cloud VM]]
 
 
