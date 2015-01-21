@@ -23,5 +23,8 @@ Fill in details under Project Info -> Click Launch
 [[Assign Floating IP]]
 
 
+### NEXT
+[[SSH to Cloud VM]]
+
 ### Setup Instructions
 [[EC500 Instructions]]
