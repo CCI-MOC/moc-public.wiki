@@ -44,5 +44,5 @@ Creating an Interface to Internal Network
 2. Under Network Topology you can see the Router connected to the external network.
 3. The router is connected to the Internal Network
 
-### Launch the VM instructions
+#### Launch the VM instructions
 [[Launch the VM]]
