@@ -14,5 +14,7 @@ Fill in details under Project Info -> Click Launch
 ## Create an Image
    You can create your own vm image using external links or use an existing image to spin up new instances.
    [[Images]]
-## Network Setup
+## Private Network
+[[Set Up Private Network]]
 ## Create an Instance
+[[Spin up VM]]
