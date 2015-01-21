@@ -12,6 +12,9 @@ SOCKS HOST: “localhost” Port <port-number>  //ensure port number is greater 
 Point your browser(with proxy server enabled) to http://140.247.152.207  
 If you can see Red Hat's OpenStack dashboard Awesome !
 
+## Login to RDO Dashboard
+Use your openstack user credentials to login.
+
 
 
 
