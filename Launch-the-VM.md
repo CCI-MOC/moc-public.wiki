@@ -12,5 +12,7 @@
    Need to configure the Security Group , Set up a KeyPair for Authentication and allocate Floating IP's to Project.  
    [[Access and Security]]
 ## Create an Image
+   You can create your own vm image using external links or use an existing image to spin up new instances.
+   [[Images]]
 ## Network Setup
 ## Create an Instance
