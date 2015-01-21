@@ -7,3 +7,7 @@ Navigate to Project -> Compute Panel -> Instances
 2. Associate Floating IP's
 3. Choose an IP address from the drop down list, if None exists then you can create new ones.
 4. Click on Associate.
+
+
+#### Launch the VM instructions
+[[Launch the VM]]
