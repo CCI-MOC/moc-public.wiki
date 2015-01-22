@@ -24,7 +24,6 @@ You can see the new Image created under Project -> Images.
 You can see three small tabs before "Create Image".
 Click on Public  
 You can see a list of Images which can be accessed by anyone.  
-Note: Do not delete this images. If you want to , then create your own images and delete those.  
 You can click on Images and see more details about the same.
 
 ### Launch the VM instructions
