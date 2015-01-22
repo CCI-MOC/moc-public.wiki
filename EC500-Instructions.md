@@ -5,7 +5,7 @@ So you are a student and excited to get access  to a cloud computing environment
 But first things first, there are a few pre-requisites. Please review the instructions!
 
 * [[Prerequisites]]
-* [[Access the RDO dashboard]]
+* [[Access the OpenStack dashboard]]
 * [[Launch the VM]]
 * [[SSH to Cloud VM]]
 
