@@ -1,12 +1,19 @@
 ## SetUp Proxy Server on your browser
 ### Firefox 
 
-Goto Firefox -> Preferences -> Advanced -> Network  
+First, pick a local port number to act as your socks proxy port. We'll call it `$SOCKS_PORT_NUMBER`
+
+Go to Firefox -> Preferences -> Advanced -> Network  
 Click on Settings -> Enable Manual Proxy Config  
-SOCKS HOST: “localhost” Port <port-number>  //ensure port number is greater than 1024 and this would be used for port forwarding
+SOCKS HOST: “localhost” Port $SOCKS_PORT_NUMBER  //ensure port number is greater than 1024
 
 ## SSH Port Forwarding to get access to the SSH-Gateway
-  ssh -D "port-number" "ssh user-login"@140.247.152.200  #the ssh user name would be one from Checklist point 2.
+    ssh -D $SOCKS_PORT_NUMBER $BU_USERNAME@140.247.152.200  #the ssh user name would be one from Checklist point 2.
+
+The first time you ssh in, you should receive this message (the keys should match):
+
+    The authenticity of host '140.247.152.200 (140.247.152.200)' can't be established.
+    ECDSA key fingerprint is 58:5d:2f:a4:44:d6:71:0c:5a:85:ac:96:14:1c:e4:71.
 
 ## View the RDO Dashboard  
 Point your browser(with proxy server enabled) to http://140.247.152.207  
@@ -14,10 +21,6 @@ If you can see Red Hat's OpenStack dashboard Awesome !
 
 ## Login to RDO Dashboard
 Use your openstack user credentials to login.
-
-
-
-
 
 ### NEXT
 [[Launch the VM]]
