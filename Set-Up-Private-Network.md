@@ -8,7 +8,7 @@ Click on Create Network
 Network Name: "internal-net-name"  
 Subnet:   
      Subnet Name:  "subnet-your-name"
-     Network Address:  192.168.<range>.0/24  where range can be 100 or 200   
+     Network Address:  192.168.'range'.0/24  where range can be 100 or 200   
      IP version: IPV4  
      Gateway IP:  (can give an IP or it would be automatically allocated)  
 
