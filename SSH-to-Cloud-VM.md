@@ -1,6 +1,6 @@
 ## Background
 Let set up ssh port forwarding.  
-This will enable us to ssh into the new vm which you just spawned on the RDO cloud from your local machine.  
+This will enable us to ssh into the new vm which you just spawned on the OpenStack cluster from your local machine.  
 
 ## SSH Instructions
 These instructions are tested on MacOSX 10.9.5  
