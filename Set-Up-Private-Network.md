@@ -38,7 +38,8 @@ Creating an Interface to Internal Network
        Subnet: <subnet which you created during Setup of Private Network>  
        IP Address: Optional, If this value is not set, then by default,
        the first host IP address in the subnet is used by OpenStack Networking.    
-4. Click on Add Interface  
+4. Click on Add Interface
+  
 ### Checklist
 1. Under Routers you can see the external network listed next to the new router.
 2. Under Network Topology you can see the Router connected to the external network.
