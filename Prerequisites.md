@@ -7,7 +7,7 @@ Once you have followed instructions on this page you should have the credentials
 ## Operating System tested:
 * MacOSX - tested 
 * Linux any flavor - steps should be similar
-* Windows - talk to TA
+* Windows - preferably use an Ubuntu VM or talk to TA
 
 ## Checklist
 The TA's should provide you the required credentials for the following things.
