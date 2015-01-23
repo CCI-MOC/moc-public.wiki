@@ -1,7 +1,7 @@
 ## Background:
    To get access the Cloud Computing environment - we have OpenStack running on our infrastructure, you would need to have your ssh keys installed. Talk to TA or refer to BlackBoard on the same.
 
-Once you have followed instructions on this page you should have the credentials to access the RDO's dashboard form your browser.
+Once you have followed instructions on this page you should have the credentials to access the OpenStack dashboard form your browser.
 
 ## System Requirements:
 ## Operating System tested:
