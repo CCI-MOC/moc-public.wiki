@@ -24,6 +24,3 @@ Use your openstack user credentials to login. (your BU username and the password
 
 ### NEXT
 [[Launching a VM]]
-  
-### Setup Instructions
-[[EC500 Instructions]]
