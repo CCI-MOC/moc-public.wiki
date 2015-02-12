@@ -23,7 +23,7 @@ If you can see OpenStack dashboard Awesome !
 Use your openstack user credentials to login. (your BU username and the password you received from us)
 
 ### NEXT
-[[Launch the VM]]
+[[Launching a VM]]
   
 ### Setup Instructions
 [[EC500 Instructions]]
