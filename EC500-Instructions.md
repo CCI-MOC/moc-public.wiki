@@ -6,7 +6,7 @@ But first things first, there are a few pre-requisites. Please review the instru
 
 * [[Prerequisites]]
 * [[Access the OpenStack dashboard]]
-* [[Launch the VM]]
+* [[Launching a VM]]
 * [[SSH to Cloud VM]]
 
 
