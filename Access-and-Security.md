@@ -34,20 +34,20 @@ Options:
 
 OR
    
-   #### Import a Key Pair
-   Prerequisite ssh is installed in your system
+   #### Import a Key Pair  
+   Prerequisite ssh is installed in your system  
 
-    $ cd  ~/.ssh/  
-    $ ssh-keygen -t rsa -f "your-name".cloud.key 
+   $ cd  ~/.ssh/  
+   $ ssh-keygen -t rsa -f "your-name".cloud.key 
  
-    You would be prompted for passphrase  # Remember this (Important).  
-    This creates two files:  
-    cloud.key //private key - don’t share this with anyone  
-    cloud.key.pub  // this is your public key    
+   You would be prompted for passphrase  # Remember this (Important).  
+   This creates two files:  
+   cloud.key //private key - don’t share this with anyone  
+   cloud.key.pub  // this is your public key    
 
-    On your terminal:  
-    $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard     
-    Paste the content in the "Public Key" text box.     
+   On your terminal:  
+   $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard     
+   Paste the content in the "Public Key" text box.     
 
 #### Adding ssh key to ssh-agent
 Start ssh-agent in background  
