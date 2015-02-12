@@ -6,7 +6,7 @@ Click on Manage Rules // you might see some existing rules.
 #### Add a Rule to allow incoming ssh connections(22/tcp)  
 Options:  
      Rule: Custom TCP Rule  
-     Direction: Ingress  
+     Direction: Ingress (Allow incoming network traffic) 
      Open Port: Port  
      Port: 22  
      Remote: CIDR  
