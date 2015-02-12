@@ -20,7 +20,7 @@ Point your browser(with proxy server enabled) to http://140.247.152.207
 If you can see OpenStack dashboard Awesome !
 
 ## Login to OpenStack Dashboard
-Use your openstack user credentials to login.
+Use your openstack user credentials to login. (your BU username and the password you received from us)
 
 ### NEXT
 [[Launch the VM]]
