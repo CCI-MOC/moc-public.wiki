@@ -34,11 +34,12 @@ Options:
     3. Respond to the prompt to download the key pair.  
 
 OR
+   
     #### Import a Key Pair
     Prerequisite ssh is installed in your system
 
-        $ cd  ~/.ssh/  
-        $ ssh-keygen -t rsa -f "your-name".cloud.key 
+    $ cd  ~/.ssh/  
+    $ ssh-keygen -t rsa -f "your-name".cloud.key 
  
     You would be prompted for passphrase  # Remember this (Important).  
     This creates two files:  
