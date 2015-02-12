@@ -24,10 +24,14 @@ Options:
 ## Create Or Import a Key Pair
    Access and Security -> Key Pair tab
 
+* Either Create a new Key Pair OR Import an existing Key Pair.
+
 #### Create a Key Pair
 1. Click Create Keypair.
 2. In the Create Keypair dialog box, enter a name for your key pair, and click Create Keypair.
 3. Respond to the prompt to download the key pair.  
+
+OR
 
 #### Import a Key Pair
 Prerequisite ssh is installed in your system
