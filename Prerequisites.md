@@ -10,10 +10,10 @@ Once you have followed instructions on this page you should have the credentials
 * Windows - preferably use an Ubuntu VM or talk to TA
 
 ## Checklist
-Ensure that you have provided the following information to your instructor (Jason Hennessey: henn_at_bu_dot_edu):
-* Your ssh key is emailed to henn_at_bu_dot_edu.
-* Upon providing your ssh key, you will be given a user-name and password to login to the ssh-gateway (necessary steps will be explained later).
-* You will also be given a user-name and password to login to OpenStack.
+Ensure that you have completed the following steps:
+* Your ssh key is emailed to Jason Hennessey: henn_at_bu_dot_edu .
+* Upon providing your ssh key, you can login to the ssh-gateway (necessary steps will be explained later) using your bu username.
+* You will also be given a password to login to OpenStack.
 
 ### NEXT
 [[Access the OpenStack dashboard]]
