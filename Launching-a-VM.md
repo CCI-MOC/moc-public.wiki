@@ -23,6 +23,3 @@ A user Project having your group-project name should already exist.
 
 ### NEXT
 [[SSH to Cloud VM]]
-
-### Setup Instructions
-[[EC500 Instructions]]
