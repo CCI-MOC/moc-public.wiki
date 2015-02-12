@@ -32,8 +32,8 @@ Options:
    2. In the Create Keypair dialog box, enter a name for your key pair, and click Create Keypair.
    3. Respond to the prompt to download the key pair.  
 
-OR
-   
+   OR
+
    #### Import a Key Pair  
    Prerequisite ssh is installed in your system  
 
