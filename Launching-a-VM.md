@@ -9,7 +9,8 @@ A user Project having your group-project name should already exist.
 ## Configure Security Group
    Need to configure the Security Group , Set up a KeyPair for Authentication and allocate Floating IP's to Project.  
    [[Access and Security]]
-## Create an Image
+
+## Selecting or Creating an Image
    You can create your own vm image using external links or use an existing image to spin up new instances.  
    [[Images]]
 ## Private Network
