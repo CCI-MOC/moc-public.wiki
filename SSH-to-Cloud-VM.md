@@ -1,5 +1,6 @@
 ## Background
-Let set up ssh port forwarding.  
+Lets set up ssh port forwarding. 
+ 
 This will enable us to ssh into the new vm which you just spawned on the OpenStack cluster from your local machine.  
 
 ## SSH Instructions
