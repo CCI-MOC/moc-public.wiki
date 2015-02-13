@@ -46,4 +46,4 @@ Creating an Interface to Internal Network
 3. The router is connected to the Internal Network
 
 #### Launch the VM instructions
-[[Launch the VM]]
+[[Launching a VM]]
