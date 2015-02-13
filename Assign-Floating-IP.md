@@ -10,4 +10,4 @@ Navigate to Project -> Compute Panel -> Instances
 
 
 #### Launch the VM instructions
-[[Launch the VM]]
+[[Launching a VM]]
