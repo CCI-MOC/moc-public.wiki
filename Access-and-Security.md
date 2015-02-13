@@ -64,5 +64,5 @@ Goto Project -> Access and Security -> Floating IPs tab
 3. Click on Allocate IP below the Project Quotas.  
 
 ### Launch VM instructions
-[[Launch the VM]]
+[[Launching a VM]]
      
