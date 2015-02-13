@@ -28,4 +28,4 @@ Choose the Private Network name you just created.
 you would be redirected to Instances tab and can see the VM spawning.
 
 #### Launch the VM instructions
-[[Launch the VM]]
+[[Launching a VM]]
