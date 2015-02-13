@@ -27,4 +27,4 @@ You can see a list of Images which can be accessed by anyone.
 You can click on Images and see more details about the same.
 
 ### Launch the VM instructions
-[[Launch the VM]]
+[[Launching a VM]]
