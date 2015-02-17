@@ -1,3 +1,11 @@
+## Image Options
+On Project-> Compute -> Images:  
+You can view multiple images listed under the Public tab(next to Create Image).  
+Some of the common images which you can use to launch a vm are:
+1. Ubuntu
+2. CentOS
+3. Red Hat Enterprise Linux(RHEL)  
+
 ## Background
 Create an Image or Use an Existing Image  
 
