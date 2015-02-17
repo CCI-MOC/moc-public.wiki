@@ -9,4 +9,9 @@ But first things first, there are a few pre-requisites. Please review the instru
 * [[Launching a VM]]
 * [[SSH to Cloud VM]]
 
+Check the following page for common troubleshooting faqs:  
+* [[Troubleshooting Guide]]
+
+
+
 
