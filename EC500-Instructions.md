@@ -12,6 +12,7 @@ But first things first, there are a few pre-requisites. Please review the instru
 Check the following page for common troubleshooting faqs:  
 * [[Troubleshooting Guide]]
 
-
+References:
+* [[OpenStack Glossary]]
 
 
