@@ -34,5 +34,3 @@ just browse around.
 ### NEXT
 
 [[Dashboard Overview]]
-
-[[Launching a VM]]
