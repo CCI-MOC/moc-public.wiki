@@ -1,9 +1,11 @@
 Navigate to Project -> Compute -> Access and Security
 
 ## Security Groups
-Navigate to Security Groups.  
+Navigate to Security Groups tab.  
 You should see a ‘default’ security group existing.  
-Click on Manage Rules // you might see some existing rules.  
+
+<img src=http://i.imgur.com/difGeQ6.png>  
+ 
 #### Add a Rule to allow incoming ssh connections(22/tcp)  
 Options:  
      Rule: Custom TCP Rule  
