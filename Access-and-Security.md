@@ -43,7 +43,7 @@ You should be able to see the new rule under Security Group Rules.
    #### Import a Key Pair  
    Prerequisite ssh is installed in your system 
 
-   <img src=http://i.imgur.com/bLNxOmy>  
+   <img src=http://i.imgur.com/bLNxOmy.png>  
    
    Open a terminal and follow the below instructions.
    $ cd  ~/.ssh/  
