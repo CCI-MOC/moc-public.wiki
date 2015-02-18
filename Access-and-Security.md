@@ -6,6 +6,14 @@ You should see a ‘default’ security group existing.
 
 <img src=http://i.imgur.com/difGeQ6.png>  
  
+#### Manage Rules
+Click on Manage Rules under the Actions tab.
+You would be able to see some existing rules like the following.
+
+<img src=http://i.imgur.com/URGGgPE.png>    
+
+Let create a new rule.
+
 #### Add a Rule to allow incoming ssh connections(22/tcp)  
 Options:  
      Rule: Custom TCP Rule  
