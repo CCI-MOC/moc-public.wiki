@@ -18,7 +18,7 @@ Let create a new rule. Click on Add Rule.
 
 <img src=http://i.imgur.com/WnRhAy9.png>  
 
-You should be able to see the new rule under Manage Rules.  
+You should be able to see the new rule under Security Group Rules.  
 
 #### Create Or Import a Key Pair
    Access and Security -> Key Pair tab
@@ -28,13 +28,15 @@ You should be able to see the new rule under Manage Rules.
 
    #### Create a Key Pair
    1. Click Create Keypair.
-   2. In the Create Keypair dialog box, enter a name for your key pair, and click Create Keypair.
-   3. Respond to the prompt to download the key pair.  
+   <img src=http://i.imgur.com/WnRhAy9.png> 
+   2. Respond to the prompt to download the key pair.  
 
    OR
 
    #### Import a Key Pair  
-   Prerequisite ssh is installed in your system  
+   Prerequisite ssh is installed in your system 
+
+   <img src=http://i.imgur.com/WnRhAy9.png>  
 
    $ cd  ~/.ssh/  
    $ ssh-keygen -t rsa -f "your-name".cloud.key 
