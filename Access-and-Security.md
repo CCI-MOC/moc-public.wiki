@@ -1,6 +1,6 @@
 Navigate to Project -> Compute -> Access and Security
 
-## Security Groups
+#### Security Groups
 Navigate to Security Groups tab.  
 You should see a ‘default’ security group existing.  
 
