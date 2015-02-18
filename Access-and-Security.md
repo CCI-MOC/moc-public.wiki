@@ -69,10 +69,21 @@ $ ssh-add ~/.ssh/"new-key"  #the private key
 ## Allocate Floating IP's to Project
 Floating IPs allow virtual machine instances to be accessed from outside of the openstack network. Floating IPs can be allocated to a project before or after launching an instance.
 
-Goto Project -> Access and Security -> Floating IPs tab  
-1. Click on "Allocate IP to Project" button.  
-2. Under Pool list choose the external network, e.g., Pubnet1.  
-3. Click on Allocate IP below the Project Quotas.  
+Your project is assigned one floating IP. You need to allocate the IP to your Project.
+
+Goto Project -> Access and Security -> Floating IPs tab
+ 
+<img src=http://i.imgur.com/VvaAa0l.png>
+  
+Click on "Allocate IP to Project" button.  
+
+<img src=http://i.imgur.com/VvaAa0l.png>  
+
+Click on Allocate IP below the Project Quotas. 
+
+You can see the new Floating IP assigned to your Project under Floating IP's tab.
+
+<img src=http://i.imgur.com/VvaAa0l.png> 
 
 ### Launch VM instructions
 [[Launching a VM]]
