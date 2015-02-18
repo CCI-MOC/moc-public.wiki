@@ -1,6 +1,5 @@
-## OpenStack Dashboard Overview
-   * On the top you can see some tabs: Project, Admin and Settings
-   * If you are on Projects you can see OpenStack project panels like: Compute, Network, Object Store, Orchestration.
+## Overview
+
   
 ## Create a Project
 A user Project having your group-project name should already exist.
