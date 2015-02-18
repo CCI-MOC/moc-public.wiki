@@ -57,8 +57,8 @@ You should be able to see the new rule under Security Group Rules.
    On your terminal:  
    $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard 
     
-   Paste the content in the "Public Key" text box.
-   Also give a name in the "Key Pair Name" Box.     
+   Paste the content in the "Public Key" text box.  
+   Also give a name in the "Key Pair Name" Box.       
 
 #### Adding ssh key to ssh-agent
 Start ssh-agent in background  
