@@ -83,7 +83,7 @@ Click on Allocate IP below the Project Quotas.
 
 You can see the new Floating IP assigned to your Project under Floating IP's tab.
 
-<img src=http://i.imgur.com/VvaAa0l.png> 
+<img src=http://i.imgur.com/oRs9O7o.png>   
 
 ### Launch VM instructions
 [[Launching a VM]]
