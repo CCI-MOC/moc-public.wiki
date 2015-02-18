@@ -31,6 +31,5 @@ just browse around.
 
 <img src=http://i.imgur.com/ZTK0J5i.png>  
 
-####PREV                                                                                         #### NEXT
-
-[[Prerequisites]]                                                                           [[Dashboard Overview]]
+#### NEXT PAGE
+[[Dashboard Overview]]
