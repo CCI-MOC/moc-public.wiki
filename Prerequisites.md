@@ -17,6 +17,3 @@ Ensure that you have completed the following steps:
 
 ### NEXT
 [[Access the OpenStack dashboard]]
-
-### BACK
-[[EC500 Instructions]]
