@@ -32,4 +32,7 @@ just browse around.
 <img src=http://i.imgur.com/ZTK0J5i.png>  
 
 ### NEXT
+
+[[Dashboard Overview]]
+
 [[Launching a VM]]
