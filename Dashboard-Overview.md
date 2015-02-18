@@ -9,6 +9,8 @@ Navigate: Project->Compute->Overview
 
 <img src=http://i.imgur.com/ZTK0J5i.png> 
 
+You can browse the different tabs under Compute like Instances etc.
+
 ### Network Panel
 
 Navigate: Project->Network->Network Topology   
