@@ -1,18 +1,23 @@
 ## OpenStack Dashboard Overview
+
    * On the top you can see some tabs: Project, Admin and Settings
    * When you login you should be able to view overview of different resources under the Compute panel.
 
 ### Compute Panel
+
 Navigate: Project->Compute->Overview  
 
 <img src=http://i.imgur.com/ZTK0J5i.png> 
 
 ### Network Panel
-Navigate: Project->Network->Network Topology  
+
+Navigate: Project->Network->Network Topology 
+An external public network should already be created. In our case its called pubnet1.  
 
 <img src=http://i.imgur.com/3pR0ysT.png> 
 
 ### Object Store Panel
+
 Navigate: Project->Object Store->Container  
 
 <img src=http://i.imgur.com/JIk9zUE.png> 
