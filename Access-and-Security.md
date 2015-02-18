@@ -16,7 +16,7 @@ Let create a new rule. Click on Add Rule.
 
 #### Add a Rule to allow incoming ssh connections(22/tcp)  
 
-<img src=http://i.imgur.com/Oy5Gvjl.png>  
+<img src=http://i.imgur.com/WnRhAy9.png>  
 
 #### Create Or Import a Key Pair
    Access and Security -> Key Pair tab
