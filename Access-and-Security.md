@@ -33,7 +33,8 @@ You should be able to see the new rule under Security Group Rules.
    <img src=http://i.imgur.com/WnRhAy9.png> 
 
    2. Respond to the prompt to download the key pair.
-     <img src=http://i.imgur.com/emlemRK.png>   
+
+   <img src=http://i.imgur.com/emlemRK.png>   
 
    Look at instructions under adding ssh key to ssh-agent.  
 
