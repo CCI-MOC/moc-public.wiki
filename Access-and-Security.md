@@ -77,7 +77,7 @@ Goto Project -> Access and Security -> Floating IPs tab
   
 Click on "Allocate IP to Project" button.  
 
-<img src=http://i.imgur.com/VvaAa0l.png>  
+<img src=http://i.imgur.com/yapQW8B.png>  
 
 Click on Allocate IP below the Project Quotas. 
 
