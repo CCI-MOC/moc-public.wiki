@@ -24,7 +24,12 @@ You should see the following screen.
 If you can see OpenStack dashboard Awesome !
 
 ## Login to OpenStack Dashboard
-Use your openstack user credentials to login. (your BU username and the password you received from us)
+Use your openstack user credentials to login. (your BU username and the password you received from us)  
+
+Once you login you should see an overview of the resources like instances(vms), CPU, RAM etc. Take some time to
+just browse around.
+
+<img src=http://i.imgur.com/ZTK0J5i.png>  
 
 ### NEXT
 [[Launching a VM]]
