@@ -37,7 +37,7 @@ You should be able to see the new rule under Security Group Rules.
 
    Look at instructions under adding ssh key to ssh-agent.  
 
-   OR
+   #### OR
 
    #### Import a Key Pair  
    Prerequisite ssh is installed in your system 
