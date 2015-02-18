@@ -1,24 +1,24 @@
-## Overview
+### Overview
 To launch the vm on moc cluster follow the instructions on this page.
 
-## Project
+### Project
 A user Project having your group-project name should already exist.
    
-## Configure Security Group
+### Configure Security Group
    Need to configure the Security Group , Set up a KeyPair for Authentication and allocate Floating IP's to Project.  
    [[Access and Security]]
 
-## Selecting or Creating an Image
+### Selecting or Creating an Image
    You can create your own vm image using external links or use an existing image to spin up new instances.  
    [[Images]]
-## Private Network
+### Private Network
 [[Set Up Private Network]]
-## Create an Instance
+### Create an Instance
 [[Spin up VM]]
 
-## Assign Floating IP to Instance
+### Assign Floating IP to Instance
 [[Assign Floating IP]]
 
 
-### NEXT
+#### NEXT
 [[SSH to Cloud VM]]
