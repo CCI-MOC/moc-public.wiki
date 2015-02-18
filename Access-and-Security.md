@@ -43,8 +43,9 @@ You should be able to see the new rule under Security Group Rules.
    #### Import a Key Pair  
    Prerequisite ssh is installed in your system 
 
-   <img src=http://i.imgur.com/WnRhAy9.png>  
-
+   <img src=http://i.imgur.com/bLNxOmy>  
+   
+   Open a terminal and follow the below instructions.
    $ cd  ~/.ssh/  
    $ ssh-keygen -t rsa -f "your-name".cloud.key 
  
@@ -54,8 +55,10 @@ You should be able to see the new rule under Security Group Rules.
    cloud.key.pub  // this is your public key    
 
    On your terminal:  
-   $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard     
-   Paste the content in the "Public Key" text box.     
+   $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard 
+    
+   Paste the content in the "Public Key" text box.
+   Also give a name in the "Key Pair Name" Box.     
 
 #### Adding ssh key to ssh-agent
 Start ssh-agent in background  
