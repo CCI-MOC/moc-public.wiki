@@ -15,24 +15,10 @@ You would be able to see some existing rules like the following.
 Let create a new rule. Click on Add Rule.
 
 #### Add a Rule to allow incoming ssh connections(22/tcp)  
-Options:  
-     Rule: Custom TCP Rule  
-     Direction: Ingress (Allow incoming network traffic from outside)     
-     Open Port: Port  
-     Port: 22  
-     Remote: CIDR  
-     CIDR:   0.0.0.0/0  
 
-#### Add a Rule to allow incoming ICMP connections:
-Options:  
-    Rule: Custom ICMP  
-    Direction: Ingress  
-    Type:   -1  
-    Code:  -1  
-    Remote: CIDR  
-    CIDR: 0.0.0.0/0 
+<img src=http://i.imgur.com/Oy5Gvjl.png>  
 
-## Create Or Import a Key Pair
+#### Create Or Import a Key Pair
    Access and Security -> Key Pair tab
 
 * Either Create a new Key Pair OR Import an existing Key Pair.
