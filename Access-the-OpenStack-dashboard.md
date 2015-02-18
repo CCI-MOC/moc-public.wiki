@@ -19,7 +19,7 @@ The first time you ssh in, you should receive this message (the keys should matc
 Point your browser(with proxy server enabled) to http://140.247.152.207  
 You should see the following screen.  
 
-![OpenStack Dasboard !]<img src=http://i.imgur.com/jILo3.png>
+![OpenStack Dasboard !]<img src=http://i.imgur.com/6MsO98m.png>
 
 If you can see OpenStack dashboard Awesome !
 
