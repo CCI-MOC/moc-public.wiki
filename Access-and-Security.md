@@ -12,7 +12,7 @@ You would be able to see some existing rules like the following.
 
 <img src=http://i.imgur.com/JzHIUbD.png>      
 
-Let create a new rule.
+Let create a new rule. Click on Add Rule.
 
 #### Add a Rule to allow incoming ssh connections(22/tcp)  
 Options:  
