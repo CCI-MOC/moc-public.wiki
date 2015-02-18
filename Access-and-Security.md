@@ -18,6 +18,8 @@ Let create a new rule. Click on Add Rule.
 
 <img src=http://i.imgur.com/WnRhAy9.png>  
 
+You should be able to see the new rule under Manage Rules.  
+
 #### Create Or Import a Key Pair
    Access and Security -> Key Pair tab
 
