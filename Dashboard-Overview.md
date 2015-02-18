@@ -8,8 +8,8 @@
 
 ### Network Panel
 
-<img src=http://i.imgur.com/ZTK0J5i.png> 
+<img src=http://i.imgur.com/3pR0ysT.png> 
 
 ### Object Store Panel
 
-<img src=http://i.imgur.com/ZTK0J5i.png> 
+<img src=http://i.imgur.com/JIk9zUE.png> 
