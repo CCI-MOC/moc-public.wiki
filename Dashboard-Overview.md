@@ -22,4 +22,7 @@ An external public network should already be created. In our case its called pub
 
 Navigate: Project->Object Store->Container  
 
-<img src=http://i.imgur.com/JIk9zUE.png> 
+<img src=http://i.imgur.com/JIk9zUE.png>   
+
+#### NEXT PAGE
+[[Launching-a-VM]]
