@@ -1,7 +1,7 @@
 ## Overview
+To launch the vm on moc cluster follow the instructions on this page.
 
-  
-## Create a Project
+## Project
 A user Project having your group-project name should already exist.
 
 ## Instructions to Follow before you can launch the VM    
