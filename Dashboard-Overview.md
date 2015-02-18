@@ -11,7 +11,7 @@ Navigate: Project->Compute->Overview
 
 ### Network Panel
 
-Navigate: Project->Network->Network Topology 
+Navigate: Project->Network->Network Topology   
 An external public network should already be created. In our case its called pubnet1.  
 
 <img src=http://i.imgur.com/3pR0ysT.png> 
