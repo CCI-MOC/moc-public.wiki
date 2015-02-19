@@ -17,7 +17,7 @@ Subnet Details:
 
 ## Router Setup
 Router acts as a gateway for external connectivity.  
-Navigate to Project -> Network drop down -> Routers
+Navigate to Project -> Network -> Routers
 
 ### Create Router
 Click on Create Router  
