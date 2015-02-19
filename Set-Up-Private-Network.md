@@ -52,9 +52,9 @@ Click on Set Gateway.
 Creating an Interface to Internal Network
 Navigate to Project -> Network -> Routers
 
-Click on the new router you just created.
+Click on the new router you just created , in my example "router-test".
 
-<img src=http://i.imgur.com/Rwaybcf.png>
+<img src=http://i.imgur.com/j4kNfCX.png>
 
 Under the Interfaces -> Click on Add Interface
 
