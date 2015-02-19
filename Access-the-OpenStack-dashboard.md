@@ -8,7 +8,7 @@ Click on Settings -> Enable Manual Proxy Config
 SOCKS HOST: “localhost” Port $SOCKS_PORT_NUMBER  //ensure port number is greater than 1024
 
 ## SSH Port Forwarding to get access to the SSH-Gateway
-    ssh -D $SOCKS_PORT_NUMBER $BU_USERNAME@140.247.152.200  #the ssh user name would be one from Checklist point 2.
+    ssh -D $SOCKS_PORT_NUMBER $BU_USERNAME@140.247.152.200 -N  #the ssh user name would be one from Checklist point 2.
 
 The first time you ssh in, you should receive this message (the keys should match):
 
