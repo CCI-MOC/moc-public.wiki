@@ -18,6 +18,8 @@ Enable DHCP under Subnet Details:
 
 <img src=http://i.imgur.com/Hz1ShP4.png> 
 
+Click on Create.
+
 If you go back to Network Topology you should see your virtual private network 
 next to the public network.  
 
