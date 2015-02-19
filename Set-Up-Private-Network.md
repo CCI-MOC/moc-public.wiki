@@ -4,16 +4,18 @@ You can view how your network topology looks like under Project -> Network -> Ne
 <img src=http://i.imgur.com/3pR0ysT.png>   
 
 ## Network Setup
-Click on Create Network  
-Network Name: "internal-net-name"  
-Subnet:   
-     Subnet Name:  "subnet-your-name"
-     Network Address:  192.168.'range'.0/24  where range can be 100 or 200   
-     IP version: IPV4  
-     Gateway IP:  (can give an IP or it would be automatically allocated)  
+Click on Create Network
+  
+Give a Network Name:
+<img src=http://i.imgur.com/3pR0ysT.png> 
 
-Subnet Details:
-     Enable DHCP # Leave other text boxes blank
+Fill in subnet info:
+
+<img src=http://i.imgur.com/3pR0ysT.png> 
+
+Enable DHCP under Subnet Details:
+
+<img src=http://i.imgur.com/3pR0ysT.png> 
 
 ## Router Setup
 Router acts as a gateway for external connectivity.  
