@@ -1,31 +1,31 @@
 ##Background
-Navigate to Project -> Images 
-Considering that you added an image to your project, you should see an image or can launch an instance using Public Images.
 
-## Start an Instance
-1. Just Click on Launch next to your image or the public image.
-2. Launch Instance Window:
+To start a VM, we need to use some base image. We will do this from the Public images accessible to us.
+Navigate: Project -> Compute -> Images -> Click on the Public tab
 
-3. Details tab:
-Availability Zone: Nova (should be default)  
-Instance Name: # Give an instance name.  
-Flavor: Choose a Flavor relevant to your project.  
-Instance Count: 1  
-Instance Boot Source: Boot from Image (First Option).  
-Image Name: # already existing  
+## Launch an Instance
+Click on Launch next to the public image.
 
-4. Access and Security tab:
- If not already selected choose the key-pair name.  
+Fill in VM Details  
+<img src=http://i.imgur.com/1FyQI5h.png> 
 
-5. Networking:
-Choose the Private Network name you just created.
+Access and Security:
+If not already selected choose the key-pair name.
+  
+<img src=http://i.imgur.com/FV0ACVj.png> 
 
-6. Ignore other tabs:
+Networking:
+Choose the Private Network name you just created.  
+Just drag and drop from the Available Networks.
 
-7. Click on Launch
+<img src=http://i.imgur.com/nGUk8Qv.png> 
+Ignore other tabs:
 
-### Checklist
-you would be redirected to Instances tab and can see the VM spawning.
+Click on Launch
+
+On a Successful launch you would be redirected to Instances tab and can see the VM spawning.
+
+<img src=http://i.imgur.com/h2V5EnF.png>
 
 #### Launch the VM instructions
 [[Launching a VM]]
