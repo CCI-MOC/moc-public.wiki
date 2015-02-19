@@ -32,7 +32,7 @@ Give Router Name: router-"project-name"
 
 <img src=http://i.imgur.com/lDlSD3A.png> 
   
-You can see the new router created  under the Network Topology
+You can see the new router created  under the Network Topology.  
 and also even under Project -> Network -> Routers.
 
 <img src=http://i.imgur.com/uqarUe9.png>
@@ -40,7 +40,7 @@ and also even under Project -> Network -> Routers.
 ### Set Router Gateway
 Navigate to Project -> Network -> Routers.
 
-Need to setup a gateway to attach router to the Public Network.    
+Need to setup a gateway to attach router to the Public Network.      
 For the new router you just created, click on "Set Gateway" under Actions box.  
 Choose the external network "pubnet1".  
   
