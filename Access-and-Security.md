@@ -30,7 +30,7 @@ You should be able to see the new rule under Security Group Rules.
 
    1. Click Create Keypair.
 
-   <img src=http://i.imgur.com/WnRhAy9.png> 
+   <img src=http://i.imgur.com/CSltnVH.png>   
 
    2. Respond to the prompt to download the key pair.
 
