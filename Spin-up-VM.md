@@ -23,7 +23,8 @@ Ignore other tabs:
 
 Click on Launch
 
-On a Successful launch you would be redirected to Instances tab and can see the VM spawning.
+On a successful launch you would be redirected to Compute ->Instances tab  
+and can see the VM spawning.
 
 <img src=http://i.imgur.com/h2V5EnF.png>
 
