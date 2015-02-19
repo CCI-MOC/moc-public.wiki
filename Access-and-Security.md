@@ -62,7 +62,7 @@ You should be able to see the new rule under Security Group Rules.
 
 #### Adding ssh key to ssh-agent
 Start ssh-agent in background  
-$ eval “$(ssh-agent  -s)"  
+$ eval "$(ssh-agent  -s)"  
 Agent pid 5966  
 $ ssh-add ~/.ssh/"new-key"  #the private key  
 
