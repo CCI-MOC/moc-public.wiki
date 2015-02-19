@@ -25,13 +25,12 @@ next to the public network.
 
 <img src=http://i.imgur.com/Rwaybcf.png> 
 
-## Router Setup
-Router acts as a gateway for external connectivity.  
-Navigate to Project -> Network -> Routers
-
 ### Create Router
+Router acts as a gateway for external connectivity. 
 While under Network Topology page click on Create Router.  
-Router Name: router-<project-name>  
+Give Router Name: router-"project-name"  
+
+<img src=http://i.imgur.com/Rwaybcf.png> 
   
 You can see the new router created  under the Network Topology
 and also even under Project -> Network -> Routers.
