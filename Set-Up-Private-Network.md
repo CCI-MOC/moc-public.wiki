@@ -64,8 +64,8 @@ Choose the subnet from drop down list.
 
 Click on Add Interface
 
-Under Interface you can see the a new entry with an IP address assigned to it. 
-The status shows as "DOWN". This will not affect your existing setup.
+Under Interface you can see a new entry with an IP address assigned to it. 
+The status shows as "DOWN" always. This will not affect your existing setup.
 
 <img src=http://i.imgur.com/wwmvxyt.png>
  
