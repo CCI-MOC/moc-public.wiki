@@ -43,7 +43,8 @@ Navigate to Project -> Network -> Routers.
 Need to setup a gateway to attach router to the Public Network.    
 For the new router you just created, click on "Set Gateway" under Actions box.  
 Choose the external network "pubnet1".  
-<img src=http://i.imgur.com/RBALYCGn.png>  
+  
+<img src=http://i.imgur.com/BALYCGn.png>  
 
 Click on Set Gateway.
 
