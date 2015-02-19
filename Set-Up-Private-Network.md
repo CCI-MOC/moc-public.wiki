@@ -6,16 +6,22 @@ You can view how your network topology looks like under Project -> Network -> Ne
 ## Network Setup
 Click on Create Network
   
-Give a Network Name:
-<img src=http://i.imgur.com/3pR0ysT.png> 
+Give a Network Name:  
 
-Fill in subnet info:
+<img src=http://i.imgur.com/GqESEUS.png> 
 
-<img src=http://i.imgur.com/3pR0ysT.png> 
+Fill in subnet info:  
 
-Enable DHCP under Subnet Details:
+<img src=http://i.imgur.com/92xk0IQ.png> 
 
-<img src=http://i.imgur.com/3pR0ysT.png> 
+Enable DHCP under Subnet Details:  
+
+<img src=http://i.imgur.com/Hz1ShP4.png> 
+
+If you go back to Network Topology you should see your virtual private network 
+next to the public network.  
+
+<img src=http://i.imgur.com/Rwaybcf.png> 
 
 ## Router Setup
 Router acts as a gateway for external connectivity.  
