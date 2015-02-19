@@ -1,6 +1,8 @@
 ## Background
 You can view how your network topology looks like under Project -> Network -> Network Topology
 
+<img src=http://i.imgur.com/3pR0ysT.png>   
+
 ## Network Setup
 Click on Create Network  
 Network Name: "internal-net-name"  
