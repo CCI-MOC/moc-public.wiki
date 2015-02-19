@@ -30,24 +30,26 @@ Router acts as a gateway for external connectivity.
 While under Network Topology page click on Create Router.  
 Give Router Name: router-"project-name"  
 
-<img src=http://i.imgur.com/Rwaybcf.png> 
+<img src=http://i.imgur.com/lDlSD3A.png> 
   
 You can see the new router created  under the Network Topology
 and also even under Project -> Network -> Routers.
 
-<img src=http://i.imgur.com/Rwaybcf.png>
+<img src=http://i.imgur.com/uqarUe9.png>
 
 ### Set Router Gateway
 Navigate to Project -> Network -> Routers.
-Need to setup a gateway to attach router to the Public Network.  
-For the new router you just created, click on "Set Gateway" under Actions box.  
 
-<img src=http://i.imgur.com/Rwaybcf.png>
+Need to setup a gateway to attach router to the Public Network.    
+For the new router you just created, click on "Set Gateway" under Actions box.  
+Choose the external network "pubnet1".  
+<img src=http://i.imgur.com/RBALYCGn.png>  
 
 Click on Set Gateway.
 
 ### Set Internal Interface
 Creating an Interface to Internal Network
+Navigate to Project -> Network -> Routers
 
 Click on the new router you just created.
 
@@ -55,18 +57,20 @@ Click on the new router you just created.
 
 Under the Interfaces -> Click on Add Interface
 
-<img src=http://i.imgur.com/Rwaybcf.png>
+Choose the subnet from drop down list.
+
+<img src=http://i.imgur.com/5lu0DYh.png>
 
 Click on Add Interface
 
-Under Routers you can see the external network listed next to the new router as follows. 
+Under Interface you can see the a new entry with an IP address assigned to it. 
 
-<img src=http://i.imgur.com/Rwaybcf.png>
+<img src=http://i.imgur.com/wwmvxyt.png>
  
 ### Checklist
 Your Network Topology should look like the following.
 
-<img src=http://i.imgur.com/Rwaybcf.png>
+<img src=http://i.imgur.com/pMqWOAx.png>
 
 #### Launch the VM instructions
 [[Launching a VM]]
