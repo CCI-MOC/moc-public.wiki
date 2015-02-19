@@ -1,16 +1,20 @@
 ## Boston University
-
 * Orran Krieger okrieg@bu.edu, 617-901-5483 (cell)
-* Ian Denhardt isd@bu.edu
-* George Silvis gsilvis@bu.edu
+* Piyanai Saowarattitada piyanai@bu.edu, 603-3053767 (cell)
 * Jonathan Bell jbell@bu.edu
+* Ian Denhardt isd@bu.edu
 * Jason Hennessey henn@bu.edu
-* Logan Bernard bernardl@bu.edu
+* George Silvis gsilvis@bu.edu
 * Sahil Tikale tikale@bu.edu
+* Ata Turk ataturk@bu.edu
+* Huy Le huyle333@bu.edu    (intern)
+* MinYing Lu mylu@bu.edu    (intern)
 
 ## Northeastern University
-
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
+* Abhishek Raju abhi@ccs.neu.edu
+
+## Alumni
+* Logan Bernard bernardl@bu.edu
 * Yiyun Ma  yiyunma@ccs.neu.edu
 * Will Tome willt@ccs.neu.edu
-* Abhishek Raju abhi@ccs.neu.edu
