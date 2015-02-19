@@ -1,7 +1,5 @@
 ## Background
-You can view how your network topology looks like under Project -> Network tab -> Network Topology
-
-For the following set up navigate to Project -> Networks
+You can view how your network topology looks like under Project -> Network -> Network Topology
 
 ## Network Setup
 Click on Create Network  
