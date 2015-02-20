@@ -20,5 +20,5 @@ You can see the Log tab.
  $ cirros@localhost's password: “type in the pwd"  
  "> " //if you see this prompt you have successfully logged into the VM on MOC cluster from your local machine.
 
-Back to Main Instructions:
+#### Back to Main Instructions:  
 [[EC500-Instructions]]  
