@@ -38,17 +38,19 @@ You should be able to see the new rule under Security Group Rules.
 
    <img src=http://i.imgur.com/emlemRK.png>   
 
-   Store this key onto your local machine/laptop.
+   Store this key onto your local machine/laptop.  
    Lets say the key is stored in Downloads folder. Navigate to that folder 
    from terminal.
-   Run the following command from terminal:
-   cp cloud.pem ~/.ssh/    #This command will copy the key you downloaded to the ssh folder.
+  
+   Run the following command from terminal:  
+   $ cp cloud.pem ~/.ssh/    #This command will copy the key you downloaded to the ssh folder.  
+
    Navigate to the ssh folder:
-   cd ~/.ssh/
+   $ cd ~/.ssh/
    Change the permissions of the file.
-   chmod 400 <key-name>
+   $ chmod 400 <key-name>
    
-   Now skip the below step and goto instructions ssh key to ssh-agent
+   Now skip the below step and goto instructions under Adding ssh key to ssh-agent
 
    #### OR
 
@@ -73,7 +75,10 @@ You should be able to see the new rule under Security Group Rules.
    Also give a name in the "Key Pair Name" Box.       
 
 #### Adding ssh key to ssh-agent
-Start ssh-agent in background  
+
+The following commands will be executed on your local machine/laptop preferably having 
+Linux flavor.
+On your terminal start ssh-agent:     
 $ eval "$(ssh-agent  -s)"  
 Agent pid 5966  
 $ ssh-add ~/.ssh/"new-key"  #the private key  
