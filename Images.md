@@ -1,7 +1,9 @@
 ### Image Options
 On Project-> Compute -> Images:  
+
+The following instruction are for your information , no execution step involved.  
   
-You can view multiple images listed under the Public tab(next to Create Image).  
+You can review multiple images listed under the Public tab(next to Create Image).  
 
 <img src=http://i.imgur.com/odAz5gG.png> 
 
