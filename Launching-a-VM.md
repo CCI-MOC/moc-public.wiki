@@ -20,5 +20,6 @@ A user Project having your group-project name should already exist.
 [[Assign Floating IP]]
 
 
+
 #### NEXT
 [[SSH to Cloud VM]]
