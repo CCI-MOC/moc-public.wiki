@@ -12,7 +12,7 @@ Click on Launch next to the public image , lets choose Ubuntu-LTS-amd image.
 Fill in VM Details 
 If the tiny flavor option is not applicable for the image chosen ,choose
 the small flavor. 
-<img src=http://i.imgur.com/1FyQI5h.png> 
+<img src=http://i.imgur.com/7Iw8nN.png> 
 
 Access and Security:
 If not already selected choose the key-pair name.
