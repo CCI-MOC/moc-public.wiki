@@ -3,6 +3,7 @@
 
 First, pick a local port number to act as your socks proxy port. We'll call it `$SOCKS_PORT_NUMBER`
 
+You can refer to this online link [setup proxy on firefox](http://www.wikihow.com/Enter-Proxy-Settings-in-Firefox) or go thru the following instructions:  
 Go to Firefox -> Preferences -> Advanced -> Network  
 Click on Settings -> Enable Manual Proxy Config  
 SOCKS HOST: “localhost” Port $SOCKS_PORT_NUMBER  //ensure port number is greater than 1024
