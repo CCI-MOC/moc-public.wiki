@@ -4,9 +4,9 @@
 First, pick a local port number to act as your socks proxy port. We'll call it `$SOCKS_PORT_NUMBER`
 
 You can refer to this online link [setup proxy on firefox](http://www.wikihow.com/Enter-Proxy-Settings-in-Firefox) or go thru the following instructions:  
-Go to Firefox -> Preferences -> Advanced -> Network  
-Click on Settings -> Enable Manual Proxy Config  
-SOCKS HOST: “localhost” Port $SOCKS_PORT_NUMBER  //example 5000 (ensure port number is greater than 1024)
+- Go to Firefox -> Preferences -> Advanced -> Network  
+- Click on Settings -> Enable Manual Proxy Config  
+- SOCKS HOST: “localhost” Port $SOCKS_PORT_NUMBER  //example 5000 (ensure port number is greater than 1024)
 
 ### Google Chrome (Ubuntu)
 
@@ -22,7 +22,8 @@ We'll call a local port number as the socks proxy port. We'll call that port num
 - Input the port number before the - and + buttons: $SOCKS_PORT_NUMBER //ensure port number is greater than 1024  
 - Finally, hit the button with Apply system wide.  
 
-Before visiting the OpenStack Dashboard, you may have to restart the browser.
+Before visiting the OpenStack Dashboard, you may have to restart the browser.  
+
 ## SSH Port Forwarding to get access to the SSH-Gateway
     ssh -D $SOCKS_PORT_NUMBER $BU_USERNAME@140.247.152.200 -N  #the ssh user name would be one from Checklist point 2.
 **Sample Example:**  
