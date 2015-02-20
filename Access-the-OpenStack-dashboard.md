@@ -12,20 +12,19 @@ Check this screenshot.
 
 <img src=http://i.imgur.com/HTd6jPfh.png> 
 
-### Google Chrome(Ubuntu)    
+### Google Chrome (Ubuntu)    
 
 We'll call a local port number as the socks proxy port. We'll call that port number as `$SOCKS_PORT_NUMBER`  
 
 - Open a Google Chrome browser. Maneuver to the top right to Customize and Control Google Chrome (Preferences).  
-- Underneath the dropdown, select Settings.  
-- A new tab with the Settings will open.  
+- Underneath the dropdown, select Settings. A new tab with the Settings will open.  
 - Go to the bottom of Settings and click on Show advanced settings...  
-- Find the header named Network and select Change proxy settings...  
-- Select Network tab. Select Manual method. 
+- Find the header named Network and select Change proxy settings... A window with Network settings pops up.
+- Select Network tab, which is on the left side. Select Manual method. 
 - Next to Socks Host, input: localhost 
-- Input the port number before the - and + buttons: $SOCKS_PORT_NUMBER //ensure port number is greater than 1024  
+- Input the port number before the - and + buttons: $SOCKS_PORT_NUMBER //example 5000 (ensure port number is greater than 1024)  
 - Finally, hit the button with Apply system wide.
-  
+
 <img src=http://i.imgur.com/7XALCtM.png> 
 
 Before visiting the OpenStack Dashboard, you may have to restart the browser.  
