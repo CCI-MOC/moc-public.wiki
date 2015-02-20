@@ -14,7 +14,9 @@ You would be able to see some existing rules like the following.
 
 Let's create a new rule. Click on Add Rule.
 
-#### Add a Rule to allow incoming ssh connections(22/tcp)  
+#### Add a Rule to allow incoming ssh connections(22/tcp) 
+
+Choose the Port Number as 22 
 
 <img src=http://i.imgur.com/WnRhAy9.png>  
 
