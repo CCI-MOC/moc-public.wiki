@@ -10,9 +10,9 @@ You can refer to this online link [setup proxy on firefox](http://www.wikihow.co
 
 Check this screenshot.
 
-<img src=http://i.imgur.com/HTd6jPf.png> 
+<img src=http://i.imgur.com/HTd6jPfh.png> 
 
-### Google Chrome  
+### Google Chrome(Ubuntu)    
 
 We'll call a local port number as the socks proxy port. We'll call that port number as `$SOCKS_PORT_NUMBER`  
 
@@ -24,7 +24,9 @@ We'll call a local port number as the socks proxy port. We'll call that port num
 - Select Network tab. Select Manual method. 
 - Next to Socks Host, input: localhost 
 - Input the port number before the - and + buttons: $SOCKS_PORT_NUMBER //ensure port number is greater than 1024  
-- Finally, hit the button with Apply system wide.  
+- Finally, hit the button with Apply system wide.
+  
+<img src=http://i.imgur.com/7XALCtM.png> 
 
 Before visiting the OpenStack Dashboard, you may have to restart the browser.  
 
