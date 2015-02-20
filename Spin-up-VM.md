@@ -33,10 +33,12 @@ and can see the VM spawning.
 
 <img src=http://i.imgur.com/h2V5EnF.png>
 
-Once your VM is successfully running you can see the "Power State" changes from
-"Spawning" to "running". Good Job!  
+Once your VM is successfully running you can see the **Power State** changes from
+"No State" to "running".  
 
 <img src=http://i.imgur.com/dgWGdyy.png>  
+
+Good Job!
 
 #### Launch the VM instructions
 [[Launching a VM]]
