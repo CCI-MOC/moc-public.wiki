@@ -10,7 +10,7 @@ You can refer to this online link [setup proxy on firefox](http://www.wikihow.co
 
 Check this screenshot.
 
-<img src=http://i.imgur.com/l7Iw8nN.png> 
+<img src=http://i.imgur.com/HTd6jPf.png> 
 
 ### Google Chrome  
 
