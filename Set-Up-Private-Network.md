@@ -10,7 +10,9 @@ Give a Network Name:
 
 <img src=http://i.imgur.com/GqESEUS.png> 
 
-Fill in subnet info:  
+Fill in subnet info: 
+
+You can choose whatever IP range you want, as this would be specific for your project. 
 
 <img src=http://i.imgur.com/92xk0IQ.png> 
 
