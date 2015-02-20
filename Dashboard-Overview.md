@@ -22,6 +22,8 @@ An external public network should already be created. In our case its called pub
 
 Navigate: Project->Object Store->Container  
 
+In future you would use this tab to create Swift object storage for your projects on a need basis.  
+
 <img src=http://i.imgur.com/JIk9zUE.png>   
 
 #### NEXT PAGE
