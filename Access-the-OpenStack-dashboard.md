@@ -12,7 +12,7 @@ Check this screenshot.
 
 <img src=http://i.imgur.com/l7Iw8nN.png> 
 
-### Google Chrome (Ubuntu)
+### Google Chrome  
 
 We'll call a local port number as the socks proxy port. We'll call that port number as `$SOCKS_PORT_NUMBER`  
 
