@@ -4,7 +4,8 @@ To start a VM, we need to use some base image. We will do this from the Public i
 Navigate: Project -> Compute -> Images -> Click on the Public tab
 
 ## Launch an Instance
-Click on Launch next to the public image , lets choose Ubuntu-LTS-amd image.  
+Click on Launch next to the public image(choose Ubuntu-LTS-amd).  
+"Launch" button is underneath Actions field.  
 
 **Note:** There are multiple tabs on the pop up window! Make sure you to review all  
  of them as per instructions before clicking on Launch!
