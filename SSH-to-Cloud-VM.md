@@ -11,7 +11,13 @@ This will enable us to ssh into the new vm which you just spawned on the OpenSta
 
 where    
 proxy.machine : ssh-gateway ip which is 140.247.152.200    
-target.machine: Floating IP of VM   
+target.machine: Floating IP of VM
+
+2.On a second terminal, you can ssh into your localhost (target.machine) using the SSH tunneling from the previous step:
+
+    $ ssh ubuntu@localhost -p 2222
+
+ubuntu user is the default user for ubuntu machines.
 
 ## Cirros VM
 For a Cirros VM you can look at the log file which states the cirros username and pwd. 
