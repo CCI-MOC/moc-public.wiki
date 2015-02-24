@@ -22,8 +22,11 @@ You can see the Log tab.
 
     $ ssh "vm-name"@localhost -p 2222   
  
-where in this example vm-name is “cirros"  
- $ cirros@localhost's password: “type in the pwd"  
+where in this example vm-name is “cirros".
+You will be prompted for the pwd.
+
+     $ cirros@localhost's password: “type in the pwd"  
+  
  "> " //if you see this prompt you have successfully logged into the VM on MOC cluster from your local machine.
 
 #### Back to Main Instructions:  
