@@ -7,7 +7,7 @@ This will enable us to ssh into the new vm which you just spawned on the OpenSta
 
 1.On a new terminal run the following command:  
   
-    $ ssh -L 2222:target.machine:22 [user@]proxy.machine  
+    $ ssh -L 2222:target.machine:22 [user@]proxy.machine -N
 
 where    
 proxy.machine : ssh-gateway ip which is 140.247.152.200    
