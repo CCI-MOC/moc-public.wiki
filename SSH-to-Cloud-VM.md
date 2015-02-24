@@ -19,7 +19,10 @@ TO access the log file navigate to Instances -> Click on VM Instance Name
 You can see the Log tab.
 
 2. On a new terminal:  
- $ ssh "vm-name"@localhost -p 2222 // where in this example vm-name is “cirros"  
+
+    $ ssh "vm-name"@localhost -p 2222   
+ 
+where in this example vm-name is “cirros"  
  $ cirros@localhost's password: “type in the pwd"  
  "> " //if you see this prompt you have successfully logged into the VM on MOC cluster from your local machine.
 
