@@ -15,19 +15,21 @@ target.machine: Floating IP of VM
 
 2.On a second terminal, you can ssh into your localhost (target.machine) using the SSH tunneling from the previous step:
 
+#### Ubuntu VM
     $ ssh ubuntu@localhost -p 2222
 
 ubuntu user is the default user for ubuntu machines.
 
 #### Cirros VM
-2. On a new terminal:  
 
     $ ssh cirros@localhost -p 2222   
- 
-where in this example vm-name is “cirros".
-You will be prompted for the pwd.
+    $ cirros@localhost's password: "cubswin:)"  
 
-     $ cirros@localhost's password: "cubswin:)"  
+#### CentOS VM
+    $ ssh centos@localhost -p 2222
+
+#### Red Hat Enterprise Linux VM
+    $ ssh cloud-user@localhost -p 2222
 
 #### Back to Main Instructions:  
 [[EC500-Instructions]]  
