@@ -19,21 +19,15 @@ target.machine: Floating IP of VM
 
 ubuntu user is the default user for ubuntu machines.
 
-### Cirros VM
-For a Cirros VM you can look at the log file which states the cirros username and pwd. 
-TO access the log file navigate to Instances -> Click on VM Instance Name  
-You can see the Log tab.
-
+#### Cirros VM
 2. On a new terminal:  
 
-    $ ssh "vm-name"@localhost -p 2222   
+    $ ssh cirros@localhost -p 2222   
  
 where in this example vm-name is “cirros".
 You will be prompted for the pwd.
 
-     $ cirros@localhost's password: “type in the pwd"  
-  
- "> " //if you see this prompt you have successfully logged into the VM on MOC cluster from your local machine.
+     $ cirros@localhost's password: "cubswin:)"  
 
 #### Back to Main Instructions:  
 [[EC500-Instructions]]  
