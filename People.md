@@ -7,6 +7,7 @@
 * George Silvis gsilvis@bu.edu
 * Sahil Tikale tikale@bu.edu
 * Ata Turk ataturk@bu.edu
+* Yue Zhang zhangyue@bu.edu
 * Huy Le huyle333@bu.edu    (intern)
 * MinYing Lu mylu@bu.edu    (intern)
 
