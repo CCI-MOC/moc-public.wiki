@@ -8,10 +8,11 @@
 * Sahil Tikale tikale@bu.edu
 * Ata Turk ataturk@bu.edu
 * Yue Zhang zhangyue@bu.edu
-* Huy Le huyle333@bu.edu    (intern)
-* MinYing Lu mylu@bu.edu    (intern)
+* Huy Le huyle333@bu.edu     (intern)
+* MinYing Lu mylu@bu.edu     (intern)
 * Laura Kamfonik kamfonik@bu.edu
 * Owen Zhang naghceuz@bu.edu (intern)
+* Hua Li lihua88@bu.edu      (intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
