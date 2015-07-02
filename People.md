@@ -10,6 +10,7 @@
 * Yue Zhang zhangyue@bu.edu
 * Huy Le huyle333@bu.edu    (intern)
 * MinYing Lu mylu@bu.edu    (intern)
+* Laura Kamfonik kamfonik@bu.edu
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
