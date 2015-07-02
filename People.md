@@ -17,6 +17,9 @@
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
 * Abhishek Raju abhi@ccs.neu.edu
+* Apoorve Mohan aapoorve@ccs.neu.edu (intern)
+* Ankita Gupta ankita1@ccs.neu.edu (intern)
+* Ravi Santosh Gudimetla ravig@ccs.neu.edu (intern)
 
 ## Alumni
 * Logan Bernard bernardl@bu.edu
