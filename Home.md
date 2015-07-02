@@ -14,6 +14,7 @@ This is the public wiki page for the Massachusetts Open Cloud (MOC).
 * [[EC500 Instructions]]
 
 ### Project Pages
+* [[Mix and Match Federation]]
 * [[Short Term Projects]]
 * [[Projects]]: Long term project page.
 * [[Related]]: Projects we should read up on
