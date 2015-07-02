@@ -92,7 +92,7 @@ then design assumptions, then details on each use case
 - Each project has a **home** Keystone
 - All other keystones for the project are **foreign** Keystone
 - To make below efficient, we will need to cache clients for
-  - for each service, you maintain the service client object, reference to keystone client object that controls it.  If it fails, we return back error, and mark it as a object that needs to be re-initialized.  When user gets error, types in passord... library will go through all timed out objects and re-initialize based on new SAML assertion. Probably organize as a hash of keystone clients based on keystone end-point, then keep list per keystone of the service end-points. Note, be cool to see if George or Jon are full of it around caching of sockets. Please tell Orran when you know. 
+  - for each service, you maintain the service client object, reference to keystone client object that controls it.  If it fails, we return back error, and mark it as a object that needs to be re-initialized.  When user gets error, types in passord... library will go through all timed out objects and re-initialize based on new SAML assertion. Probably organize as a hash of keystone clients based on keystone end-point, then keep list per keystone of the service end-points.  
   - in first version, we won't do this caching
 
 ## Remote mounting use case details
