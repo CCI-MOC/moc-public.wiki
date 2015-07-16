@@ -176,3 +176,7 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
         Entry point for API calls in nova-compute
     /opt/stack/nova/nova/virt/libvirt/volume.py
         Location of Cinder backend "agents" when running on libvirt
+
+###Comparisons to mercador
+* Mercador doesn't want to expose any information for the user - we need to expose project for quota polling
+* Mercador want's to just add a virtual region which points to the remote cluster... not enable mix and match. They are trying to avoid *all* cross region addressing through API.
