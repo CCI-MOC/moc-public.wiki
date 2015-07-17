@@ -162,6 +162,20 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
     - Does ephemeral storage ever go in Cinder?
     - Is there communication between Glance agent and Glance server over the messagebus?
       - Answer:  Doesn't look like it
+- Notes from Keystone midcycle 7/17
+  - use ephemeral user in mapping rules
+  - Multiple Cinder backends active in nova at once
+  - Database changes (add 'service provider' and 'service id' columns)
+    - Does Cinder know anything about instances and/or images?
+    - Does Glance know anything about volumes and/or instances?
+  - Figure out what's going on with the 'session' objects in Nova
+  - Choose a provisional API change (can change later)
+  - Write code to get list of Service Providers from Keystone catalog
+  - Write code to select correct SP based on API call
+  - Call graph for demo (better show how the debugging) (set agent header)
+
+
+
 
 ###Important locations in the code:
 
