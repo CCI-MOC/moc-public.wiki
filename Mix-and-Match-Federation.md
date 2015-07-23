@@ -194,3 +194,8 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
 ###Comparisons to mercador
 * Mercador doesn't want to expose any information for the user - we need to expose project for quota polling
 * Mercador want's to just add a virtual region which points to the remote cluster... not enable mix and match. They are trying to avoid *all* cross region addressing through API.
+
+
+## Current unexplained bugs
+
+- Volume detach sometimes mysteriously doesn't work (even where volume attach just worked)
