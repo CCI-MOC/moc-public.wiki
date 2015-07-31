@@ -1,5 +1,3 @@
-**31 Jul 2015 This page has been archived.**
-
 We're running four VMs on death-star, using virt-manager:  moc-dhcp, moc-nfs, moc-nova and moc-gateway.  All are set to autostart.  All machines used bridged networking, on one or both of the two bridged networks on death-star.
 
 *  br0 bridges to eth0 (the internal network).  death-star has two static IPs here: 10.0.0.254 and 192.168.3.254
