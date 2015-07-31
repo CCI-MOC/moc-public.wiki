@@ -2,6 +2,7 @@
 
 * [HaaS Repo](https://github.com/CCI-MOC/haas)
 * [Bug Tracker](https://github.com/CCI-MOC/Haas/issues Bug Tracker)
+* [[Haas interface]]
 
 ### Recursive HaaS
 Requires modifying the following to pass through:
