@@ -1,4 +1,4 @@
-This is the public wiki page for the Massachusetts Open Cloud (MOC).
+This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.edu/hic/research/massachusetts-open-cloud/) (MOC).
 
 * [[Getting Started]]
 * [[People]]
