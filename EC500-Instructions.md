@@ -1,3 +1,5 @@
+**31 July 2015: Archiving this page in case the class is offered again and we want to reuse it**
+
 Welcome to the Cloud Computing Class !
 
 So you are a student and excited to get access  to a cloud computing environment to run some big data experiments or want to explore what are the different options you have like configuring a load balancer or running a Hadoop cluster. Great you are on the right track !
