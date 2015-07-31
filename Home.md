@@ -2,10 +2,6 @@ This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.ed
 
 * [[Getting Started]]
 * [[People]]
-* [[OpenStack Notes]]
-* [[OpenStack APIs]]
-* [[Ceph]]
-* [[Debugging VNC access]]
 
 ### Current Projects
 * [[HaaS]]
@@ -13,9 +9,17 @@ This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.ed
 * [[UI]]
 * [[Related]]: Projects we should read up on
 
-### Notes / Related Reading
-* Google document describing current thinking on shared provisioning layer is available [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
-* for some debugging hints, look at: http://vmartinezdelacruz.com/logging-and-debugging-in-openstack/
-* Some notes aobut switches we are using:  [[ Setting VLAN via SNMP (TP-Link)]] [[ Setting VLAN via SNMP (Cisco)]] [[Dell powerconnect VLAN]]
+### Reference
+* OpenStack
+ * [[Glossary | OpenStack Glossary]]
+ * [[Notes | OpenStack Notes]]
+ * [[OpenStack APIs]]
+* [[Ceph]]
+* [[Debugging VNC access]]
+* [[Debugging the installed version of Horizon]]
 
-Out-of-date pages archived for reference are in the [[Page Archive|Archive]]
+### Related Reading
+* Google document describing current thinking on shared provisioning layer is available [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
+* for some debugging hints, look at: [Logging and debugging in OpenStack](http://vmartinezdelacruz.com/logging-and-debugging-in-openstack/)
+
+Out-of-date pages archived for reference are in the [[Archive]]
