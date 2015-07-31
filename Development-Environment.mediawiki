@@ -1,3 +1,5 @@
+**31 July 2015: Most (if not all) of the information on this page is deprecated.  It is being archived for reference.**
+
 For our development environment, we use vagrant to create the base virtual machines with libvirt, then use a modified version of the puppetlabs-openstack git repo to deploy Openstack on top of the virtual machines.
 
 To launch a new virtualized Openstack environment:
