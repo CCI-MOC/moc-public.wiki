@@ -23,7 +23,7 @@ Pages which have been archived are largely outdated and/or inaccurate, but have 
 * [[KVM How To]]
 * [[Apache VCL]]
 * [[Dell powerconnect vlan]]
-* [[PXE boot server setup]]
+* [[PXE tftp dhcp server setup]]
 * [[Ubuntu PXE boot image]]
 * [[Optiplex Configuration]]
 * [[Setting vlan via snmp (cisco)]]
