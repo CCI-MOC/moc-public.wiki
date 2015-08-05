@@ -205,29 +205,29 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
  - vim /usr/local/lib/python2.7/dist-packages/novaclient/v2/volumes.py
  - Replace the create_server_volume function by the following : 
 
-        def create_server_volume(self, server_id, volume_id, device,service_provider
- = None):
+        ``def create_server_volume(self, server_id, volume_id, device,service_provider``
+ ``= None):``
 
-        """
-        Attach a volume identified by the volume ID to the given server ID
-        :param server_id: The ID of the server
-        :param volume_id: The ID of the volume to attach.
-        :param device: The device name
-        :rtype: :class:`Volume`
-        """
+        ``"""``
+        ``Attach a volume identified by the volume ID to the given server ID``
+        ``:param server_id: The ID of the server``
+        ``:param volume_id: The ID of the volume to attach.``
+        ``:param device: The device name``
+        ``:rtype: :class:`Volume```
+        ``"""``
 
-        import pdb; pdb.set_trace()
+        ``import pdb; pdb.set_trace()``
 
-        if service_provider is None:
-                body = {'volumeAttachment': {'volumeId': volume_id,
-                                              'device': device}}
-                return self._create("/servers/%s/os-volume_attachments" % server_id,
-                            body, "volumeAttachment")
-        else:
-                body = {'volumeAttachment': {'volumeId': volume_id,
-                                     'device': device,'serviceProvider' : service_provider}}
-                return self._create("/servers/%s/os-volume_attachments" % server_id,
-                            body, "volumeAttachment")
+        ``if service_provider is None:``
+                ``body = {'volumeAttachment': {'volumeId': volume_id,``
+                                              ``'device': device}}``
+                ``return self._create("/servers/%s/os-volume_attachments" % server_id,``
+                            ``body, "volumeAttachment")``
+        ``else:``
+                ``body = {'volumeAttachment': {'volumeId': volume_id,``
+                                     ``'device': device,'serviceProvider' : service_provider}}``
+                ``return self._create("/servers/%s/os-volume_attachments" % server_id,``
+                            ``body, "volumeAttachment")``
 
 *Change the do_volume_attach function in the shell.py
 - vim /usr/local/lib/python2.7/dist-packages/novaclient/v2/shell.py
