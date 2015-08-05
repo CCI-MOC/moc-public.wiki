@@ -204,6 +204,7 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
 * Change the create_server_volume function in the volumes.py
  - vim /usr/local/lib/python2.7/dist-packages/novaclient/v2/volumes.py
  - Replace the create_server_volume function by the following : 
+
         def create_server_volume(self, server_id, volume_id, device,service_provider
  = None):
         """
