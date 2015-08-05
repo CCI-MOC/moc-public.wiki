@@ -236,7 +236,7 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
 
 *Change the do_volume_attach function in the shell.py
 - vim /usr/local/lib/python2.7/dist-packages/novaclient/v2/shell.py
-- Replace the do_volume_attach function by the following::
+- Replace the do_volume_attach function by the following
 
     @cliutils.arg(
         'server',
