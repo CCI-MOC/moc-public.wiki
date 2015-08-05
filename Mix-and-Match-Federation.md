@@ -234,9 +234,7 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
                 ``return self._create("/servers/%s/os-volume_attachments" % server_id,``
                             ``body, "volumeAttachment")``
 
-*Change the do_volume_attach function in the shell.py
-- vim /usr/local/lib/python2.7/dist-packages/novaclient/v2/shell.py
-- Replace the do_volume_attach function by the following
+Change the `do_volume_attach` function in `/usr/local/lib/python2.7/dist-packages/novaclient/v2/shell.py`::
 
     @cliutils.arg(
         'server',
