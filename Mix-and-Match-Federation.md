@@ -238,44 +238,29 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
 - vim /usr/local/lib/python2.7/dist-packages/novaclient/v2/shell.py
 - Replace the do_volume_attach function by the following:
    
-    `@cliutils.arg(`
-        `'server',`
-        `metavar='<server>',`
-        `help=_('Name or ID of server.'))`
-
-    `@cliutils.arg(`
-        `'volume',`
-        `metavar='<volume>',`
-        `help=_('ID of the volume to attach.'))`
-
-    `@cliutils.arg(`
-        `'device', metavar='<device>', default=None, nargs='?',`
-        `help=_('Name of the device e.g. /dev/vdb. '`
-           `'Use "auto" for autoassign (if supported)'))`
-
-    `@cliutils.arg(`
-        `'service_provider', metavar='<service_provider>', default=None, nargs='?',`
-        `help=_('Name of the service provider e.g. NEU '`
-           `'Use "auto" for autoassign (if supported)'))`
-
-    `def do_volume_attach(cs, args):`
-
-    `"""Attach a volume to a server."""`
-
-        `import pdb; pdb.set_trace()`
-
-        `if args.device == 'auto':`
-
-            `args.device = None`
-
-        `if args.service_provider == 'auto':`
-
-            `args.service_provider = None`
-
-    `    volume = cs.volumes.create_server_volume(_find_server(cs, args.server).id,`
-                                             `args.volume,`
-                                             `args.device,args.service_provider)`
-
-    `    _print_volume(volume)`
-
-
+    @cliutils.arg(
+        'server',
+        metavar='<server>',
+        help=_('Name or ID of server.'))
+    @cliutils.arg(
+        'volume',
+        metavar='<volume>',
+        help=_('ID of the volume to attach.'))
+    @cliutils.arg(
+        'device', metavar='<device>', default=None, nargs='?',
+        help=_('Name of the device e.g. /dev/vdb. '
+           'Use "auto" for autoassign (if supported)'))
+    @cliutils.arg(
+        'service_provider', metavar='<service_provider>', default=None, nargs='?',
+        help=_('Name of the service provider e.g. NEU '
+           'Use "auto" for autoassign (if supported)'))
+    def do_volume_attach(cs, args):
+        """Attach a volume to a server."""
+        if args.device == 'auto':
+            args.device = None
+        if args.service_provider == 'auto':
+            args.service_provider = None
+        volume = cs.volumes.create_server_volume(_find_server(cs, args.server).id,
+                                             args.volume,
+                                             args.device,args.service_provider)
+        _print_volume(volume)
