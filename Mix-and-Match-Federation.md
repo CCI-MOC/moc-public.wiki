@@ -219,13 +219,18 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
         ``import pdb; pdb.set_trace()``
 
         ``if service_provider is None:``
+
                 ``body = {'volumeAttachment': {'volumeId': volume_id,``
                                               ``'device': device}}``
+
                 ``return self._create("/servers/%s/os-volume_attachments" % server_id,``
                             ``body, "volumeAttachment")``
+
         ``else:``
+                
                 ``body = {'volumeAttachment': {'volumeId': volume_id,``
                                      ``'device': device,'serviceProvider' : service_provider}}``
+
                 ``return self._create("/servers/%s/os-volume_attachments" % server_id,``
                             ``body, "volumeAttachment")``
 
