@@ -248,3 +248,19 @@ Change the `do_volume_attach` function in `/usr/local/lib/python2.7/dist-package
                                              args.device,
                                              args.service_provider)
         _print_volume(volume)
+
+
+## How nova makes database changes
+- Nova uses a Python library called SQL-Alchemy for database abstraction and access. It can be found under nova/nova/db/sqlalchemy/
+- The database name is nova. 
+- The nova-conductor service is the only service that writes to the database. 
+- The other Compute services access the database through the nova-conductor service. If nova-conductor is not   used, entries to the database are mostly written by the nova-scheduler service, although all services must be able to update entries in the database.
+- Architecture of Nova throttles all database querying through the Nova Conductor service
+- Important python files to look at for database related changes:
+- nova/nova/conductor/api.py , it Handles all requests to the conductor service.
+- nova/nova/db/api.py , All functions in this module return objects that implement a dictionary-like interface. Currently, many of these objects are sqlalchemy objects that implement a dictionary interface.
+- nova/nova/conductor/manage.py handles database request from other nova services
+- nova/nova/objects/instances , it represents attributes of an instance 
+- nova/nova/objects/instances_mapping.py
+- nova/nova/objects/cell_mapping
+- nova/nova/objects/block_device.py
