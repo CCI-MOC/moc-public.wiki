@@ -237,7 +237,7 @@ Change the `do_volume_attach` function in `/usr/local/lib/python2.7/dist-package
         help=_('Name of the device e.g. /dev/vdb. '
            'Use "auto" for autoassign (if supported)'))
     @cliutils.arg(
-        '--service0provider', metavar='<service_provider>', default=None, nargs='?',
+        '--service-provider', metavar='<service_provider>', default=None, nargs='?',
         help=_('Name of the service provider e.g. NEU '))
     def do_volume_attach(cs, args):
         """Attach a volume to a server."""
