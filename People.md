@@ -22,6 +22,7 @@
 * Apoorve Mohan aapoorve@ccs.neu.edu (intern)
 * Ankita Gupta ankita1@ccs.neu.edu (intern)
 * Ravi Santosh Gudimetla ravig@ccs.neu.edu (intern)
+* Rahul Sharma rahuls@ccs.neu.edu (intern)
 
 ## Alumni
 * Logan Bernard bernardl@bu.edu
