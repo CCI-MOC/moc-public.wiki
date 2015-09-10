@@ -15,6 +15,7 @@
 * Hua Li lihua88@bu.edu
 * Abesari Woldeyesus abesary@bu.edu (intern)
 * Hang Xu xuh@bu.edu (intern)
+* Kristi Nikolla knikolla@bu.edu (intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
