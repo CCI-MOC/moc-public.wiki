@@ -1,0 +1,13 @@
+
+List (in priority order) of Ops tasks as of 9/15/2015 
+
+1. Write a fresh configuration for the 2 Nexus switches. This configuration should disable STP for most ports (for instance, "spanning-tree port type edge default"), then explicitly enable STP for the switch-to-switch ports (the 2 40GB interfaces and the uplink(s)). It should also disable BGP by default. Bonus points if we could create a lower-privileged user for HaaS that can manage a particular set of ports while not being able to do nasty stuff like make firmware changes. 
+
+1. FW upgrade on all 42 nodes. Rajiv did one upgrade already - node 33.
+
+1. Node 5 was disconnected as it generated unusual network traffic that ended up causeing network packets back log. Rajiv mentioned it's likely to be bad hardware. Need to follow up/track to make sure it's fixed and back up again
+
+1. Node 7 and node 11 (double check with Ravi/Apoorve) are not being used as the device partition that works for other nodes do not work for these two. Brent (RH) provided us with this device partiton.
+
+1. Replace 2 1G management switches. The new ones had been delivered to Anand's office on 9/11. The ones that are in the deployment were on loan from NU networking IT.
+
