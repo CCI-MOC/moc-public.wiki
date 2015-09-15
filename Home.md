@@ -9,6 +9,9 @@ This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.ed
 * [[UI]]
 * [[Related]]: Projects we should read up on
 
+### Infrastructure
+* [[Ops tasks in Northeastern University MOC deployment]]
+
 ### Reference
 * OpenStack
  * [[Glossary | OpenStack Glossary]]
