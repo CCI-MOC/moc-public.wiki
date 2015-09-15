@@ -1,7 +1,7 @@
 
 List (in priority order) of Ops tasks as of 9/15/2015 
 
-1. Write a fresh configuration for the 2 Nexus switches. This configuration should disable STP for most ports (for instance, "spanning-tree port type edge default"), then explicitly enable STP for the switch-to-switch ports (the 2 40GB interfaces and the uplink(s)). It should also disable BGP by default. Bonus points if we could create a lower-privileged user for HaaS that can manage a particular set of ports while not being able to do nasty stuff like make firmware changes. 
+1. Write a fresh configuration for the 2 Nexus switches. This configuration should disable STP for most ports (for instance, "spanning-tree port type edge default"), then explicitly enable STP for the switch-to-switch ports (the 2 40GB interfaces and the uplink(s)). If we could create a lower-privileged user for HaaS that can manage a particular set of ports while not being able to do nasty stuff like make firmware changes. 
 
 1. FW upgrade on all 42 nodes. Rajiv did one upgrade already - node 33.
 
