@@ -11,3 +11,6 @@ List (in priority order) of Ops tasks as of 9/15/2015
 
 1. Replace 2 1G management switches. The new ones had been delivered to Anand's office on 9/11. The ones that are in the deployment were on loan from NU networking IT.
 
+1. Monitoring issues with physical infrastructure.
+
+1. Bad networking card on Cisco Node 5 ?
