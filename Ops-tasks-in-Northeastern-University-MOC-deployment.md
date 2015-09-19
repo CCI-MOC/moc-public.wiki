@@ -13,4 +13,17 @@ List (in priority order) of Ops tasks as of 9/15/2015
 
 1. Monitoring issues with physical infrastructure.
 
-1. Bad networking card on Cisco Node 5 ?
+1. Bad networking card on Cisco Node 5 ? The node was taken offline for now until MOC get green light from NU
+
+1. From notes taken during Security meeting between MOC and NU on Aug. 28 1:30 - 3:30 pm.
+* logging how ? (Rajiv) networking and servers ; use QRedar from IBM ; for both physical and virtual
+* Tiger team analysis (Rajiv) do the FW upgrade; taking the bad node off and let the tiger team check the image for further analysis
+* FW upgrade for switches. Get notification and decide. March 2015 version of FW ; should be ok (Anand)
+* BGP opened to the world. BGP TTL list, TTL of 1 "should not" impact much. But Anand will turn it off
+* possibility of running netflow to give src/dst of packets (Anand)
+* MOC subnets dont go through IPS; We want the emergency box to have the same set up through IPS 
+* (Rajiv) VPN, 2 factor-authentication (NU) for underlay
+
+> Underlay : admin access ; switches etc., management of storage, servers, networking
+
+> Overlay: users rest API on controller nodes, access their VMs. Use Amazon model ?
