@@ -7,10 +7,8 @@
 * Sahil Tikale tikale@bu.edu
 * Ata Turk ataturk@bu.edu
 * Yue Zhang zhangyue@bu.edu
-* Huy Le huyle333@bu.edu     (intern)
 * MinYing Lu mylu@bu.edu     (intern)
 * Laura Kamfonik kamfonik@bu.edu
-* Owen Zhang naghceuz@bu.edu (intern)
 * Hua Li lihua88@bu.edu
 * Abesari Woldeyesus abesary@bu.edu (intern)
 * Hang Xu xuh@bu.edu (intern)
@@ -26,6 +24,9 @@
 * Rahul Sharma rahuls@ccs.neu.edu
 
 ## Alumni
+* Ian Zenhack ian@zenhack.net
+* Huy Le huyle333@bu.edu
+* Owen Zhang naghceuz@bu.edu
 * Logan Bernard bernardl@bu.edu
 * Yiyun Ma  yiyunma@ccs.neu.edu
 * Will Tome willt@ccs.neu.edu
