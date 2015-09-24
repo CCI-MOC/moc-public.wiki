@@ -2,7 +2,6 @@
 * Orran Krieger okrieg@bu.edu, 617-901-5483 (cell)
 * Piyanai Saowarattitada piyanai@bu.edu, 603-3053767 (cell)
 * Jonathan Bell jbell@bu.edu
-* Ian Denhardt isd@bu.edu
 * Jason Hennessey henn@bu.edu
 * George Silvis gsilvis@bu.edu
 * Sahil Tikale tikale@bu.edu
