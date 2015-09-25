@@ -199,6 +199,13 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
 
 Install two stable/kilo devstacks: call one IdP and the other SP.  Set up K2K between them.  On the IdP, use the 'moc_modified' branch of https://github.com/CCI-MOC/nova and of https://github.com/CCI-MOC/python-novaclient.
 
+Currently, there are changes in the following areas of the code:
+
+    nova/volume/cinder.py                              (cinder client creation)
+    nova/api/openstack/compute/contrib/volumes.py      (parsing extra API option)
+    nova/compute/rpcapi.py                             (sending information over messagebus)
+    nova/compute/manager.py                            (getting information from messagebus)
+
 ## How nova makes database changes
 - Nova uses a Python library called SQL-Alchemy for database abstraction and access. It can be found under nova/nova/db/sqlalchemy/
 - The database name is nova. 
