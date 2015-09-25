@@ -195,60 +195,9 @@ To get involved, please send email to (mail:moc-team-list@bu.edu) and/or join th
 * Mercador doesn't want to expose any information for the user - we need to expose project for quota polling
 * Mercador want's to just add a virtual region which points to the remote cluster... not enable mix and match. They are trying to avoid *all* cross region addressing through API.
 
-
-## Current unexplained bugs
-
-- Volume detach sometimes mysteriously doesn't work (even where volume attach just worked)
-
 ## Tokyo POC : Library/API
-Change the `create_server_volume` function in `/usr/local/lib/python2.7/dist-packages/novaclient/v2/volumes.py`::
 
-    def create_server_volume(self, server_id, volume_id, device, service_provider=None)
-        """
-        Attach a volume identified by the volume ID to the given server ID
-        :param server_id: The ID of the server
-        :param volume_id: The ID of the volume to attach.
-        :param device: The device name
-        :rtype: :class:`Volume`
-        """
-    
-        if service_provider is None:
-            body = {'volumeAttachment': {'volumeId': volume_id,
-                                         'device': device}}
-        else:        
-            body = {'volumeAttachment': {'volumeId': volume_id,
-                                         'device': device,
-                                         'serviceProvider': service_provider}}
-        return self._create("/servers/%s/os-volume_attachments" % server_id,
-                            body, "volumeAttachment")
-
-Change the `do_volume_attach` function in `/usr/local/lib/python2.7/dist-packages/novaclient/v2/shell.py`::
-
-    @cliutils.arg(
-        'server',
-        metavar='<server>',
-        help=_('Name or ID of server.'))
-    @cliutils.arg(
-        'volume',
-        metavar='<volume>',
-        help=_('ID of the volume to attach.'))
-    @cliutils.arg(
-        'device', metavar='<device>', default=None, nargs='?',
-        help=_('Name of the device e.g. /dev/vdb. '
-           'Use "auto" for autoassign (if supported)'))
-    @cliutils.arg(
-        '--service-provider', metavar='<service_provider>', default=None, nargs='?',
-        help=_('Name of the service provider e.g. NEU '))
-    def do_volume_attach(cs, args):
-        """Attach a volume to a server."""
-        if args.device == 'auto':
-            args.device = None
-        volume = cs.volumes.create_server_volume(_find_server(cs, args.server).id,
-                                             args.volume,
-                                             args.device,
-                                             args.service_provider)
-        _print_volume(volume)
-
+Install two stable/kilo devstacks: call one IdP and the other SP.  Set up K2K between them.  On the IdP, use the 'moc_modified' branch of https://github.com/CCI-MOC/nova and of https://github.com/CCI-MOC/python-novaclient.
 
 ## How nova makes database changes
 - Nova uses a Python library called SQL-Alchemy for database abstraction and access. It can be found under nova/nova/db/sqlalchemy/
