@@ -1,5 +1,5 @@
 ## Boston University
-* [Orran Krieger](okrieg.github.io) okrieg@bu.edu, 617-901-5483 (cell)
+* [Orran Krieger:](http://okrieg.github.io) okrieg@bu.edu, 617-901-5483 (cell)
 * Piyanai Saowarattitada piyanai@bu.edu, 603-3053767 (cell)
 * Jonathan Bell jbell@bu.edu
 * Jason Hennessey henn@bu.edu
