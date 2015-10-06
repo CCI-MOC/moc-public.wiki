@@ -23,6 +23,9 @@
 * Ravi Santosh Gudimetla ravig@ccs.neu.edu (intern)
 * Rahul Sharma rahuls@ccs.neu.edu
 
+## MIT CSAIL
+* Jon Proulx jon@csail.mit.edu 617-669-1087 (cell)
+
 ## Alumni
 * Ian Zenhack ian@zenhack.net
 * Huy Le huyle333@bu.edu
