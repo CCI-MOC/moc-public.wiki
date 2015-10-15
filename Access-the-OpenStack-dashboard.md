@@ -1,4 +1,4 @@
-## SetUp Proxy Server on your browser
+<!--## SetUp Proxy Server on your browser
 ### Firefox 
 
 First, pick a local port number to act as your socks proxy port. We'll call it `$SOCKS_PORT_NUMBER`
@@ -38,7 +38,7 @@ The first time you ssh in, you should receive this message (the keys should matc
 
     The authenticity of host '140.247.152.200 (140.247.152.200)' can't be established.
     ECDSA key fingerprint is 58:5d:2f:a4:44:d6:71:0c:5a:85:ac:96:14:1c:e4:71.
-
+-->
 ## View the OpenStack Dashboard  
 Point your browser(with proxy server enabled) to http://140.247.152.207  
 You should see the following screen.  
