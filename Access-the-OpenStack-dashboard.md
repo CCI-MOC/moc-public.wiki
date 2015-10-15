@@ -40,10 +40,12 @@ The first time you ssh in, you should receive this message (the keys should matc
     ECDSA key fingerprint is 58:5d:2f:a4:44:d6:71:0c:5a:85:ac:96:14:1c:e4:71.
 -->
 ## View the OpenStack Dashboard  
-Point your browser(with proxy server enabled) to http://140.247.152.207  
+<!--Point your browser(with proxy server enabled) to http://140.247.152.207-->
+Point your browser(with proxy server enabled) to https://horizon-test.csail.mit.edu  
 You should see the following screen.  
 
-<img src=http://i.imgur.com/6MsO98m.png>
+<img src=http://ataturk.github.io/tutorial/login.png>
+<!--img src=http://i.imgur.com/6MsO98m.png-->
 
 If you can see OpenStack dashboard Awesome !
 
