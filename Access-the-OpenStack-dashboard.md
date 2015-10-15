@@ -47,7 +47,7 @@ You should see the following screen.
 <img src=http://ataturk.github.io/tutorial/login.png>
 <!--img src=http://i.imgur.com/6MsO98m.png-->
 
-If you can see OpenStack dashboard Awesome !
+<!--If you can see OpenStack dashboard Awesome !-->
 
 ## Login to OpenStack Dashboard
 Use your openstack user credentials to login. (your BU username and the password you received from us)  
