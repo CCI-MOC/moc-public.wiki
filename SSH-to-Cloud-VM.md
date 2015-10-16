@@ -31,5 +31,5 @@ ubuntu user is the default user for ubuntu machines.
 #### Red Hat Enterprise Linux VM
     $ ssh cloud-user@localhost -p 2222
 
-#### Back to Main Instructions:  
-[[EC500-Instructions]]  
+<!--#### Back to Main Instructions:  
+[[EC500-Instructions]]  -->
