@@ -20,20 +20,22 @@ Openning an ssh connection to your VM is easy. Check out the public IP of the VM
 ![](http://ataturk.github.io/tutorial/InstancesScreen.png)
 
 #### Ubuntu VM
-    $ ssh ubuntu@localhost -p 2222
-
+    <!--$ ssh ubuntu@localhost -p 2222-->
+    $ ssh ubuntu@<IP_ADDRESS>
 ubuntu user is the default user for ubuntu machines.
-
+<!--
 #### Cirros VM
 
     $ ssh cirros@localhost -p 2222   
     $ cirros@localhost's password: "cubswin:)"  
-
+-->
 #### CentOS VM
-    $ ssh centos@localhost -p 2222
+    <!--$ ssh centos@localhost -p 2222-->
+    $ ssh centos@<IP_ADDRESS>
 
+<!--
 #### Red Hat Enterprise Linux VM
     $ ssh cloud-user@localhost -p 2222
-
+-->
 <!--#### Back to Main Instructions:  
 [[EC500-Instructions]]  -->
