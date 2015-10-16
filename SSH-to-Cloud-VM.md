@@ -15,6 +15,8 @@ target.machine: Floating IP of VM
 
 2.On a second terminal, you can ssh into your localhost (target.machine) using the SSH tunneling from the previous step:
 -->
+![](http://ataturk.github.io/tutorial/InstancesScreen.png)
+
 #### Ubuntu VM
     $ ssh ubuntu@localhost -p 2222
 
