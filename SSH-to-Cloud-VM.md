@@ -1,4 +1,4 @@
-## Background
+<!--## Background
 Lets set up ssh port forwarding. 
  
 This will enable us to ssh into the new vm which you just spawned on the OpenStack cluster from your local machine.  
@@ -14,7 +14,7 @@ proxy.machine : ssh-gateway ip which is 140.247.152.200
 target.machine: Floating IP of VM
 
 2.On a second terminal, you can ssh into your localhost (target.machine) using the SSH tunneling from the previous step:
-
+-->
 #### Ubuntu VM
     $ ssh ubuntu@localhost -p 2222
 
