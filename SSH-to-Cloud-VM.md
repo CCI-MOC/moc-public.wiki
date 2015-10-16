@@ -20,7 +20,7 @@ Openning an ssh connection to your VM is easy. Check out the public IP of the VM
 ![](http://ataturk.github.io/tutorial/InstancesScreen.png)
 
 #### Ubuntu VM
-    <!--$ ssh ubuntu@localhost -p 2222-->
+<!-- ssh ubuntu@localhost -p 2222-->
     $ ssh ubuntu@<IP_ADDRESS>
 ubuntu user is the default user for ubuntu machines.
 <!--
@@ -30,7 +30,7 @@ ubuntu user is the default user for ubuntu machines.
     $ cirros@localhost's password: "cubswin:)"  
 -->
 #### CentOS VM
-    <!--$ ssh centos@localhost -p 2222-->
+<!-- ssh centos@localhost -p 2222-->
     $ ssh centos@<IP_ADDRESS>
 
 <!--
