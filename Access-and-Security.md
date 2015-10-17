@@ -74,6 +74,7 @@ You should be able to see the new rule under Security Group Rules.
    Paste the content in the "Public Key" text box.  
    Also give a name in the "Key Pair Name" Box.       
 
+<!--
 #### Adding ssh key to ssh-agent
 
 The following commands will be executed on your local machine/laptop preferably having 
@@ -101,7 +102,7 @@ Click on Allocate IP below the Project Quotas.
 You can see the new Floating IP assigned to your Project under Floating IP's tab.
 
 <img src=http://i.imgur.com/oRs9O7o.png>   
-
+-->
 ### Launch VM instructions
 [[Launching a VM]]
      
