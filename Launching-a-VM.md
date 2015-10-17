@@ -15,10 +15,10 @@ A user Project having your group-project name should already exist.
 [[Set Up Private Network]]
 ### Create an Instance
 [[Spin up VM]]
-
+<!--
 ### Assign Floating IP to Instance
 [[Assign Floating IP]]
-
+-->
 
 
 #### NEXT
