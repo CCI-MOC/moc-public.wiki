@@ -14,7 +14,7 @@ You can browse the different tabs under Compute like Instances etc.
 ### Network Panel
 
 Navigate: Project->Network->Network Topology   
-An external public network should already be created. In our case its called pubnet1.  
+An external public network should already be created.
 
 <img src=http://i.imgur.com/3pR0ysT.png> 
 
