@@ -5,7 +5,7 @@ To launch the vm on moc cluster follow the instructions on this page.
 A user Project having your group-project name should already exist.
    
 ### Configure Security Group
-   Need to configure the Security Group , Set up a KeyPair for Authentication and allocate Floating IP's to Project.  
+   Need to configure the Security Group , Set up a KeyPair for Authentication.  
    [[Access and Security]]
 
 ### Selecting or Creating an Image
