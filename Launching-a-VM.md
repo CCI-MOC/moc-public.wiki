@@ -11,8 +11,10 @@ A user Project having your group-project name should already exist.
 ### Selecting or Creating an Image
    You can create your own vm image using external links or use an existing image to spin up new instances.  
    [[Images]]
+<!--
 ### Private Network
 [[Set Up Private Network]]
+-->
 ### Create an Instance
 [[Spin up VM]]
 <!--
