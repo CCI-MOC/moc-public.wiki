@@ -2,6 +2,7 @@ Please fill out the following form and email it to moc-kaizen-l@bu.edu:
 
 [Account Request Form (.docx)](MOCAccountRequestForm_TrustedUser.docx)  
 [Account Request Form (.pdf)] (MOCAccountRequestForm_TrustedUser.pdf)
+[Account Request Form (.txt)] (MOCAccountRequestForm_TrustedUser.txt)
 
 New Accounts come with the following limitations:
  
