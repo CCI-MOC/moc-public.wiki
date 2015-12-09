@@ -4,6 +4,8 @@ Please fill out the following form and email it to moc-kaizen-l@bu.edu:
 [Account Request Form (.pdf)] (MOCAccountRequestForm_TrustedUser.pdf)  
 [Account Request Form (.txt)] (MOCAccountRequestForm_TrustedUser.txt)  
 
+Video Tutorial: [Getting Started with MOC Production (Kaizen)](http://screencast.com/t/a1mnHDaUK)  
+
 New Accounts come with the following limitations:
  
 * non-admin access only
