@@ -41,10 +41,13 @@ The first time you ssh in, you should receive this message (the keys should matc
 -->
 ## View the OpenStack Dashboard  
 <!--Point your browser(with proxy server enabled) to http://140.247.152.207-->
-Point your browser to https://controller-0.kaizen.massopencloud.org 
-You should see the following screen.  
+Point your browser to https://controller-0.kaizen.massopencloud.org   
 
-<img src=http://ataturk.github.io/tutorial/login.png>
+You should see the following screen:      
+
+[[redhat_login_page_small.png|Red Hat Openstack Login Page]]
+
+<!--img src=http://ataturk.github.io/tutorial/login.png-->
 <!--img src=http://i.imgur.com/6MsO98m.png-->
 
 <!--If you can see OpenStack dashboard Awesome !-->
