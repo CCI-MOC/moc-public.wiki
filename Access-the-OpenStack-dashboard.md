@@ -41,7 +41,7 @@ The first time you ssh in, you should receive this message (the keys should matc
 -->
 ## View the OpenStack Dashboard  
 <!--Point your browser(with proxy server enabled) to http://140.247.152.207-->
-Point your browser(with proxy server enabled) to https://horizon-test.csail.mit.edu  
+Point your browser to https://controller-0.kaizen.massopencloud.org 
 You should see the following screen.  
 
 <img src=http://ataturk.github.io/tutorial/login.png>
