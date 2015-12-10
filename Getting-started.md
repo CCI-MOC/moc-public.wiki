@@ -19,10 +19,10 @@ Most communication will happen on our public IRC channel #moc at server chat.fre
  * [Instructions](http://interactb.in/post/23103029651/adium-tutorial-how-to-automatically-connect-to-irc) for how to automatically connect to a channel with Adium
 
 ##### Email
-You can also email the team at moc-team-list@bu.edu
+You can also send a request for help to moc-kaizen-l@bu.edu
 
-##### Mailing lists
-Historically technical discussion took place on moc-technical at Google Groups, but this list is now mostly inactive.  This page will be updated if the mailing list is to be revived.  For now, your best bet is to join the irc discussion in #moc.
+<!-- ##### Mailing lists
+Historically technical discussion took place on moc-technical at Google Groups, but this list is now mostly inactive.  This page will be updated if the mailing list is to be revived.  For now, your best bet is to join the irc discussion in #moc.-->
 
-### People
-Fill out your information on [[People]]
+<!--### People
+Fill out your information on [[People]]-->
