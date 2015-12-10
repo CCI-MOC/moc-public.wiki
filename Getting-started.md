@@ -1,4 +1,4 @@
-To get involved, please send email to moc-team-list@bu.edu and/or join the #moc irc channel on freenode.
+To get involved, please send email to moc-kaizen-l@bu.edu and/or join the #moc irc channel on freenode.
 
 ### Getting Started with OpenStack
 * [[Access the OpenStack dashboard]]
