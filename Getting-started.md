@@ -5,7 +5,10 @@ To get involved, please send email to moc-team-list@bu.edu and/or join the #moc 
 * [[Launching a VM]]
 * [[SSH to Cloud VM]]
 * [Video tutorial](https://www.youtube.com/watch?v=9_PbcPV_jEU)
+
+### MOC Production
 * [Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
+* [User Account Request forms](https://github.com/CCI-MOC/moc-public/wiki/MOC-Production-(Kaizen)-User-Account-Requests)
 
 ### Getting help
 
