@@ -1,4 +1,4 @@
-To get involved, please send email to moc-kaizen-l@bu.edu and/or join the #moc irc channel on freenode.
+To get involved, feel free to join the #moc irc channel on freenode where you can observe/participate in anything MOC. 
 
 ### Getting Started with OpenStack
 * [[Access the OpenStack dashboard]]
@@ -8,7 +8,7 @@ To get involved, please send email to moc-kaizen-l@bu.edu and/or join the #moc i
 
 ### MOC Production
 * [Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
-* [User Account Request forms](https://github.com/CCI-MOC/moc-public/wiki/MOC-Production-(Kaizen)-User-Account-Requests)
+* [User Account Request forms](https://github.com/CCI-MOC/moc-public/wiki/MOC-Production-(Kaizen)-User-Account-Requests) 
 
 ### Getting help
 
