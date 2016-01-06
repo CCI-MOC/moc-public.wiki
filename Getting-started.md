@@ -7,8 +7,8 @@ To get involved, feel free to join the #moc irc channel on freenode where you ca
 * [Video tutorial](https://www.youtube.com/watch?v=9_PbcPV_jEU)
 
 ### MOC Production
-* [Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
-* [User Account Request forms](https://github.com/CCI-MOC/moc-public/wiki/MOC-Production-(Kaizen)-User-Account-Requests) 
+* [Production Video tutorial](http://screencast.com/t/a1mnHDaUK)   
+* [User Account Request forms](https://github.com/CCI-MOC/moc-public/wiki/MOC-Production-(Kaizen)-User-Account-Requests) Note that you will not be able to create project/user per the video shown above. For now, these features are strictly for admin users. 
 
 ### Getting help
 
