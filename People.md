@@ -14,6 +14,7 @@
 * Hang Xu xuh@bu.edu (intern)
 * Kristi Nikolla knikolla@bu.edu (intern)
 * Kyle Liberti kliberti@bu.edu (intern)
+* Radoslav Milanov radonm@bu.edu
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
