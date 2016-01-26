@@ -12,7 +12,7 @@
 * Hua Li lihua88@bu.edu
 * Abesari Woldeyesus abesary@bu.edu (intern)
 * Hang Xu xuh@bu.edu (intern)
-* Kristi Nikolla knikolla@bu.edu (intern)
+* Kristi Nikolla knikolla@bu.edu
 * Kyle Liberti kliberti@bu.edu (intern)
 * Radoslav Milanov radonm@bu.edu
 
