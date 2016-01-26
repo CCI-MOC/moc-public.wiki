@@ -24,6 +24,7 @@
 * Ravi Santosh Gudimetla ravig@ccs.neu.edu (intern)
 * Rahul Sharma rahuls@ccs.neu.edu
 * Gen Ohta ohta.g@husky.neu.edu (intern)
+* Anuj Thakur thakur.an@husky.neu.edu (intern)
 
 ## MIT CSAIL
 * Jon Proulx jon@csail.mit.edu 617-669-1087 (cell)
