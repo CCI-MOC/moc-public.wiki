@@ -5,6 +5,7 @@ To get involved, feel free to join the #moc irc channel on freenode where you ca
 * [[Launching a VM]]
 * [[SSH to Cloud VM]]
 * [Video tutorial](https://www.youtube.com/watch?v=9_PbcPV_jEU)
+* [[OpenStack FAQ]] 
 
 ### MOC Production
 * [Production Video tutorial](http://screencast.com/t/a1mnHDaUK)   
