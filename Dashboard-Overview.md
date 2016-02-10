@@ -30,4 +30,4 @@ In future you would use this tab to create Swift object storage for your project
 <img src=http://i.imgur.com/JIk9zUE.png>   
 -->
 #### NEXT PAGE
-[[Launching-a-VM]]
+[[Set Up Private Network]]
