@@ -65,6 +65,7 @@ The first time you log in, you must change your temporary password to one that o
 
 [[tutorial_screenshots/change_password.png|Change Password Menu]]
 
-###### TUTORIAL NAVIGATION   
-**(Next)**  [[Dashboard Overview]]   
+***
+ 
+####Next:  [[Dashboard Overview]]  
 [[Openstack Tutorial Index]]   
