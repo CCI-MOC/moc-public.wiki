@@ -39,7 +39,7 @@ The first time you ssh in, you should receive this message (the keys should matc
     The authenticity of host '140.247.152.200 (140.247.152.200)' can't be established.
     ECDSA key fingerprint is 58:5d:2f:a4:44:d6:71:0c:5a:85:ac:96:14:1c:e4:71.
 -->
-## View the OpenStack Dashboard  
+## Navigate to the the OpenStack Dashboard  
 <!--Point your browser(with proxy server enabled) to http://140.247.152.207-->
 Point your browser to https://controller-0.kaizen.massopencloud.org   
 
@@ -52,13 +52,18 @@ You should see the following screen:
 
 <!--If you can see OpenStack dashboard Awesome !-->
 
-## Login to OpenStack Dashboard
-Use your openstack user credentials to login. (your BU username and the password you received from us)  
+## Log in to the OpenStack Dashboard
+Use your openstack user credentials to login.  Your username will be your email address.  Upon signing up you received a temporary password.  Use the temporary password the first time you log in, then immediately change it (otherwise it will expire and you will not be able to log in).
 
 Once you login you should see an overview of the resources like instances(vms), CPU, RAM etc. Take some time to
 just browse around.
 
 <img src=http://i.imgur.com/ZTK0J5i.png>  
+
+## Change Your Password
+The first time you log in, you must change your temporary password to one that only you know.  Find your username in the top right corner of the dashboard, and click on it.  Choose "Change Password" from the menu that opens.  Enter your temporary password under "Current Password", and your new password in the other two boxes.
+
+[[tutorial_screenshots/change_password.png|Change Password Menu]]
 
 #### NEXT PAGE
 [[Dashboard Overview]]

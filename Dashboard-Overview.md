@@ -1,7 +1,9 @@
 ## OpenStack Dashboard Overview
 
-   * On the top you can see some tabs: Project, Admin and Settings
-   * When you login you should be able to view an overview of different resources under the Compute panel.
+   * When you log in you will be taken to the Compute panel which is under the Project tab.
+   * In the top bar you can see the two tabs in small print: Project and Identity.
+   * Beneath that in larger print are the three panels: Compute, Network, Object Store.
+   * On the Compute panel you see an overview of different resources.
 
 ### Compute Panel
 
@@ -9,15 +11,16 @@ Navigate: Project->Compute->Overview
 
 <img src=http://i.imgur.com/ZTK0J5i.png> 
 
-You can browse the different tabs under Compute like Instances etc.
+Take some time to click through the different tabs under compute, such as Instances. 
 
 ### Network Panel
 
 Navigate: Project->Network->Network Topology   
-An external public network should already be created.
+Next click on the Network panel.  You should see the external public network which has already been created.
 
 <img src=http://i.imgur.com/3pR0ysT.png> 
 
+<!--
 ### Object Store Panel
 
 Navigate: Project->Object Store->Container  
@@ -25,6 +28,6 @@ Navigate: Project->Object Store->Container
 In future you would use this tab to create Swift object storage for your projects on a need basis.  
 
 <img src=http://i.imgur.com/JIk9zUE.png>   
-
+-->
 #### NEXT PAGE
-[[Launching-a-VM]]
+[[Set Up Private Network]]
