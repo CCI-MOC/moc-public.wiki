@@ -124,5 +124,6 @@ Your Network Topology should look like the following.
 ***
 
 ###### TUTORIAL NAVIGATION  
-**Next Page:**  [[Launching a VM]]  
-**Previous Page:**  [[Dashboard Overview]]  
+**(Next)**  [[Launching a VM]]  
+**(Previous)**  [[Dashboard Overview]]   
+[[Openstack Tutorial Index]]   
