@@ -1,44 +1,78 @@
-## Background
-You can view how your network topology looks like under Project -> Network -> Network Topology
+### Create a Network
+You can view your network topology by clicking Project, then click Network and choose Network Topology from the menu that appears.  You should see the public network which is accessible to all projects.
 
+<!-- image out of date
 <img src=http://i.imgur.com/3pR0ysT.png>   
+-->
+[[tutorial_screenshots/network_topology_01.png|Network Topology]]
 
-## Network Setup
-Click on Create Network
-  
-Give a Network Name:  
+Click the "Create Network" button on the right side of the screen, above the network topology map.  
 
+Give your network a name:  
+
+<!-- image out of date
 <img src=http://i.imgur.com/GqESEUS.png> 
+-->
+[[tutorial_screenshots/create_network.png|Create Network]]
+Next, click "Subnet" and set up your private network's subnet.  For your private networks, you should use IP addresses which fall within the ranges that are specifically reserved for private networks: 
 
-Fill in subnet info: 
+10.0.0.0/8
+172.16.0.0/12
+192.168.0.0/16
 
-You can choose whatever IP range you want, as this would be specific for your project. 
+In the example below, we configure a network containing addresses 192.168.100.1 to 192.168.100.255.
 
+(Technically, your private network will still work if you choose any IP outside these ranges, but this causes problems with connecting to IPs in the outside world - so don't do it!)
+
+<!-- image out of date
 <img src=http://i.imgur.com/92xk0IQ.png> 
+-->
+[[tutorial_screenshots/create_network_subnet.png|Create Subnet]]
 
-Enable DHCP under Subnet Details:  
+Next, click Subnet Details.  Check the box next to Enable DHCP so that your VM instances will automatically be assigned an IP on the subnet.
 
+In the DNS Name Servers box, type '8.8.8.8' (you may recognize this as one of Google's public name servers).
+
+<!-- image out of date
 <img src=http://i.imgur.com/Hz1ShP4.png> 
+-->
 
-Click on Create.
+[[tutorial_screenshots/create_network_details.png|Subnet Details]]
 
-If you go back to Network Topology you should see your virtual private network 
-next to the public network.  
+For now, leave the Allocation Pools and Host Routes boxes empty.  Click on Create.
 
+The Network Topology should now show your virtual private network next to the public network.  
+
+<!-- image out of date
 <img src=http://i.imgur.com/Rwaybcf.png> 
+-->
+
+[[tutorial_screenshots/network_topology_02.png|Network Topology with Private Network]
 
 ### Create Router
-Router acts as a gateway for external connectivity. 
-While under Network Topology page click on Create Router.  
-Give Router Name: router-"project-name"  
+A router acts as a gateway for external connectivity. 
 
+From the Network Topology page click on Create Router.  
+
+Give your router a name that indicates what project it is attached to.
+
+From the External Network dropdown, select the 'public' network, and click Create.
+
+<!-- img out of date
 <img src=http://i.imgur.com/lDlSD3A.png> 
-  
-You can see the new router created  under the Network Topology.  
-and also even under Project -> Network -> Routers.
+-->
+[[tutorial_screenshots/create_router.png|Create Router]]
 
+You should now see the router in the Network Topology view.  (It also appears under Project->Network->Routers).
+
+Notice that it is now connected to the public network, but not your private network.
+
+<!-- img out of date
 <img src=http://i.imgur.com/uqarUe9.png>
+-->
+[[tutorial_screenshots/network_topology_03.png|Network Topology with Router]]
 
+<!-- info out of date
 ### Set Router Gateway
 Navigate to Project -> Network -> Routers.
 
@@ -49,32 +83,40 @@ Choose the external network "pubnet1".
 <img src=http://i.imgur.com/BALYCGn.png>  
 
 Click on Set Gateway.
+-->
 
-### Set Internal Interface
-Creating an Interface to Internal Network
-Navigate to Project -> Network -> Routers
+### Set Internal Interface on the Router
+In order to route between your private network and the outside world, you must give the router an interface on your private network.  From the Network Topology view, click on the router you just created, and click 'Add Interface' on the popup that appears.
 
-Click on the new router you just created , in my example "router-test".
-
+<!--img out of date
 <img src=http://i.imgur.com/j4kNfCX.png>
+-->
+[[tutorial_screenshots/add_interface_01.png|Add Interface]]
 
-Under the Interfaces -> Click on Add Interface
+Choose your subnet from drop down list.
 
-Choose the subnet from drop down list.
-
+<!--img out of date
 <img src=http://i.imgur.com/5lu0DYh.png>
+-->
+[[tutorial_screenshots/add_interface_02.png|Add Interface]]
+Click "Add Interface."
 
-Click on Add Interface
+You will be taken to the Interface page (Project->Network->Routers->Intefaces) where you can see the new entry with an IP address assigned to it. 
 
-Under Interface you can see a new entry with an IP address assigned to it. 
-The status shows as "DOWN" always. This will not affect your existing setup.
+The status always shows as "DOWN". Don't worry, this will not affect your existing setup.
 
+<!--img out of date
 <img src=http://i.imgur.com/wwmvxyt.png>
- 
+-->
+[[tutorial_screenshots/routers-interfaces.png|Interfaces]] 
+
 ### Checklist
 Your Network Topology should look like the following.
 
+<!--img out of date
 <img src=http://i.imgur.com/pMqWOAx.png>
+-->
+[[tutorial_screenshots/network_topology_04.png]]
 
-#### Launch the VM instructions
+#### NEXT PAGE
 [[Launching a VM]]
