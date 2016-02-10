@@ -120,8 +120,9 @@ Your Network Topology should look like the following.
 -->
 [[tutorial_screenshots/network_topology_04.png]]
 
-#### NEXT PAGE
-[[Launching a VM]]
 
-####PREVIOUS PAGE
-[[Access the OpenStack Dashboard]]
+***
+
+###### TUTORIAL NAVIGATION  
+**Next Page:**  [[Launching a VM]]  
+**Previous Page:**  [[Dashboard Overview]]  
