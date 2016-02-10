@@ -12,8 +12,8 @@ You can create a key pair on your local machine, then upload the public key to t
    
 Open a terminal and type the following commands (in the example, we have named the key cloud.key, but you can name it anything you want):
    
-   $ cd ~/.ssh
-   $ ssh-keygen -t rsa -f cloud.key -C "your_name@your_computer" 
+     $ cd ~/.ssh
+     $ ssh-keygen -t rsa -f cloud.key -C "your_name@your_computer" 
 
 The -C (comment) field is not required, but it is useful to quickly identify different public keys.  For example, if Laura has both a laptop and a desktop computer that she will, she might use -C "Laura@laptop" to label the key she generates on the laptop, and -C "Laura@desktop" for the desktop.
  
@@ -21,11 +21,13 @@ You will be prompted to create a passphrase for the key.
 **IMPORTANT:** Do not forget the passphrase! If you do, you will be unable to use your key.
 
 Two files will be created:
-   cloud.key //private key - don’t share this with anyone, and never uploaded it to a VM
-   cloud.key.pub  // this is your public key    
+
+     cloud.key      //private key - don’t share this with anyone, and never uploaded it to a VM
+     cloud.key.pub  // this is your public key    
 
 On your terminal:  
-   $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard 
+
+     $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard 
     
 Go back to the Openstack Dashboard, where you should still be on the Key Pairs tab
 (If not, find it under Project -> Compute -> Access and Security --> Key Pairs)
@@ -64,14 +66,17 @@ One more step is necessary to fully enable the key.  If you have more than one V
 In order to make this work without putting your private key anywhere else but your own computer, you must add the key to ssh-agent and 'forward' it during the SSH command.
 
 First, add the key to your ssh agent:
+
      $ cd ~/.ssh
      $ ssh-add cloud.pem
 
 Check that it is added with the command
+
      $ ssh-add -l
      2048 SHA256:D0DLuODzs15j2OaZnA8I52aEeY3exRT2PCsUyAXgI24 /Users/kamfonik/.ssh/cloud.pem (RSA)
 
 To forward the key, you will use the -A flag with the ssh command, for example:
+
      $ ssh -A user@192.168.100.2
 
 Depending on your system, you might have to repeat these steps after you reboot or log out of your computer.  You can always check if your ssh key is added by running the command:
