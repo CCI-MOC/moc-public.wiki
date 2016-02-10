@@ -52,7 +52,6 @@ The Network Topology should now show your virtual private network next to the pu
 
 ***
 
-###### TUTORIAL NAVIGATION  
-**(Next)**  [[Create a Router]]  
-**(Previous)**  [[Dashboard Overview]]   
+####Next:   [[Create a Router]]  
+######Previous:   [[Dashboard Overview]]   
 [[Openstack Tutorial Index]]   
