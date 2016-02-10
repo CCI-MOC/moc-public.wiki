@@ -89,6 +89,10 @@ You should see an output like this:
 
 which means your key is added.
 
+####Next:  [[Launching a VM]]  
+######Previous:  [[Access and Security]]  
+[[Openstack Tutorial Index]] 
+
 <!--
 #### Adding ssh key to ssh-agent
 
