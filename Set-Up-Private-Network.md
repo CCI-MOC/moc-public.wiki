@@ -14,11 +14,12 @@ Give your network a name:
 <img src=http://i.imgur.com/GqESEUS.png> 
 -->
 [[tutorial_screenshots/create_network.png|Create Network]]
+
 Next, click "Subnet" and set up your private network's subnet.  For your private networks, you should use IP addresses which fall within the ranges that are specifically reserved for private networks: 
 
-10.0.0.0/8
-172.16.0.0/12
-192.168.0.0/16
+10.0.0.0/8   
+172.16.0.0/12   
+192.168.0.0/16   
 
 In the example below, we configure a network containing addresses 192.168.100.1 to 192.168.100.255.
 
@@ -47,7 +48,7 @@ The Network Topology should now show your virtual private network next to the pu
 <img src=http://i.imgur.com/Rwaybcf.png> 
 -->
 
-[[tutorial_screenshots/network_topology_02.png|Network Topology with Private Network]
+[[tutorial_screenshots/network_topology_02.png|Network Topology with Private Network]]
 
 ### Create Router
 A router acts as a gateway for external connectivity. 
@@ -99,6 +100,7 @@ Choose your subnet from drop down list.
 <img src=http://i.imgur.com/5lu0DYh.png>
 -->
 [[tutorial_screenshots/add_interface_02.png|Add Interface]]
+
 Click "Add Interface."
 
 You will be taken to the Interface page (Project->Network->Routers->Intefaces) where you can see the new entry with an IP address assigned to it. 
@@ -118,5 +120,10 @@ Your Network Topology should look like the following.
 -->
 [[tutorial_screenshots/network_topology_04.png]]
 
-#### NEXT PAGE
-[[Launching a VM]]
+
+***
+
+###### TUTORIAL NAVIGATION  
+**(Next)**  [[Launching a VM]]  
+**(Previous)**  [[Dashboard Overview]]   
+[[Openstack Tutorial Index]]   
