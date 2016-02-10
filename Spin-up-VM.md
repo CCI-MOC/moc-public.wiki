@@ -1,9 +1,10 @@
 ##Background
 
-To start a VM, we need to use some base image. We will do this from the Public images accessible to us.
-Navigate: Project -> Compute -> Images -> Click on the Public tab
+To start a VM, we will need to a base image.  MOC has made several Public images available to users.  At the moment, these are the only approved images for use.
 
 ## Launch an Instance
+Navigate: Project -> Compute -> Images -> Click on the Public tab
+
 Click on Launch next to the public image(choose Ubuntu-LTS-amd).  
 "Launch" button is underneath Actions field.  
 
@@ -41,5 +42,8 @@ Once your VM is successfully running you can see the **Power State** changes fro
 
 Good Job!
 
-#### Launch the VM instructions
-[[Launching a VM]]
+***
+
+####Next: [[?]]
+#####Previous: [[Create a Key Pair]]
+[[Openstack Tutorial Index]]
