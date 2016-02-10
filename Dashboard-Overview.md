@@ -33,5 +33,6 @@ In future you would use this tab to create Swift object storage for your project
 ***
 
 ###### TUTORIAL NAVIGATION  
-**Next Page:**  [[Set Up Private Network]]  
-**Previous Page:**  [[Access the OpenStack Dashboard]]                           
+**(Next)**  [[Set Up Private Network]]  
+**(Previous)**  [[Access the OpenStack Dashboard]]   
+[[Openstack Tutorial Index]]                       
