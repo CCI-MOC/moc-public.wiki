@@ -68,7 +68,8 @@ Your Network Topology should look like the following.
 -->
 [[tutorial_screenshots/network_topology_04.png]]
 
-###### TUTORIAL NAVIGATION  
-**(Next)**  [[Access and Security]]  
-**(Previous)**  [[Set up a Private Network]]   
+***
+
+####Next: [[Access and Security]]  
+######Previous:  [[Set up a Private Network]]   
 [[Openstack Tutorial Index]]  
