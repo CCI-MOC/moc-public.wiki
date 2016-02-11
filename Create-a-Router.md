@@ -70,6 +70,6 @@ Your Network Topology should look like the following.
 
 ***
 
-####Next: [[Access and Security]]  
+####Next: [[Security Groups]]  
 ######Previous:  [[Set up a Private Network]]   
 [[Openstack Tutorial Index]]  
