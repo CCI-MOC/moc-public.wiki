@@ -18,3 +18,7 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Launch a VM]]
 *  [[Assign a Floating IP]]
 *  [[SSH to Cloud VM]]
+
+***
+
+######Back to [[Getting Started]]
