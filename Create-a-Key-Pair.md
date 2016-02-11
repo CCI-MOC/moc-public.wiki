@@ -4,26 +4,31 @@ For security, the VM images have password authentication disabled by default, so
 Click Access and Security, then click the Key Pairs tab which appears below it.
 
 #### Import a Key Pair  
-Prerequisite: ssh is installed in your system
+Prerequisite: You need ssh installed in your system
 
 You can create a key pair on your local machine, then upload the public key to the cloud.  This is the recommended method.
 
-   <img src=http://i.imgur.com/bLNxOmy.png>  
+<!--   <img src=http://i.imgur.com/bLNxOmy.png>  
+-->
+[[tutorial_screenshots/import_key.png]]
    
 Open a terminal and type the following commands (in the example, we have named the key cloud.key, but you can name it anything you want):
    
      $ cd ~/.ssh
-     $ ssh-keygen -t rsa -f cloud.key -C "your_name@your_computer" 
+     $ ssh-keygen -t rsa -f ~/.ssh/cloud.key -C "label_your_key" 
 
-The -C (comment) field is not required, but it is useful to quickly identify different public keys.  For example, if Laura has both a laptop and a desktop computer that she will, she might use -C "Laura@laptop" to label the key she generates on the laptop, and -C "Laura@desktop" for the desktop.
+Example:
+[[tutorial_screenshots/create_key.png]]
+
+**Pro Tip:** The `-C "label"` field is not required, but it is useful to quickly identify different public keys later.  You could use your email address as the label, or a user@host tag that identifies the computer the key is for.  For example, if Laura has both a laptop and a desktop computer that she will, she might use -C "Laura@laptop" to label the key she generates on the laptop, and -C "Laura@desktop" for the desktop.
  
 You will be prompted to create a passphrase for the key.  
 **IMPORTANT:** Do not forget the passphrase! If you do, you will be unable to use your key.
 
-Two files will be created:
+This process creates two files in your .ssh folder:
 
-     cloud.key      //private key - don’t share this with anyone, and never uploaded it to a VM
-     cloud.key.pub  // this is your public key    
+     cloud.key      # private key - don’t share this with anyone, and never upload it anywhere ever
+     cloud.key.pub  # this is your public key    
 
 On your terminal:  
 
@@ -77,7 +82,7 @@ Check that it is added with the command
 
 To forward the key, you will use the -A flag with the ssh command, for example:
 
-     $ ssh -A user@192.168.100.2
+     $ ssh -A -i cloud.key user@192.168.100.2
 
 Depending on your system, you might have to repeat these steps after you reboot or log out of your computer.  You can always check if your ssh key is added by running the command:
 
