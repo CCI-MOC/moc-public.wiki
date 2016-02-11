@@ -19,6 +19,6 @@ You can see the floating IP listed under IP Address field.
 
 ***
 
-####Next:  [[SSH to the VM]]  
+####Next:  [[SSH to Cloud VM]]  
 ######Previous:  [[Launch a VM]]  
 [[Openstack Tutorial Index]] 
