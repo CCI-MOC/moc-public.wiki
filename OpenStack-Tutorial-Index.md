@@ -11,6 +11,6 @@
 *  [[Create a Key Pair]]
 
 ####Create and Connect to the VM
-*  [[Launching a VM]]
+*  [[Launch a VM]]
 *  [[Assign a Floating IP]]
 *  [[SSH to Cloud VM]]
