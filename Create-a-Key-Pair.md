@@ -20,8 +20,6 @@ Open a terminal and type the following commands (in the example, we have named t
 
 Example:
 [[tutorial_screenshots/create_key.png]]
-
-**Pro Tip:** The `-C "label"` field is not required, but it is useful to quickly identify different public keys later.  You could use your email address as the label, or a user@host tag that identifies the computer the key is for.  For example, if Laura has both a laptop and a desktop computer that she will, she might use -C "Laura@laptop" to label the key she generates on the laptop, and -C "Laura@desktop" for the desktop.
  
 You will be prompted to create a passphrase for the key.  
 **IMPORTANT:** Do not forget the passphrase! If you do, you will be unable to use your key.
@@ -30,6 +28,8 @@ This process creates two files in your .ssh folder:
 
      cloud.key      # private key - don’t share this with anyone, and never upload it anywhere ever
      cloud.key.pub  # this is your public key    
+
+**Pro Tip:** The `-C "label"` field is not required, but it is useful to quickly identify different public keys later.  You could use your email address as the label, or a user@host tag that identifies the computer the key is for.  For example, if Laura has both a laptop and a desktop computer that she will, she might use -C "Laura@laptop" to label the key she generates on the laptop, and -C "Laura@desktop" for the desktop.
 
 On your terminal:  
 
