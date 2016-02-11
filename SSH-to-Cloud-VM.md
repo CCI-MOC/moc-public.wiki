@@ -47,5 +47,8 @@ ubuntu user is the default user for ubuntu machines.
 <!--#### Back to Main Instructions:  
 [[EC500-Instructions]]  -->
 
-#### Back to Dashboard Overview
-[[Dashboard Overview]]
+***
+
+You have reached the end of the tutorial! Good work!
+######Previous:  [[Assign a Floating IP]]  
+[[Openstack Tutorial Index]] 
