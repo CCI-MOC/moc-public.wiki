@@ -98,7 +98,7 @@ which means your key is added.
 ***
 
 ####Next:  [[Launching a VM]]  
-######Previous:  [[Access and Security]]  
+######Previous:  [[Security Groups]]  
 [[Openstack Tutorial Index]] 
 
 <!--
