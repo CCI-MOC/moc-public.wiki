@@ -59,6 +59,6 @@ Good Job!
 
 ***
 
-####Next: [[Associate a Floating IP]]
+####Next: [[Assign a Floating IP]]
 #####Previous: [[Create a Key Pair]]
 [[Openstack Tutorial Index]]
