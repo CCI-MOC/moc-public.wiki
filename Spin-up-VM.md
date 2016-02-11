@@ -1,37 +1,52 @@
 ##Background
 
-To start a VM, we will need to a base image.  MOC has made several Public images available to users.  At the moment, these are the only approved images for use.
+To start a VM, we will need a base image.  MOC has made several Public images available to users.  At the moment, these are the only approved images for use.
 
 ## Launch an Instance
-Navigate: Project -> Compute -> Images -> Click on the Public tab
+Navigate: Project -> Compute -> Images.  Make sure you are on the Public tab.
 
-Click on Launch next to the public image(choose Ubuntu-LTS-amd).  
-"Launch" button is underneath Actions field.  
+[[tutorial_screenshots/base_images_public.png]]
 
-**Note:** There are multiple tabs on the pop up window! Make sure you to review all  
- of them as per instructions before clicking on Launch!
+Click Launch Instance next to the public image of your choice.  In the example, we chose RHEL7.1.  
+
+**Important:** There are multiple tabs along the top of the the pop up window! Make sure you review all  
+ of them as per instructions before clicking on Launch! Otherwise, your launched VM may be inaccessible.
   
-Fill in VM Details 
-If the tiny flavor option is not applicable for the image chosen ,choose
-the small flavor. 
+######Details 
+Give your instance a name.
+
+Choose m1.small from the 'Flavor' dropdown.  The default m1.tiny flavor is too small for the base images which are available.  m1.small has enough resources for most purposes, so you should choose that unless you explicitly need more.  
+
+**Note: Do not use any of the 'BigData' flavors; those are only for a specific research project.  
+
+Double check that "Boot from image" is selected.
+<!--
 <img src=http://i.imgur.com/l7Iw8nN.png> 
+-->
+[[tutorial_screenshots/launch_details.png]]
 
-Access and Security:
-If not already selected choose the key-pair name.
-  
-<img src=http://i.imgur.com/FV0ACVj.png> 
+######Access and Security:
+Click to the next tab, and select the key pair you want to use with this VM.  
 
-Networking:
-Choose the Private Network name you just created.  
-Just drag and drop from the Available Networks.
+Make sure to check the box next to the security group where you enabled SSH.
+<!-- <img src=http://i.imgur.com/FV0ACVj.png> 
+-->
+[[tutorial_screenshots/launch_security.png]]
 
+######Networking:
+Make sure the Private Network you just created is under Selected Networks.  If not, you can drag and drop it from Available Networks.
+
+<!--
 <img src=http://i.imgur.com/nGUk8Qv.png> 
-Ignore other tabs:
+-->
+[[tutorial_screenshots/launch_networks.png]]
+######Post-Creation and Advanced Options tabs
+Ignore these two tabs.
 
-Click on Launch
+You are now ready to launch your VM - go ahead and click "Launch"!
 
 On a successful launch you would be redirected to Compute -> Instances tab  
-and can see the VM spawning.
+and can see the VM spawning.  
 
 <img src=http://i.imgur.com/h2V5EnF.png>
 
@@ -44,6 +59,6 @@ Good Job!
 
 ***
 
-####Next: [[?]]
+####Next: [[Associate a Floating IP]]
 #####Previous: [[Create a Key Pair]]
 [[Openstack Tutorial Index]]
