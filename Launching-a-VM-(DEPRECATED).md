@@ -1,3 +1,6 @@
+THIS PAGE IS DEPRECATED AND NO LONGER MAINTAINED
+It has been replaced by [[OpenStack Tutorial Index]]
+
 ### Overview
 To launch the vm on moc cluster follow the instructions on this page.
 
