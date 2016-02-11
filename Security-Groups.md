@@ -1,9 +1,7 @@
 Before you launch a VM, you must configure some security settings so that you will be able to log in via ssh.
 
 Navigate to Project -> Compute -> Access and Security
-
-#### Security Groups
-Navigate to Security Groups tab.  
+Click on the Security Groups tab.  
 You should see a ‘default’ security group.  
 
 <img src=http://i.imgur.com/difGeQ6.png>  
