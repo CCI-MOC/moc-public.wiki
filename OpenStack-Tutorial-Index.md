@@ -1,4 +1,4 @@
-If you're just starting out, we recommend starting from "Access the OpenStack Dashboard" and going through the tutorial in order (each page has navigation links at the bottom to help with this).  
+If you're just starting out, we recommend starting from [[Access the OpenStack Dashboard]] and going through the tutorial in order (each page has navigation links at the bottom to help with this).  
 
 If you just need to review a specific step, you can find the page you need in the list below.
 
