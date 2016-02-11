@@ -1,9 +1,7 @@
 To get involved, feel free to join the #moc irc channel on freenode where you can observe/participate in anything MOC. 
 
 ### Getting Started with OpenStack
-* [[Access the OpenStack dashboard]]
-* [[Launching a VM]]
-* [[SSH to Cloud VM]]
+* [Tutorial](https://github.com/CCI-MOC/moc-public/wiki/openstack-tutorial-index)
 * [Video tutorial](https://www.youtube.com/watch?v=9_PbcPV_jEU)
 * [[OpenStack FAQ]] 
 
