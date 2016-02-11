@@ -7,5 +7,10 @@
 * [[Create a Router]]
 
 ####Access and Security
-*  Security Groups
-*  Key Pairs
+*  [[Security Groups]]
+*  [[Create a Key Pair]]
+
+####Create and Connect to the VM
+*  [[Launching a VM]]
+*  [[Assign a Floating IP]]
+*  [[SSH to Cloud VM]]
