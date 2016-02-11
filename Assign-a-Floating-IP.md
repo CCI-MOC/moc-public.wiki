@@ -17,5 +17,8 @@ You can see the floating IP listed under IP Address field.
 
 <img src=http://i.imgur.com/8ndirMe.png>
 
-#### Launch the VM instructions
-[[Launching a VM]]
+***
+
+####Next:  [[SSH to the VM]]  
+######Previous:  [[Launch a VM]]  
+[[Openstack Tutorial Index]] 
