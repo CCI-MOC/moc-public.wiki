@@ -30,7 +30,7 @@ You will get a green "success" popup in the top left that shows your public IP a
 
 You can now see the floating IP is attached to your VM on the Instances page:
 
-[[tutorial_screenshots/floatingip_is_allocated.png]]
+[[tutorial_screenshots/floatingip_is_associated.png]]
 
 ## Disassociate a Floating IP 
 
@@ -42,7 +42,7 @@ Find the instance you want to remove the IP from in the list.  Click the red "Di
 
 This IP will be disassociated from the instance, but it will still remain allocated to your project.
 
-[[tutorial_screenshots/floatingip_dissassociate.png]]
+[[tutorial_screenshots/floatingip_disassociate.png]]
 
 ## Release a Floating IP
 
