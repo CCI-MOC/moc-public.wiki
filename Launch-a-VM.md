@@ -9,8 +9,7 @@ Navigate: Project -> Compute -> Images.  Make sure you are on the Public tab.
 
 Click Launch Instance next to the public image of your choice.  In the example, we chose RHEL7.1.  
 
-**Important:** There are multiple tabs along the top of the the pop up window! Make sure you review all  
- of them as per instructions before clicking on Launch! Otherwise, your launched VM may be inaccessible.
+**Important:** There are multiple tabs along the top of the the pop up window! Make sure you review all of them as per instructions before clicking on Launch! Otherwise, your launched VM may be inaccessible.
   
 ######Details 
 Give your instance a name.
