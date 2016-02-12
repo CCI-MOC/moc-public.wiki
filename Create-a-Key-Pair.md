@@ -9,8 +9,6 @@ Click Access and Security, then click the Key Pairs tab which appears below it.
 Prerequisite: You need ssh installed in your system
 
 You can create a key pair on your local machine, then upload the public key to the cloud.  This is the recommended method.
-
-[[tutorial_screenshots/import_key.png]]
    
 Open a terminal and type the following commands (in the example, we have named the key cloud.key, but you can name it anything you want):
    
@@ -18,6 +16,7 @@ Open a terminal and type the following commands (in the example, we have named t
      $ ssh-keygen -t rsa -f ~/.ssh/cloud.key -C "label_your_key" 
 
 Example:
+
 [[tutorial_screenshots/generate_key.png]]
  
 You will be prompted to create a passphrase for the key.  
@@ -41,6 +40,9 @@ Choose "Import Key Pair"
 
 Paste the public key that you just copied in the "Public Key" text box.  
 Give the key a name in the "Key Pair Name" Box.   
+
+[[tutorial_screenshots/import_key.png]]
+
 Click "Import Key Pair".  You will see your key pair appear in the list.
 
 [[tutorial_screenshots/key_pairs_02.png]]  
