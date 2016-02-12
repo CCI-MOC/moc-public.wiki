@@ -1,54 +1,41 @@
-<!--## Background
-Lets set up ssh port forwarding. 
- 
-This will enable us to ssh into the new vm which you just spawned on the OpenStack cluster from your local machine.  
+Before trying to access instances from the outside world, you need to make sure you have followed these steps:
 
-### SSH Tunelling Instructions
+* You followed the instruction in [[Create a Key Pair]] to set up a public ssh key.
+* Your public ssh-key was selected (in the Access and Security tab) while [launching the instance](https://github.com/CCI-MOC/moc-public/wiki/Launch-a-VM).
+* [[Assign a Floating IP]] to the instance in order to access it from outside world.
+* Make sure you have added rules in the [[Security Groups]] to allow ssh to the instance.
 
-1.On a new terminal run the following command:  
-  
-    $ ssh -L 2222:target.machine:22 [user@]proxy.machine -N
+Make note of the floating IP you have associated to your instance.
 
-where    
-proxy.machine : ssh-gateway ip which is 140.247.152.200    
-target.machine: Floating IP of VM
+[[tutorial_screenshots/floatingip_is_associated.png]]
 
-2.On a second terminal, you can ssh into your localhost (target.machine) using the SSH tunneling from the previous step:
--->
-For accessing the instances from outside world, you need to make sure you have followed these steps:-
-* Your public ssh-key selected (in access and security section) while launching the instance so that you can use it to ssh to the instance.
-* Assign floating-ip to the instance in order to access it from outside world.
-* Make sure you have added rules in the security-groups to allow ssh to the instance.
+In our example, the IP is 129.10.3.66.
 
-Sample reference video: https://www.youtube.com/watch?v=ZjdrVHPjltI
+Default images for all the base images are:
 
-Check out the floating IP you have associated to your instance.
+* all Ubuntu images: ubuntu
+* all CentOS images: centos
+* all RHEL images: cloud-user
 
-![](http://ataturk.github.io/tutorial/InstancesScreen.png)
+Our example VM was launched with the RHEL7.1 base image, the user we need is 'cloud-user'.  
 
-#### Ubuntu VM
-<!-- ssh ubuntu@localhost -p 2222-->
-    $ ssh ubuntu@<IP_ADDRESS>
-ubuntu user is the default user for ubuntu machines.
-<!--
-#### Cirros VM
+Open a Terminal window and type:
 
-    $ ssh cirros@localhost -p 2222   
-    $ cirros@localhost's password: "cubswin:)"  
--->
-#### CentOS VM
-<!-- ssh centos@localhost -p 2222-->
-    $ ssh centos@<IP_ADDRESS>
+      $ ssh cloud-user@129.10.3.66
 
-<!--
-#### Red Hat Enterprise Linux VM
-    $ ssh cloud-user@localhost -p 2222
--->
-<!--#### Back to Main Instructions:  
-[[EC500-Instructions]]  -->
+Since you have never connected to this VM before, you will be asked if you are sure you want to connect.  Type `yes`. 
+
+[[tutorial_screenshots/ssh_to_vm.png]]
+
+Note that if you haven't added your key to ssh-agent, you may need to specify the private key file, like this:
+
+      $ ssh -i ~/.ssh/cloud_key.pem cloud-user@129.10.3.66
+
+If you have problems with the SSH step, this page lists solutions to some common problems: [[Troubleshooting SSH Login]]
 
 ***
 
-You have reached the end of the tutorial! Good work!
+You have now reached the end of the tutorial! Good work!
+
 ######Previous:  [[Assign a Floating IP]]  
 [[Openstack Tutorial Index]] 
