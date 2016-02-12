@@ -9,8 +9,6 @@ Prerequisite: You need ssh installed in your system
 
 You can create a key pair on your local machine, then upload the public key to the cloud.  This is the recommended method.
 
-<!--   <img src=http://i.imgur.com/bLNxOmy.png>  
--->
 [[tutorial_screenshots/import_key.png]]
    
 Open a terminal and type the following commands (in the example, we have named the key cloud.key, but you can name it anything you want):
@@ -19,7 +17,7 @@ Open a terminal and type the following commands (in the example, we have named t
      $ ssh-keygen -t rsa -f ~/.ssh/cloud.key -C "label_your_key" 
 
 Example:
-[[tutorial_screenshots/create_key.png]]
+[[tutorial_screenshots/generate_key.png]]
  
 You will be prompted to create a passphrase for the key.  
 **IMPORTANT:** Do not forget the passphrase! If you do, you will be unable to use your key.
@@ -42,8 +40,9 @@ Choose "Import Key Pair"
 
 Paste the public key that you just copied in the "Public Key" text box.  
 Give the key a name in the "Key Pair Name" Box.   
-Click "Import Key Pair".  You will see your key pair appear.   
+Click "Import Key Pair".  You will see your key pair appear.  
 
+You can now skip ahead to (Adding the key to an ssh-agent)(#agent)
     
 #### Create a Key Pair
 
@@ -51,11 +50,11 @@ If you are having trouble creating a key pair with the instructions above, the O
 
 Click "Create a Key Pair", and enter a name for the key pair.
 
-   <img src=http://i.imgur.com/CSltnVH.png>   
+[[tutorial_screenshots/create_key.png]]
 
 You will be prompted to download a .pem file containing your private key.  (In the example, we have named the key 'cloud.pem', but you can name it anything.)  Save this file to your hard drive, for example in your Downloads folder.
 
-   <img src=http://i.imgur.com/emlemRK.png>   
+[[tutorial_screenshots/save_key.png]]  
 
 Store this key inside the .ssh folder on your local machine/laptop, using the following steps: 
     
@@ -63,13 +62,27 @@ Store this key inside the .ssh folder on your local machine/laptop, using the fo
      $ mv cloud.pem ~/.ssh/    # This command will copy the key you downloaded to your .ssh folder.  
      $ cd ~/.ssh               # Navigate to your .ssh folder
      $ chmod 400 cloud.pem     # Change the permissions of the file
-  
 
-#### Adding the key to an ssh-agent
+To see your public key, navigate to 
+Project-->Compute-->Access and Security-->Key Pairs
 
-One more step is necessary to fully enable the key.  If you have more than one VM instance, probably only one will have a publicly accessible IP address, so you will need to SSH to one, then from there to other ones.  
+You should see your key in the list.
 
-In order to make this work without putting your private key anywhere else but your own computer, you must add the key to ssh-agent and 'forward' it during the SSH command.
+[[tutorial_screenshots/key_pairs_01]]
+
+Click on the key, and you will see a screen of information that includes your public key:
+
+[[tutorial_screenshots/view_public_key.png]]
+
+The public key is the part of the key you distribute to VMs and remote servers.  You may find it convenient to paste it into a file inside your .ssh folder, so you don't always need to log into the website to see it.  Call the file something like `cloud_key.pub` to distinguish it from your private key.
+
+***Important: Never share your private key with anyone, or upload it to a server!***
+
+####<a name="agent"></a>Adding the key to an ssh-agent
+
+One more step is necessary if you will be using one VM as a gateway to the others, which is likely, since you may have more VMs than public IP addresses.  If you have more than one VM instance, probably only one will have a publicly accessible IP address, so you will need to SSH to one, then from there to other ones.
+
+How can you do this, since the private key is only on your local computer?  The solution is 'agent forwarding'. You add the key to an ssh-agent on your local machine and 'forward' it during the SSH command.
 
 First, add the key to your ssh agent:
 
