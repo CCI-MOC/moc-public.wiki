@@ -5,10 +5,11 @@ You're pretty sure you have set everything up correctly, but you keep getting th
 
 Here are a couple of common problems:
 * [Are you using the right user name?](#user)
-* [ssh is not enabled on the remote host] (#sshenable)
+* [ssh is not enabled on the VM security group] (#sshenable)
 * [your key is not on the remote host](#absentkey)
 * [file permissions are not correct on the remote host](#permissions)
 * [ssh-agent is not running, or your key is not added to it](#sshagent)
+* [REMOTE HOST IDENTIFICATION HAS CHANGED / Host key verification failed](#hostfail)
 
 ####<a name="user"></a>Are you using the right user name?
 Default usernames on each base image corresponds to the operating system:
@@ -122,3 +123,21 @@ from the first VM.  The output should look like:
 If it is blank, it means your key is not forwarded.  Did forget to type -A?
 
 If the agent is forwarded, but your key still doesn't work, use the instructions above to check that the correct key is added to the agent.
+
+####<a name="hostfail"></a>Host Verification Fails
+
+Your project may use the same floating IP for different VMs.  It is possible that moving the IP from one VM to another will cause you to get the following error message:
+
+[[tutorial_screenshots/host_fail.png]]
+
+This happens because your computer records an identification key each time it connects to a new host.  Remember this prompt?
+
+[[tutorial_screenshots/ssh_to_vm.png]]
+
+Your computer recorded a key from the first VM and associated it with the IP address.  Since it received a different key this time, it refuses to connect. If this happened unexpectedly, we might be worried that our VM was compromised in some way.  But in this case, we know we just changed which VM the IP address is pointing to, so it's OK.  We just need to remove the old host key.
+
+Open the file `~/.ssh/known_hosts` in your favorite text editor.  Find the line starting with the IP address of your VM.  It should look something like this:
+
+      129.10.3.66 ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAy NTYAAABBBNAdpmhHLWgwwiUf8nU4xr9G1HUvbsWMoVpyUMgcg64Foh5hUCYTX6VvxZdPO2S+fGZ2abtoz1LCkeEy3mAck0k=
+
+Just delete the entire line.  Try the ssh connection again.  You should get the `are you sure you want to connect` prompt.  Your computer will record the new host key.
