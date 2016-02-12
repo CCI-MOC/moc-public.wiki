@@ -57,6 +57,9 @@ Click the dropdown menu under the "Actions" column next to the IP you are not us
 The floating IP will be removed from your project. 
 
 * **Important:** Don't release the floating IP if you know in the future you will need the exact same floating IP again.  Just keep the IP allocated to your project for future use.
+
+[[tutorial_screenshots/floatingip_release.png]]
+
 ***
 
 ####Next:  [[SSH to Cloud VM]]  
