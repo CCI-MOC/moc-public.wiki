@@ -3,8 +3,7 @@ For security, the VM images have password authentication disabled by default, so
 
 Click Access and Security, then click the Key Pairs tab which appears below it.
 
-<img border="10" border-color="black" src="tutorial_screenshots/key_pairs_01.png" >
-<!--[[tutorial_screenshots/key_pairs_01.png]]-->
+[[tutorial_screenshots/key_pairs_01.png]]
 
 #### Import a Key Pair  
 Prerequisite: You need ssh installed in your system
