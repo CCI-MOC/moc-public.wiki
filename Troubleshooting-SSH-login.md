@@ -5,6 +5,7 @@ You're pretty sure you have set everything up correctly, but you keep getting th
 
 Here are a couple of common problems:
 * [Are you using the right user name?](#user)
+* [ssh is not enabled on the remote host] (#sshenable)
 * [your key is not on the remote host](#absentkey)
 * [file permissions are not correct on the remote host](#permissions)
 * [ssh-agent is not running, your your key is not added to it](#sshagent)
@@ -17,6 +18,17 @@ Default usernames on each base image corresponds to the operating system:
 If you fail to specify the user in the ssh command, it will try to log you in using whatever username you are logged in as on your local machine.  Specify the user:
 
       $ ssh -A ubuntu@your_vm's_IP
+
+***
+
+####<a name="sshenable"></a>Did you enable SSH on the VM?
+Did you create a security group with SSH enabled?  Did you remember to select this security group when you launched this VM?
+
+Instructions on creating a security group are here: [[Security Groups]]
+
+If you have the security group and just forgot to assign it, you can add it to your VM after launch.  Go to Project-->Compute--Instances and click the dropdown menu under the 'Actions' column next to your VM.  Choose 'Edit Security Groups'.  
+
+A popup will appear. Find the correct security group in the list to the left and click the `+` button next to it.  It should move to the list on the right.  You can remove any security groups you don't want from the list on the right by clicking the `-` button which moves them back to the left side.  Once you have the right group(s) added, click Save.
 
 ***
 
