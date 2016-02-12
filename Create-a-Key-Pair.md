@@ -31,7 +31,7 @@ This process creates two files in your .ssh folder:
 
 On your terminal:  
 
-     $ pbcopy < ~/.ssh/"public-key"  #copies the contents of public key to clipboard 
+     $ pbcopy < ~/.ssh/cloud.key.pub  #copies the contents of public key to clipboard 
     
 Go back to the Openstack Dashboard, where you should still be on the Key Pairs tab
 (If not, find it under Project -> Compute -> Access and Security --> Key Pairs)
@@ -40,7 +40,9 @@ Choose "Import Key Pair"
 
 Paste the public key that you just copied in the "Public Key" text box.  
 Give the key a name in the "Key Pair Name" Box.   
-Click "Import Key Pair".  You will see your key pair appear.  
+Click "Import Key Pair".  You will see your key pair appear in the list.
+
+[[tutorial_screenshots/key_pairs_02.png]]  
 
 You can now skip ahead to (Adding the key to an ssh-agent)(#agent)
     
@@ -68,7 +70,7 @@ Project-->Compute-->Access and Security-->Key Pairs
 
 You should see your key in the list.
 
-[[tutorial_screenshots/key_pairs_01]]
+[[tutorial_screenshots/key_pairs_03.png]]
 
 Click on the key, and you will see a screen of information that includes your public key:
 
