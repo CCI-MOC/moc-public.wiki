@@ -44,7 +44,7 @@ Click "Import Key Pair".  You will see your key pair appear in the list.
 
 [[tutorial_screenshots/key_pairs_02.png]]  
 
-You can now skip ahead to (Adding the key to an ssh-agent)(#agent)
+You can now skip ahead to [Adding the key to an ssh-agent](#agent)
     
 #### Create a Key Pair
 
@@ -78,7 +78,7 @@ Click on the key, and you will see a screen of information that includes your pu
 
 The public key is the part of the key you distribute to VMs and remote servers.  You may find it convenient to paste it into a file inside your .ssh folder, so you don't always need to log into the website to see it.  Call the file something like `cloud_key.pub` to distinguish it from your private key.
 
-***Important: Never share your private key with anyone, or upload it to a server!***
+**Important: Never share your private key with anyone, or upload it to a server!**
 
 ####<a name="agent"></a>Adding the key to an ssh-agent
 
@@ -112,7 +112,7 @@ which means your key is added.
 
 ***
 
-####Next:  [[Launching a VM]]  
+####Next:  [[Launch a VM]]  
 ######Previous:  [[Security Groups]]  
 [[Openstack Tutorial Index]] 
 
