@@ -23,7 +23,7 @@ Double check that "Boot from image" is selected.
 [[tutorial_screenshots/launch_details.png]]
 
 #####Access and Security:
-Click to the next tab, and select the key pair you want to use with this VM.  
+Click to the next tab, and select the key pair you want to use with this VM.  Openstack currently only supports adding a single key pair.  We will discuss how to add additional public keys [later in the tutorial](https://github.com/CCI-MOC/moc-public/wiki/SSH-to-Cloud-VM#more-ssh-keys).
 
 Make sure to check the box next to the security group where you enabled SSH.
 
