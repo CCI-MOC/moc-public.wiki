@@ -35,7 +35,7 @@ If you have problems with the SSH step, this page lists solutions to some common
 
 ***
 
-####Adding other people's SSH keys to the instance.
+####<a name="more-ssh-keys"></a>Adding other people's SSH keys to the instance.
 
 You were able to log into using your own SSH key.  Right now Openstack only permits one key to be added at launch, so you need to add your teammates keys manually.
 
