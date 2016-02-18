@@ -11,7 +11,7 @@ Make note of the floating IP you have associated to your instance.
 
 In our example, the IP is 129.10.3.66.
 
-Default images for all the base images are:
+Default usernames for all the base images are:
 
 * all Ubuntu images: ubuntu
 * all CentOS images: centos
@@ -34,6 +34,32 @@ Note that if you haven't added your key to ssh-agent, you may need to specify th
 If you have problems with the SSH step, this page lists solutions to some common problems: [[Troubleshooting SSH Login]]
 
 ***
+
+####Adding other people's SSH keys to the instance.
+
+You were able to log into using your own SSH key.  Right now Openstack only permits one key to be added at launch, so you need to add your teammates keys manually.
+
+Get the public key from your friends.  If they used ssh-keygen to create their key, this will be in a file called <key_name>.pub.  If they created a key using the "Create Key Pair" button on the dashboard, their public key is viewable from the Key Pairs tab.  Click on a key pair name.  The public key starts with 'ssh-rsa' and looks something like this:
+
+     ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDL6O5qNZHfgFwf4vnnib2XBub7ZU6khy6z6JQl3XRJg6I6gZ+Ss6tNjz0Xgax5My0bizORcka/TJ33S36XZfzUKGsZqyEl/ax1Xnl3MfE/rgq415wKljg4+QvDznF0OFqXjDIgL938N8G4mq/cKKtRSMdksAvNsAreO0W7GZi24G1giap4yuG4XghAXcYxDnOSzpyP2HgqgjsPdQue919IYvgH8shr+sPa48uC5sGU5PkTb0Pk/ef1Y5pLBQZYchyMakQvxjj7hHZaT/Lw0wIvGpPQay84plkjR2IDNb51tiEy5x163YDtrrP7RM2LJwXm+1vI8MzYmFRrXiqUyznd test_user@demo
+
+Create a file called something like 'teammates.pub' and paste in your team's public keys, one per line.  Hang onto this file to save yourself from having to do all the copy/pasting every time you launch a new vm.
+
+Copy the file to the vm:
+
+     [you@your-laptop ~]$ scp teammates.pub cloud-user@129.10.3.66:~
+
+If the copy works, you will see the output
+
+     testfile.txt                  100%    0     0.0KB/s   00:00 
+
+Append the file's contents to authorized_keys:
+
+     [cloud-user@test-vm ~]# cat testfile >> ~/.ssh/authorized_keys
+
+Now your teammates should also be able to log in.
+
+Make sure to use `>>` instead of `>` to avoid overwriting your own key.
 
 You have now reached the end of the tutorial! Good work!
 
