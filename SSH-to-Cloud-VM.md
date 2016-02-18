@@ -61,6 +61,21 @@ Now your teammates should also be able to log in.
 
 Make sure to use `>>` instead of `>` to avoid overwriting your own key.
 
+#### Setting a password
+
+When the VMs are launched, a strong, randomly-generated password is created for the default user, and then discarded.  Once you connect to your VM, you will want to set a password in case you ever need to log in via the console in the web dashboard - for example, if your network connections aren't working right.  
+
+Since you are not using it to log in over SSH or to sudo, it doesn't really matter how hard it is to type, and we recommend using a randomly-generated password.  Create a random password like this:
+
+     [cloud-user@test-vm ~]$ cat /dev/urandom | base64 | dd count=14 bs=1
+     C8a6lipvDcLY6j14+0 records in
+     14+0 records out
+     14 bytes transferred in 0.030097 secs (465 bytes/sec)
+
+The 'count' parameter controls the number of characters.  The first <count> characters of the output are your randomly generated output, followed immediately by "<count>+0", so in the above example the password is: `C8a6lipvDcLY6j` .
+
+Set the password for cloud-user using the command `sudo passwd cloud-user`.  Store the password in a secure place.  Don't send it over email, post it on your wall on a sticky note, etc.
+
 You have now reached the end of the tutorial! Good work!
 
 ######Previous:  [[Assign a Floating IP]]  
