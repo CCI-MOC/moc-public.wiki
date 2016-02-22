@@ -50,6 +50,8 @@ The 'count' parameter controls the number of characters.  The first <count> char
 
 Set the password for cloud-user using the command `sudo passwd cloud-user`.  Store the password in a secure place.  Don't send it over email, post it on your wall on a sticky note, etc.
 
+***
+
 ####<a name="more-ssh-keys"></a>Adding other people's SSH keys to the instance.
 
 You were able to log into using your own SSH key.  Right now Openstack only permits one key to be added at launch, so you need to add your teammates keys manually.
