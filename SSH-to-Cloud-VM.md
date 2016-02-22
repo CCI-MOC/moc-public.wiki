@@ -35,11 +35,26 @@ If you have problems with the SSH step, this page lists solutions to some common
 
 ***
 
+#### Setting a password
+
+When the VMs are launched, a strong, randomly-generated password is created for the default user, and then discarded.  Once you connect to your VM, you will want to set a password in case you ever need to log in via the console in the web dashboard - for example, if your network connections aren't working right.  
+
+Since you are not using it to log in over SSH or to sudo, it doesn't really matter how hard it is to type, and we recommend using a randomly-generated password.  Create a random password like this:
+
+     [cloud-user@test-vm ~]$ cat /dev/urandom | base64 | dd count=14 bs=1
+     C8a6lipvDcLY6j14+0 records in
+     14+0 records out
+     14 bytes transferred in 0.030097 secs (465 bytes/sec)
+
+The 'count' parameter controls the number of characters.  The first <count> characters of the output are your randomly generated output, followed immediately by "<count>+0", so in the above example the password is: `C8a6lipvDcLY6j` .
+
+Set the password for cloud-user using the command `sudo passwd cloud-user`.  Store the password in a secure place.  Don't send it over email, post it on your wall on a sticky note, etc.
+
 ####<a name="more-ssh-keys"></a>Adding other people's SSH keys to the instance.
 
 You were able to log into using your own SSH key.  Right now Openstack only permits one key to be added at launch, so you need to add your teammates keys manually.
 
-Get the public key from your friends.  If they used ssh-keygen to create their key, this will be in a file called <key_name>.pub.  If they created a key using the "Create Key Pair" button on the dashboard, their public key is viewable from the Key Pairs tab.  Click on a key pair name.  The public key starts with 'ssh-rsa' and looks something like this:
+Get your teammates' public keys.  If they used ssh-keygen to create their key, this will be in a file called <key_name>.pub on their machine.  If they created a key via the dashboard, or imported the key created with ssh-keygen, their public key is viewable from the Key Pairs tab.  Click on the key pair name.  The public key starts with 'ssh-rsa' and looks something like this:
 
      ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDL6O5qNZHfgFwf4vnnib2XBub7ZU6khy6z6JQl3XRJg6I6gZ+Ss6tNjz0Xgax5My0bizORcka/TJ33S36XZfzUKGsZqyEl/ax1Xnl3MfE/rgq415wKljg4+QvDznF0OFqXjDIgL938N8G4mq/cKKtRSMdksAvNsAreO0W7GZi24G1giap4yuG4XghAXcYxDnOSzpyP2HgqgjsPdQue919IYvgH8shr+sPa48uC5sGU5PkTb0Pk/ef1Y5pLBQZYchyMakQvxjj7hHZaT/Lw0wIvGpPQay84plkjR2IDNb51tiEy5x163YDtrrP7RM2LJwXm+1vI8MzYmFRrXiqUyznd test_user@demo
 
@@ -61,22 +76,31 @@ Now your teammates should also be able to log in.
 
 Make sure to use `>>` instead of `>` to avoid overwriting your own key.
 
-#### Setting a password
+***
 
-When the VMs are launched, a strong, randomly-generated password is created for the default user, and then discarded.  Once you connect to your VM, you will want to set a password in case you ever need to log in via the console in the web dashboard - for example, if your network connections aren't working right.  
+####<a name="more-users"></a>Adding users to the instance.
 
-Since you are not using it to log in over SSH or to sudo, it doesn't really matter how hard it is to type, and we recommend using a randomly-generated password.  Create a random password like this:
+You may decide that each teammate should have their own user on the VM instead of everyone logging in to the default user. 
 
-     [cloud-user@test-vm ~]$ cat /dev/urandom | base64 | dd count=14 bs=1
-     C8a6lipvDcLY6j14+0 records in
-     14+0 records out
-     14 bytes transferred in 0.030097 secs (465 bytes/sec)
+Once you log into the vm, you can create another user like this.  Note that the 'sudo_group' is different for different OS - in CentOS and Red Hat, the group is called 'wheel', while in Ubuntu, the group is called 'sudo'.
 
-The 'count' parameter controls the number of characters.  The first <count> characters of the output are your randomly generated output, followed immediately by "<count>+0", so in the above example the password is: `C8a6lipvDcLY6j` .
+     $ sudo su
+     # useradd -m <username>
+     # passwd <username>
+     # usermod -aG <sudo_group> <username>    <-- skip this step for users who should not have root access
+     # su username
+     $ cd ~
+     $ mkdir .ssh
+     $ chmod 700 .ssh
+     $ cd .ssh
+     $ vi authorized_keys   <------- paste the public key for that user here
+     $ chmod 600 authorized_keys
 
-Set the password for cloud-user using the command `sudo passwd cloud-user`.  Store the password in a secure place.  Don't send it over email, post it on your wall on a sticky note, etc.
+***
 
-You have now reached the end of the tutorial! Good work!
+#####You have now reached the end of the tutorial! Good work!
+
+***
 
 ######Previous:  [[Assign a Floating IP]]  
 [[Openstack Tutorial Index]] 
