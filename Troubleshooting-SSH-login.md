@@ -15,6 +15,7 @@ Here are a couple of common problems:
 Default usernames on each base image corresponds to the operating system:
 * centos base images have the user 'centos'
 * ubuntu base images have the user 'ubuntu'
+* red hat base images have the user 'cloud-user'
 
 If you fail to specify the user in the ssh command, it will try to log you in using whatever username you are logged in as on your local machine.  Specify the user:
 
@@ -27,7 +28,7 @@ Did you create a security group with SSH enabled?  Did you remember to select th
 
 Instructions on creating a security group are here: [[Security Groups]]
 
-If you have the security group and just forgot to assign it, you can add it to your VM after launch.  Go to Project-->Compute-->Instances and click the dropdown menu under the 'Actions' column next to your VM.  Choose 'Edit Security Groups'.  
+If you forgot to create or assign the security group, you can add it to your VM after launch.  Go to Project-->Compute-->Instances and click the dropdown menu under the 'Actions' column next to your VM.  Choose 'Edit Security Groups'.  
 
 A popup will appear. Find the correct security group in the list to the left and click the `+` button next to it.  It should move to the list on the right.  You can remove any security groups you don't want from the list on the right by clicking the `-` button which moves them back to the left side.  
 
