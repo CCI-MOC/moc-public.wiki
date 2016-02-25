@@ -99,19 +99,13 @@ Check that it is added with the command
      $ ssh-add -l
      2048 SHA256:D0DLuODzs15j2OaZnA8I52aEeY3exRT2PCsUyAXgI24 /Users/kamfonik/.ssh/cloud.pem (RSA)
 
-To forward the key, you will use the -A flag with the ssh command, for example:
+Depending on your system, you might have to repeat these steps after you reboot or log out of your computer.  You can always check if your ssh key is added by running the `ssh-add -l` command.
 
-     $ ssh -A -i cloud.key user@192.168.100.2
+Once the key is added, you will be able to forward it over an SSH connection, like this:
 
-Depending on your system, you might have to repeat these steps after you reboot or log out of your computer.  You can always check if your ssh key is added by running the command:
+     $ ssh -A -i cloud.key <username>@<remote-host-IP>
 
-     $ssh-add -l
-
-You should see an output like this:
-
-     2048 SHA256:2Egmra5qXWAatjqLjYd/9xreBb2k/DbJAHQovpaeR2U cloud.pem (RSA)
-
-which means your key is added.
+Connecting via SSH is discussed in more detail later in the tutorial ([[SSH to Cloud VM]]); for now, just proceed to the next step below.
 
 ***
 
