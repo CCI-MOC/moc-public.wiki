@@ -1,8 +1,4 @@
-Please fill out the following form and email it to moc-kaizen-l@bu.edu:  
-
-[Account Request Form (.docx)](MOCAccountRequestForm_TrustedUser.docx)  
-[Account Request Form (.pdf)] (MOCAccountRequestForm_TrustedUser.pdf)  
-[Account Request Form (.txt)] (MOCAccountRequestForm_TrustedUser.txt)  
+To request an account, please fill out the [online request form](http://info.massopencloud.org/user-account-requet-form/).  
 
 Video Tutorial: [Getting Started with MOC Production (Kaizen)](http://screencast.com/t/a1mnHDaUK)  
 
