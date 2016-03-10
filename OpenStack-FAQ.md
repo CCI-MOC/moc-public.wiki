@@ -22,6 +22,7 @@ https://www.youtube.com/watch?v=ZjdrVHPjltI
       * Enter a DNS Name Server - 8.8.8.8
       * Save the changes.
 
-
+#### Why do I see too much connection-drop errors? Is there a solution for it?
+[Reason for connection drops and solution](https://github.com/CCI-MOC/moc-public/wiki/frequent-connection-drops-to-instances)
 
 
