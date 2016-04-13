@@ -16,7 +16,7 @@
 * Kyle Liberti kliberti@bu.edu (intern)
 * Radoslav Milanov radonm@bu.edu
 * Dimitri Makrigiorgos dmak1112@bu.edu
-* Wjdan Alharthi walharth@bu.edu
+* Wjdan Alharthi walharth@bu.edu (intern) 
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
