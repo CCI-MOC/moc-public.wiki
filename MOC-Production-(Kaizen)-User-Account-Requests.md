@@ -1,4 +1,4 @@
-To request an account, please fill out the [online request form](http://info.massopencloud.org/user-account-requet-form/).  
+To request an account, please fill out the [online request form](http://info.massopencloud.org/user-account-request-form/).  
 
 Video Tutorial: [Getting Started with MOC Production (Kaizen)](http://screencast.com/t/a1mnHDaUK)  
 
