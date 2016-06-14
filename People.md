@@ -30,6 +30,7 @@
 * Anuj Thakur thakur.an@husky.neu.edu (intern)
 * Ruoyu Chen chen.ruo@husky.neu.edu (intern)
 * Sourabh Bollapragada sourabhb@ccs.neu.edu (intern)
+* Rajul Kumar kumar.raju@husky.neu.edu (intern)
 
 ## MIT CSAIL
 * Jon Proulx jon@csail.mit.edu 617-669-1087 (cell)
