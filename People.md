@@ -18,6 +18,7 @@
 * Dimitri Makrigiorgos dmak1112@bu.edu (intern)
 * Wjdan Alharthi walharth@bu.edu (intern) 
 * Jeremy Freudberg jfreud@bu.edu (intern)
+* (Jethro) Shuwen Sun shwsun@cs.bu.edu, 617-816-1771(cell)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
