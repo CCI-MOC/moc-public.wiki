@@ -5,13 +5,7 @@ This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.ed
 * [[People]]
 
 ### Current Projects
-* [[HaaS]]
-* [[Mix and Match Federation]]
-* [[UI]]
-* [[Related]]: Projects we should read up on
-
-### Infrastructure
-* [[Ops tasks in Northeastern University MOC deployment]]
+Please visit [MOC official website](info.massopencloud.org) for complete details of current projects.
 
 ### Reference
 * OpenStack
@@ -25,5 +19,8 @@ This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.ed
 ### Related Reading
 * Google document describing current thinking on shared provisioning layer is available [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
 * for some debugging hints, look at: [Logging and debugging in OpenStack](http://vmartinezdelacruz.com/logging-and-debugging-in-openstack/)
+
+### Infrastructure 
+* [[Ops tasks in Northeastern University MOC deployment]]
 
 Out-of-date pages archived for reference are in the [[Archive]]
