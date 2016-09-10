@@ -1,21 +1,15 @@
+Please visit [MOC official website](http://info.massopencloud.org/team/) for the more up-to-date team list. 
+
 ## Boston University
 * [Orran Krieger:](http://okrieg.github.io) okrieg@bu.edu, 617-901-5483 (cell)
 * Piyanai Saowarattitada piyanai@bu.edu, 603-3053767 (cell)
-* Jonathan Bell jbell@bu.edu
 * Jason Hennessey henn@bu.edu
 * George Silvis gsilvis@bu.edu
 * Sahil Tikale tikale@bu.edu
 * Ata Turk ataturk@bu.edu
-* Yue Zhang zhangyue@bu.edu
-* MinYing Lu mylu@bu.edu     (intern)
 * Laura Kamfonik kamfonik@bu.edu
-* Hua Li lihua88@bu.edu
-* Abesari Woldeyesus abesary@bu.edu (intern)
-* Hang Xu xuh@bu.edu (intern)
 * Kristi Nikolla knikolla@bu.edu
-* Kyle Liberti kliberti@bu.edu (intern)
 * Radoslav Milanov radonm@bu.edu
-* Dimitri Makrigiorgos dmak1112@bu.edu (intern)
 * Wjdan Alharthi walharth@bu.edu (intern) 
 * Jeremy Freudberg jfreud@bu.edu (intern)
 * (Jethro) Shuwen Sun shwsun@cs.bu.edu, 617-816-1771(cell)
@@ -24,7 +18,6 @@
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
 * Abhishek Raju abhi@ccs.neu.edu
 * Apoorve Mohan apoorve@ccs.neu.edu (intern)
-* Ankita Gupta ankita1@ccs.neu.edu (intern)
 * Ravi Santosh Gudimetla ravig@ccs.neu.edu (intern)
 * Rahul Sharma rahuls@ccs.neu.edu
 * Gen Ohta ohta.g@husky.neu.edu (intern)
@@ -37,6 +30,15 @@
 * Jon Proulx jon@csail.mit.edu 617-669-1087 (cell)
 
 ## Alumni
+* Jonathan Bell jbell@bu.edu
+* Ankita Gupta ankita1@ccs.neu.edu (intern)
+* Dimitri Makrigiorgos dmak1112@bu.edu (intern)
+* Kyle Liberti kliberti@bu.edu (intern)
+* Hua Li lihua88@bu.edu
+* Abesari Woldeyesus abesary@bu.edu (intern)
+* Hang Xu xuh@bu.edu (intern)
+* Yue Zhang zhangyue@bu.edu
+* MinYing Lu mylu@bu.edu     (intern)
 * Ian Zenhack ian@zenhack.net
 * Huy Le huyle333@bu.edu
 * Owen Zhang naghceuz@bu.edu
