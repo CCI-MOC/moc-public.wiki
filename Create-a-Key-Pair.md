@@ -57,7 +57,7 @@ Click "Create a Key Pair", and enter a name for the key pair.
 
 [[tutorial_screenshots/create_key.png]]
 
-You will be prompted to download a .pem file containing your private key.  (In the example, we have named the key 'cloud.pem', but you can name it anything.)  Save this file to your hard drive, for example in your Downloads folder.
+You will be prompted to download a .pem file containing your private key.  (In the example, we have named the key 'cloud_key.pem', but you can name it anything.)  Save this file to your hard drive, for example in your Downloads folder.
 
 [[tutorial_screenshots/save_key.png]]  
 
