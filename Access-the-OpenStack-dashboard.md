@@ -58,7 +58,8 @@ Use your openstack user credentials to login.  Your username will be your email 
 Once you login you should see an overview of the resources like instances(vms), CPU, RAM etc. Take some time to
 just browse around.
 
-<img src=http://i.imgur.com/ZTK0J5i.png>  
+[[tutorial_screenshots/liberty/project_overview.png|Project Overview]]
+<!--img src=http://i.imgur.com/ZTK0J5i.png-->  
 
 ## Change Your Password
 The first time you log in, you must change your temporary password to one that only you know.  Find your username in the top right corner of the dashboard, and click on it.  Choose "Change Password" from the menu that opens.  Enter your temporary password under "Current Password", and your new password in the other two boxes.
