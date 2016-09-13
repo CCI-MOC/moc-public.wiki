@@ -45,7 +45,7 @@ Point your browser to https://controller-0.kaizen.massopencloud.org
 
 You should see the following screen:      
 
-[[redhat_login_page_small.png|Red Hat Openstack Login Page]]
+[[tutorial_screenshots/kilo/redhat_login_page_small.png|Red Hat Openstack Login Page]]
 
 <!--img src=http://ataturk.github.io/tutorial/login.png-->
 <!--img src=http://i.imgur.com/6MsO98m.png-->
@@ -63,7 +63,7 @@ just browse around.
 ## Change Your Password
 The first time you log in, you must change your temporary password to one that only you know.  Find your username in the top right corner of the dashboard, and click on it.  Choose "Change Password" from the menu that opens.  Enter your temporary password under "Current Password", and your new password in the other two boxes.
 
-[[tutorial_screenshots/change_password.png|Change Password Menu]]
+[[tutorial_screenshots/kilo/change_password.png|Change Password Menu]]
 
 ***
  
