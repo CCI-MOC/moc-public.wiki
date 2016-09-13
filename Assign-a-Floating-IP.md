@@ -8,17 +8,17 @@ To get access to your other VMs, ssh from outside to a VM with a floating IP, th
 ## Allocate a Floating IP
 Navigate to Project -> Compute -> Instances
 
-Next to Instance Name -> Click on More(far right) -> Choose Associate Floating IP
+Next to Instance Name -> Click Actions dropdown arrow (far right) -> Choose Associate Floating IP
 
 [[tutorial_screenshots/floatingip_associate.png]]
 
 If you have some floating IPs already allocated to your project which are not yet associated with a VM, they will be available in the dropdown list on this screen.
 
-If you have no floating IPs allocated, you will see none in the list:
+If you have no floating IPs allocated, or all your allocated IPs are in use already, the dropdown list will be empty:
 
 [[tutorial_screenshots/floatingip_none.png]]
 
-You will see the following screen.  Make sure 'public' appears in the dropdown menu, and that you have not already met your quota of allocated IPs.  In the example, the project has a quota of 2 floating IPs, but we have not allocated any yet, so we can allocate up to 2 IPs.
+Click the + symbol to allocate an IP.  You will see the following screen.  Make sure 'public' appears in the dropdown menu, and that you have not already met your quota of allocated IPs.  In the example, the project has a quota of 2 floating IPs, but we have not allocated any yet, so we can allocate up to 2 IPs.
 
 Click Allocate.
 
