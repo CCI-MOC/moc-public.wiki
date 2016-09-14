@@ -10,7 +10,7 @@ From the External Network dropdown, select the 'public' network, and click Creat
 <!-- img out of date
 <img src=http://i.imgur.com/lDlSD3A.png> 
 -->
-[[tutorial_screenshots/create_router.png|Create Router]]
+[[tutorial_screenshots/kilo/create_router.png|Create Router]]
 
 You should now see the router in the Network Topology view.  (It also appears under Project->Network->Routers).
 
@@ -19,7 +19,7 @@ Notice that it is now connected to the public network, but not your private netw
 <!-- img out of date
 <img src=http://i.imgur.com/uqarUe9.png>
 -->
-[[tutorial_screenshots/network_topology_03.png|Network Topology with Router]]
+[[tutorial_screenshots/kilo/network_topology_03.png|Network Topology with Router]]
 
 <!-- info out of date
 ### Set Router Gateway
@@ -40,14 +40,14 @@ In order to route between your private network and the outside world, you must g
 <!--img out of date
 <img src=http://i.imgur.com/j4kNfCX.png>
 -->
-[[tutorial_screenshots/add_interface_01.png|Add Interface]]
+[[tutorial_screenshots/kilo/add_interface_01.png|Add Interface]]
 
 Choose your subnet from drop down list.
 
 <!--img out of date
 <img src=http://i.imgur.com/5lu0DYh.png>
 -->
-[[tutorial_screenshots/add_interface_02.png|Add Interface]]
+[[tutorial_screenshots/kilo/add_interface_02.png|Add Interface]]
 
 Click "Add Interface."
 
@@ -58,7 +58,7 @@ The status always shows as "DOWN". Don't worry, this will not affect your existi
 <!--img out of date
 <img src=http://i.imgur.com/wwmvxyt.png>
 -->
-[[tutorial_screenshots/routers-interfaces.png|Interfaces]] 
+[[tutorial_screenshots/kilo/routers-interfaces.png|Interfaces]] 
 
 ### Checklist
 Your Network Topology should look like the following.
@@ -66,7 +66,7 @@ Your Network Topology should look like the following.
 <!--img out of date
 <img src=http://i.imgur.com/pMqWOAx.png>
 -->
-[[tutorial_screenshots/network_topology_04.png]]
+[[tutorial_screenshots/kilo/network_topology_04.png]]
 
 ***
 

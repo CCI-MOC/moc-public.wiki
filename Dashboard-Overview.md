@@ -9,7 +9,8 @@
 
 Navigate: Project->Compute->Overview  
 
-<img src=http://i.imgur.com/ZTK0J5i.png> 
+[[tutorial_screenshot/liberty/compute_overview.png|Compute Overview]]
+<!--img src=http://i.imgur.com/ZTK0J5i.png--> 
 
 Take some time to click through the different tabs under compute, such as Instances. 
 
@@ -18,7 +19,10 @@ Take some time to click through the different tabs under compute, such as Instan
 Navigate: Project->Network->Network Topology   
 Next click on the Network panel.  You should see the external public network which has already been created.
 
-<img src=http://i.imgur.com/3pR0ysT.png> 
+<!-- Image out of date
+img src=http://i.imgur.com/3pR0ysT.png--> 
+
+[[tutorial_screenshots/kilo/network_topology_01.png|Network Topology]]
 
 <!--
 ### Object Store Panel
