@@ -9,7 +9,7 @@
 
 Navigate: Project->Compute->Overview  
 
-[[tutorial_screenshot/liberty/compute_overview.png|Compute Overview]]
+[[tutorial_screenshots/liberty/compute_overview.png|Compute Overview]]
 <!--img src=http://i.imgur.com/ZTK0J5i.png--> 
 
 Take some time to click through the different tabs under compute, such as Instances. 
