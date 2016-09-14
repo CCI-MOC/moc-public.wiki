@@ -58,7 +58,7 @@ Use your openstack user credentials to login.  Your username will be your email 
 Once you login you should see an overview of the resources like instances(vms), CPU, RAM etc. Take some time to
 just browse around.
 
-[[tutorial_screenshots/liberty/project_overview.png|Project Overview]]
+[[tutorial_screenshots/liberty/compute_overview.png|Project Overview]]
 <!--img src=http://i.imgur.com/ZTK0J5i.png-->  
 
 ## Change Your Password
