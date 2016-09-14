@@ -5,7 +5,7 @@ To start a VM, we will need a base image.  MOC has made several Public images av
 ## Launch an Instance
 Navigate: Project -> Compute -> Images.  Make sure you are on the Public tab.
 
-[[tutorial_screenshots/base_images_public.png]]
+[[tutorial_screenshots/kilo/base_images_public.png]]
 
 Click Launch Instance next to the public image of your choice.  In the example, we chose RHEL7.1.  
 
@@ -20,19 +20,19 @@ Choose m1.small from the 'Flavor' dropdown.  The default m1.tiny flavor is too s
 
 Double check that "Boot from image" is selected.
 
-[[tutorial_screenshots/launch_details.png]]
+[[tutorial_screenshots/kilo/launch_details.png]]
 
 #####Access and Security:
 Click to the next tab, and select the key pair you want to use with this VM.  Openstack currently only supports adding a single key pair.  We will discuss how to add additional public keys [later in the tutorial](https://github.com/CCI-MOC/moc-public/wiki/SSH-to-Cloud-VM#more-ssh-keys).
 
 Make sure to check the box next to the security group where you enabled SSH.
 
-[[tutorial_screenshots/launch_security.png]]
+[[tutorial_screenshots/kilo/launch_security.png]]
 
 #####Networking:
 Make sure the Private Network you just created is under Selected Networks.  If not, you can drag and drop it from Available Networks.
 
-[[tutorial_screenshots/launch_networks.png]]
+[[tutorial_screenshots/kilo/launch_networks.png]]
 
 #####Post-Creation and Advanced Options tabs
 Ignore these two tabs.
@@ -42,12 +42,12 @@ You are now ready to launch your VM - go ahead and click "Launch"!
 On a successful launch you would be redirected to Compute -> Instances tab  
 and can see the VM spawning.  
 
-[[tutorial_screenshots/launch_spawning.png]]
+[[tutorial_screenshots/kilo/launch_spawning.png]]
 
 Once your VM is successfully running you will see the **Power State** changes from
 "No State" to "running".  
 
-[[tutorial_screenshots/launch_running.png]]  
+[[tutorial_screenshots/kilo/launch_running.png]]  
 
 Good job!
 

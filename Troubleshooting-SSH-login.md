@@ -129,11 +129,11 @@ If the agent is forwarded, but your key still doesn't work, use the instructions
 
 Your project may use the same floating IP for different VMs.  It is possible that moving the IP from one VM to another will cause you to get the following error message:
 
-[[tutorial_screenshots/host_fail.png]]
+[[tutorial_screenshots/kilo/host_fail.png]]
 
 This happens because your computer records an identification key each time it connects to a new host.  Remember this prompt?
 
-[[tutorial_screenshots/ssh_to_vm.png]]
+[[tutorial_screenshots/kilo/ssh_to_vm.png]]
 
 Your computer recorded a key from the first VM and associated it with the IP address.  Since it received a different key this time, it refuses to connect. If this happened unexpectedly, we might be worried that our VM was compromised in some way.  But in this case, we know we just changed which VM the IP address is pointing to, so it's OK.  We just need to remove the old host key.
 
