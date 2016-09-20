@@ -4,9 +4,10 @@ To get involved, feel free to join the #moc irc channel on freenode where you ca
 * [MOC Production Dashboard](http://controller-0.kaizen.massopencloud.org)
 
 ### Tutorials
-* [MOC Production OpenStack Tutorial](https://github.com/CCI-MOC/moc-public/wiki/openstack-tutorial-index)
-* [MOC Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
-   * *Please note: For Production (Kaizen users), you will not be able to create users or projects as shown in the video. These features are strictly for admin users.* 
+* [MOC OpenStack Video Tutorials](https://www.youtube.com/playlist?list=PLt4NWsdhZYQMXKXiyjEDpfxAJfFak7uC7)
+* [MOC OpenStack Text & Screenshot Tutorial](https://github.com/CCI-MOC/moc-public/wiki/openstack-tutorial-index)
+* [Older MOC Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
+   * *Please note: For Production (Kaizen users), you will not be able to create users or projects as shown in the video. These features are strictly for admin users.  Also, this video was created using a previous release of OpenStack* 
 * [Narrated Video tutorial](https://youtu.be/9_PbcPV_jEU?t=199)
    * *Please note: This video is very helpful, but a little out of date.  The MOC tutorials above have more current information.*
 * Fast [video tutorial](https://www.youtube.com/watch?v=ZjdrVHPjltI) of how to launch an instance on a generic Openstack cloud
