@@ -22,7 +22,7 @@ Next click on the Network panel.  You should see the external public network whi
 <!-- Image out of date
 img src=http://i.imgur.com/3pR0ysT.png--> 
 
-[[tutorial_screenshots/liberty/network_topology_01.png|Network Topology]]
+[[tutorial_screenshots/kilo/network_topology_01.png|Network Topology]]
 
 <!--
 ### Object Store Panel
