@@ -4,7 +4,7 @@ You can view your network topology by clicking Project, then click Network and c
 <!-- image out of date
 <img src=http://i.imgur.com/3pR0ysT.png>   
 -->
-[[tutorial_screenshots/liberty/network_topology_01.png|Network Topology]]
+[[tutorial_screenshots/kilo/network_topology_01.png|Network Topology]]
 
 Click the "Create Network" button on the right side of the screen, above the network topology map.  
 
