@@ -13,7 +13,7 @@ Give your network a name:
 <!-- image out of date
 <img src=http://i.imgur.com/GqESEUS.png> 
 -->
-[[tutorial_screenshots/kilo/create_network.png|Create Network]]
+[[tutorial_screenshots/liberty/create_network.png|Create Network]]
 
 Next, click "Subnet" and set up your private network's subnet.  For your private networks, you should use IP addresses which fall within the ranges that are specifically reserved for private networks: 
 
