@@ -4,7 +4,7 @@ You can view your network topology by clicking Project, then click Network and c
 <!-- image out of date
 <img src=http://i.imgur.com/3pR0ysT.png>   
 -->
-[[tutorial_screenshots/kilo/network_topology_01.png|Network Topology]]
+[[tutorial_screenshots/liberty/network_topology_01.png|Network Topology]]
 
 Click the "Create Network" button on the right side of the screen, above the network topology map.  
 
@@ -13,7 +13,7 @@ Give your network a name:
 <!-- image out of date
 <img src=http://i.imgur.com/GqESEUS.png> 
 -->
-[[tutorial_screenshots/liberty/create_network.png|Create Network]]
+[[tutorial_screenshots/kilo/create_network.png|Create Network]]
 
 Next, click "Subnet" and set up your private network's subnet.  For your private networks, you should use IP addresses which fall within the ranges that are specifically reserved for private networks: 
 
