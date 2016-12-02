@@ -11,7 +11,7 @@ Some uses for volumes:
     
 To get started, navigate to Compute --> Volumes.
 
-[[tutorial_screenshots/liberty/volume_list_empty.png|Create Volume]]
+[[tutorial_screenshots/liberty/volume_list_01.png|Volume List 1]]
 
 ### Empty Volumes
 
@@ -26,20 +26,20 @@ Choose "empty volume" from the Source dropdown.  This will create a volume that 
 
 Click Create.  In a few moments, the volume will appear in the Volume list with the status Available.
 
-[[tutorial_screenshots/liberty/volume_list_avail.png|Create Volume]]
+[[tutorial_screenshots/liberty/volume_list_02.png|Volume List 2]]
 
 #### Attach the volume to an instance
 In the Actions column, click the dropdown and select Manage Attachments.  
 
-[[tutorial_screenshots/liberty/volume_dropdown.png|Create Volume]]
+[[tutorial_screenshots/liberty/volume_dropdown.png|Volume Dropdown]]
 
 From the  menu, choose the instance you want to connect the volume to, and click Attach Volume.
 
-[[tutorial_screenshots/liberty/volume_attach.png|Create Volume]]
+[[tutorial_screenshots/liberty/volume_attach.png|Attach Volume]]
 
 The volume now has a status of "In Use" and the Attached To column notes which instance it is attached to, and what device name it has  This will be something like `/dev/vdb` but it can vary depending on the state of your instance, and whether you have attached volumes before. Make note of the device name of your volume.
 
-[[tutorial_screenshots/liberty/volume_list_inuse.png|Create Volume]]
+[[tutorial_screenshots/liberty/volume_list_03.png|Volume list 3]]
 
 #### Format and mount the volume
 SSH to your instance.  You should now see the volume as an additional disk in the output of `sudo fdisk -l` or `lsblk`.
@@ -82,10 +82,6 @@ To use this volume to launch an instance, you can choose Boot From Volume in the
 Note that only one instance at a time can be booted from a given volume.
 
 ***
-
-#####You have now reached the end of the tutorial! Good work!
-
-***
-
-######Previous:  [[SSH to Cloud VM]]   
+####Next: [[Object Store]]  
+######Previous:  [[Set up a Private Network]]   
 [[Openstack Tutorial Index]]  

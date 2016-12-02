@@ -1,0 +1,104 @@
+### Intro to Object Storage 
+
+The Object Storage is an interface where users can upload data directly to our Ceph cluster for storage.  Please note that while Ceph is a reliable, replicated storage solution, we do not currently maintain any offsite backup of the cluster data.  Please do not keep your only copy of critical data in our Object Store.
+
+You can manage objects in the Object Store via the web interface, or by using the API to connect to the Rados Gateway service, which provides a Swift or S3 interface.
+
+### Web Interface
+To get started, navigate to Project --> Object Store --> Containers.
+
+[[tutorial_screenshots/liberty/object_store.png|Object Store]
+
+##### Create a Container
+In order to store objects, you need at least one "Container" to put them in.  Other services use the terminology "buckets".  You can think of containers as top-level directories.
+
+Click Create Container.  Give your container a name.  The name needs to be unique, not just within your project but across all of our OpenStack installation.  If you get an error message after trying to create the container, try giving it a more unique name.  
+
+For now, leave the Container Access set to Private.
+
+[[tutorial_screenshots/liberty/object_store_create_container.png|Create Container]
+
+Your container now appears in the Containers list.
+
+[[tutorial_screenshots/liberty/object_store_container_list.png|Container List]
+
+
+##### Upload an Object
+Click on the name of your container, and click Upload Object.  Click Browse and select a file from your local machine to upload.  It can take a while to upload very large files, so if you're just testing it out you may want to use a small text file or similar.
+
+By default the Object Name will be the same as the original file, but you can change it to another name.  Click Upload object.  Your object appears inside the container. 
+
+##### Using Pseudo-Folders
+Object stores by definition do not organize objects into folders, but you can use pseudo-folders to keep your data organized.  On the backend, the pseudo-folder name is actually just prefixed to the object name, but from the interface it behaves just like a folder.
+
+##### Make a container public
+Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click the dropdown next to your container, and click Make Public.  
+
+[[tutorial_screenshots/liberty/object_store_make_public.png|Make Container Public]
+
+
+Note that the container's Access has changed to Public.  Click "View Details" to see the URL of your container.  
+
+[[tutorial_screenshots/liberty/object_store_view_details.png|View Container Details]
+
+If you navigate to this link, you will see a list of objects in the container.  You can download files by adding the name of the file (including any pseudo-folders) to the end of the URL. 
+
+Note that anyone who obtains the URL will be able to access the container, so this is not recommended as a way to share sensitive data with collaborators.  
+
+In this example, we have added a pseudo-folder and a second object, to show how the directory structure appears in the container.
+
+[[tutorial_screenshots/liberty/object_store_public_url.png|Container Public URL]
+
+To download the file `test_file1` we would use the following url:
+`http://rdgw.kaizen.massopencloud.org/swift/v1/tutorial_container_unique/test_file`
+
+You can also interact with public objects using a utility such as curl:
+
+    # curl http://rdgw.kaizen.massopencloud.org/swift/v1/tutorial_container_unique
+    test_file
+    tutorial_pseudo-folder/
+    tutorial_pseudo-folder/test_file2
+
+To download a file:
+    # curl -o local_file.txt  http://rdgw.kaizen.massopencloud.org/swift/v1/tutorial_container_unique/test_file
+
+##### Make a container private
+You can make a public container private by clicking the dropdown next to the container and clicking Make Private.  This will deactivate the public URL of the container.
+
+### API Access
+
+You can also use a Swift or Amazon S3 client to interact with the object store.
+
+##### Swift interface
+
+There are a number of Swift clients available.  In this tutorial we will use python-swiftclient.
+
+    # yum install python-swiftclient
+
+If when trying to use the client, you get an error about ssl_match_hostname, you will need to manually install the relevant python backport:
+ 
+    # yum install python-backports.ssl_match_hostname
+
+Swift authenticates using a user, tenant, and key, which map to your OpenStack username, project, and password.
+
+Set these environmental variables using your openstackrc file, and type the command below to get a lits of your containers:
+
+    $ swift -V 2 -A $OS_AUTH_URL -U $OS_TENANT_NAME:$OS_USERNAME -K $OS_PASSWORD list
+    tutorial_container_unique
+
+To upload a file to tutorial_container_unique
+
+    $ swift -V 2 -A $OS_AUTH_URL -U $OS_TENANT_NAME:$OS_USERNAME -K $OS_PASSWORD upload tutorial-container_unique /path/to/file
+    tutorial_container_unique
+
+Type "man swift" to learn more about using the swift commands.  The client has a --debug flag, which can be useful if you are having issues.
+
+***
+
+#####You have now reached the end of the tutorial! Good work!
+
+
+***
+
+######Previous:  [[Volumes]]   
+[[Openstack Tutorial Index]]  
