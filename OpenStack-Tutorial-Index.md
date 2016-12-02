@@ -19,6 +19,9 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Assign a Floating IP]]
 *  [[SSH to Cloud VM]]
 
+#### Persistent Storage
+*  [[Volumes]]
+
 ####Common Problems
 *  [[Troubleshooting SSH Login]]
 
