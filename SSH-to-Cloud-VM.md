@@ -98,11 +98,8 @@ Once you log into the vm, you can create another user like this.  Note that the 
      $ vi authorized_keys   <------- paste the public key for that user here
      $ chmod 600 authorized_keys
 
-***
-
-#####You have now reached the end of the tutorial! Good work!
 
 ***
-
+####Next: [[Volumes]]  
 ######Previous:  [[Assign a Floating IP]]  
 [[Openstack Tutorial Index]] 
