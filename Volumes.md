@@ -15,7 +15,7 @@ To get started, navigate to Compute --> Volumes.
 
 ### Empty Volumes
 
-##### Create an empty volume
+#### Create an empty volume
 An empty volume is like an unformatted USB stick.  We'll attach it to an instance, create a filesystem on it, and mount it to the instance.
 
 Click "Create Volume". In the resulting popup, give your volume a name.  The description field is optional. 
@@ -28,7 +28,7 @@ Click Create.  In a few moments, the volume will appear in the Volume list with 
 
 [[tutorial_screenshots/liberty/volume_list_avail.png|Create Volume]]
 
-##### Attach the volume to an instance
+#### Attach the volume to an instance
 In the Actions column, click the dropdown and select Manage Attachments.  
 
 [[tutorial_screenshots/liberty/volume_dropdown.png|Create Volume]]
@@ -41,7 +41,7 @@ The volume now has a status of "In Use" and the Attached To column notes which i
 
 [[tutorial_screenshots/liberty/volume_list_inuse.png|Create Volume]]
 
-##### Format and mount the volume
+#### Format and mount the volume
 SSH to your instance.  You should now see the volume as an additional disk in the output of `sudo fdisk -l` or `lsblk`.
 
     # lsblk
@@ -68,14 +68,14 @@ The volume is now available at the mount point:
  
 If you place data in the directory /mnt/test_volume, detach the volume, and mount it to another instance, the second instance will have access to the data.
 
-### Detach a volume
+#### Detach a volume
 To detach a mounted volume by going back to Manage Attachments and choosing Detach Volume.  Once it is successfully detached, you can use Manage Attachments to attach it to another instance if desired.
 
 ## Create Volume from Image
 
 You can create a volume from an existing image.  If the image is bootable, you can use the volume to launch an instance.
 
-Click Create Volume.  This time, for Volume Source, choose 'Image'.  From the 'Use Image as Source' dropdown, choose the image you'd like touse.
+Click Create Volume.  This time, for Volume Source, choose 'Image'.  From the 'Use Image as Source' dropdown, choose the image you'd like to use.
 
 To use this volume to launch an instance, you can choose Boot From Volume in the Instance Boot Source dropdown when creating an image, then select your volume from the Volumes list.  Make sure 'Delete on Terminate' is unchecked if you want the volume to persist after the instance is terminated.
 
@@ -85,8 +85,7 @@ Note that only one instance at a time can be booted from a given volume.
 
 #####You have now reached the end of the tutorial! Good work!
 
-
 ***
 
-######Previous:  [[Set up a Private Network]]   
+######Previous:  [[SSH to Cloud VM]]   
 [[Openstack Tutorial Index]]  
