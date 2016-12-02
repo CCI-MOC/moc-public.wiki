@@ -7,7 +7,7 @@ You can manage objects in the Object Store via the web interface, or by using th
 ### Web Interface
 To get started, navigate to Project --> Object Store --> Containers.
 
-[[tutorial_screenshots/liberty/object_store.png|Object Store]
+[[tutorial_screenshots/liberty/object_store.png|Object Store]]
 
 ##### Create a Container
 In order to store objects, you need at least one "Container" to put them in.  Other services use the terminology "buckets".  You can think of containers as top-level directories.
@@ -16,11 +16,11 @@ Click Create Container.  Give your container a name.  The name needs to be uniqu
 
 For now, leave the Container Access set to Private.
 
-[[tutorial_screenshots/liberty/object_store_create_container.png|Create Container]
+[[tutorial_screenshots/liberty/object_store_create_container.png|Create Container]]
 
 Your container now appears in the Containers list.
 
-[[tutorial_screenshots/liberty/object_store_container_list.png|Container List]
+[[tutorial_screenshots/liberty/object_store_container_list.png|Container List]]
 
 
 ##### Upload an Object
@@ -34,12 +34,12 @@ Object stores by definition do not organize objects into folders, but you can us
 ##### Make a container public
 Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click the dropdown next to your container, and click Make Public.  
 
-[[tutorial_screenshots/liberty/object_store_make_public.png|Make Container Public]
+[[tutorial_screenshots/liberty/object_store_make_public.png|Make Container Public]]
 
 
 Note that the container's Access has changed to Public.  Click "View Details" to see the URL of your container.  
 
-[[tutorial_screenshots/liberty/object_store_view_details.png|View Container Details]
+[[tutorial_screenshots/liberty/object_store_view_details.png|View Container Details]]
 
 If you navigate to this link, you will see a list of objects in the container.  You can download files by adding the name of the file (including any pseudo-folders) to the end of the URL. 
 
@@ -47,7 +47,7 @@ Note that anyone who obtains the URL will be able to access the container, so th
 
 In this example, we have added a pseudo-folder and a second object, to show how the directory structure appears in the container.
 
-[[tutorial_screenshots/liberty/object_store_public_url.png|Container Public URL]
+[[tutorial_screenshots/liberty/object_store_public_url.png|Container Public URL]]
 
 To download the file `test_file1` we would use the following url:
 `http://rdgw.kaizen.massopencloud.org/swift/v1/tutorial_container_unique/test_file`
