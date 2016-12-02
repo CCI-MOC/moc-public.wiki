@@ -21,7 +21,7 @@ If you just need to review a specific step, you can find the page you need in th
 
 #### Persistent Storage
 *  [[Volumes]]
-*  [[Object Store]]
+*  [[Object Storage]]
 
 ####Common Problems
 *  [[Troubleshooting SSH Login]]

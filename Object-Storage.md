@@ -1,6 +1,6 @@
 ### Intro to Object Storage 
 
-The Object Storage is an interface where users can upload data directly to our Ceph cluster for storage.  Please note that while Ceph is a reliable, replicated storage solution, we do not currently maintain any offsite backup of the cluster data.  Please do not keep your only copy of critical data in our Object Store.
+The Object Store is an interface where users can upload data directly to our Ceph cluster for storage.  Please note that while Ceph is a reliable, replicated storage solution, we do not currently maintain any offsite backup of the cluster data.  Please do not keep your only copy of critical data in our Object Store.
 
 You can manage objects in the Object Store via the web interface, or by using the API to connect to the Rados Gateway service, which provides a Swift or S3 interface.
 

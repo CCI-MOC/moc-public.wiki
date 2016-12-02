@@ -82,6 +82,6 @@ To use this volume to launch an instance, you can choose Boot From Volume in the
 Note that only one instance at a time can be booted from a given volume.
 
 ***
-####Next: [[Object Store]]  
+####Next: [[Object Storage]]  
 ######Previous:  [[Set up a Private Network]]   
 [[Openstack Tutorial Index]]  
