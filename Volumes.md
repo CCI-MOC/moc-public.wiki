@@ -87,13 +87,15 @@ The volume to transfer must not be attached to an instance.  Click the dropdown 
 
 [[tutorial_screenshots/liberty/volume_transfer_create01.png|Transfer Volume 1]]
 
+Give the transfer a name.
+
 [[tutorial_screenshots/liberty/volume_transfer_create02.png|Create Transfer 2]]
 
-You will see a screen like this.  Be sure to capture the Transfer ID and the Key.
+You will see a screen like this.  Be sure to capture the Transfer ID and the Key.  You can always get the transfer ID later if needed, but there is no way to retrieve the key.  If the key is lost before the transfer is completed, you will have to cancel the pending transfer and create a new one.
 
 [[tutorial_screenshots/liberty/volume_transfer_create03.png| Create Transfer 3]]
 
-Assuming you have access to the receiving project, switch to it using the Project dropdown at the top right.  If you don't have access to the receving project, give the transfer ID and key to a collaborator who does, and have them complete the next steps.
+Assuming you have access to the receiving project, switch to it using the Project dropdown at the top right.  If you don't have access to the receiving project, give the transfer ID and key to a collaborator who does, and have them complete the next steps.
 
 In the receiving project, go to the Volumes tab, and click Accept Volume Transfer.  In the example, we see that the receiving project already has a couple of volumes.
 
@@ -107,6 +109,7 @@ The volume should now appear in the Volumes list of the receiving project.
 
 [[tutorial_screenshots/liberty/volume_transfer_receive03.png| Receive Transfer 3]]
 
+Note that pending transfers can be cancelled if they are not yet accepted, but there is no way to "undo" a transfer once it is complete.  To send the volume back to the original project, a new transfer would be required.
 
 ***
 ####Next: [[Object Storage]]  
