@@ -1,7 +1,5 @@
 ### Intro to Volumes 
-A Volume is a removable disk that can be mounted to an instance.  They can only be mounted to one instance at a time.  
-
-You can think of it as a USB drive.  You can move volumes between different instances, or boot new instances from bootable volumes, but a volume can only be mounted to one instance at a time.  Ownership of volumes can be transferred to another project.
+A Volume is a removable disk that can be mounted to an instance.  You can think of it as a USB drive.  You can move volumes between different instances, or boot new instances from bootable volumes, but a volume can only be mounted to one instance at a time.  Ownership of volumes can be transferred to another project.
 
 Some uses for volumes:
     Persistent data storage for ephemeral instances.
@@ -78,8 +76,37 @@ You can create a volume from an existing image.  If the image is bootable, you c
 Click Create Volume.  This time, for Volume Source, choose 'Image'.  From the 'Use Image as Source' dropdown, choose the image you'd like to use.
 
 To use this volume to launch an instance, you can choose Boot From Volume in the Instance Boot Source dropdown when creating an image, then select your volume from the Volumes list.  Make sure 'Delete on Terminate' is unchecked if you want the volume to persist after the instance is terminated.
-
+ 
 Note that only one instance at a time can be booted from a given volume.
+
+## Transfer a Volume
+
+You may wish to transfer a volume to a different project.  Perhaps you did some work in your individual project, and you want to transfer a volume containing the work to your team's project.  
+
+The volume to transfer must not be attached to an instance.  Click the dropdown next to the volume and choose Create Transfer.
+
+[[tutorial_screenshots/liberty/volume_transfer_create01.png|Transfer Volume 1]]
+
+[[tutorial_screenshots/liberty/volume_transfer_create02.png|Create Transfer 2]]
+
+You will see a screen like this.  Be sure to capture the Transfer ID and the Key.
+
+[[tutorial_screenshots/liberty/volume_transfer_create03.png| Create Transfer 3]]
+
+Assuming you have access to the receiving project, switch to it using the Project dropdown at the top right.  If you don't have access to the receving project, give the transfer ID and key to a collaborator who does, and have them complete the next steps.
+
+In the receiving project, go to the Volumes tab, and click Accept Volume Transfer.  In the example, we see that the receiving project already has a couple of volumes.
+
+[[tutorial_screenshots/liberty/volume_transfer_receive01.png| Receive Transfer 1]]
+
+Enter the Transfer ID and the Transfer key that were captured when the transfer was created.
+
+[[tutorial_screenshots/liberty/volume_transfer_receive02.png| Receive Transfer 2]]
+
+The volume should now appear in the Volumes list of the receiving project.
+
+[[tutorial_screenshots/liberty/volume_transfer_receive03.png| Receive Transfer 3]]
+
 
 ***
 ####Next: [[Object Storage]]  
