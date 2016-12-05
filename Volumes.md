@@ -113,5 +113,5 @@ Note that pending transfers can be cancelled if they are not yet accepted, but t
 
 ***
 ####Next: [[Object Storage]]  
-######Previous:  [[Set up a Private Network]]   
+######Previous:  [[SSH to Cloud VM]]
 [[Openstack Tutorial Index]]  

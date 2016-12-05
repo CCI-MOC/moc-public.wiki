@@ -10,10 +10,10 @@ Security groups are profiles that control the firewall settings which allow or b
  
 The default security group allows traffic only between members of the security group, so by default you can always connect between VMs in this group.  However, it blocks all traffic from outside, including incoming SSH connections.  In order to access instances via a public IP, an additional security group is needed.
 
-Security groups are very highly configurable, so you can create different security groups for different types of VMs used in your project.  For example, if you have a VM that hosts a web page, you will need to create a security group which allows access to ports 80 (and 443 for SSL) if you want it to be accessible via normal browser navigation.  You can also limit access based on where the traffic originates, using either IP addresses or security groups to define the allowed sources.
+Security groups are very highly configurable, so you can create different security groups for different types of VMs used in your project.  For example, for a VM that hosts a web page, you need a security group which allows access to ports 80 and 443.  You can also limit access based on where the traffic originates, using either IP addresses or security groups to define the allowed sources.
 
 #### Create a new Security Group
-Click on "Create Security Group."  Give your new group a name, and a brief description.  In the example, we will enable SSH so we can access the VM over the network.
+Click on "Create Security Group."  Give your new group a name, and a brief description.  In the example, we will enable SSH from anywhere so we can access the VM via a public IP.
 
 [[tutorial_screenshots/kilo/create_security_group.png]]
 
@@ -28,7 +28,7 @@ You will see some existing rules:
 <img src=http://i.imgur.com/JzHIUbD.png>      
 -->
 
-Let's create a new rule to allow SSH. Click on Add Rule.
+Let's create the new rule to allow SSH. Click on Add Rule.
 
 You will see there are a lot of options you can configure on this screen.  There is a built-in SSH option to make things simple.  Choose 'SSH' from the 'Rule' drop down menu and click "Add."  
 
@@ -40,7 +40,7 @@ The new rule now appears in the list.
 
 ##### Allowing Ping
 
-The default configuration blocks everything including ping responses, so you will need to add an additional group and/or rule if you want your public IPs to respond to ping requests. 
+The default configuration blocks ping responses, so you will need to add an additional group and/or rule if you want your public IPs to respond to ping requests. 
 
 Ping is ICMP traffic, so the easiest way to allow it is to add a new rule and choose "ALL ICMP" from the dropdown.
 
@@ -49,6 +49,8 @@ If needed, you can also enable just ping, while still disallowing other ICMP tra
 [[tutorial_screenshots/liberty/security_add_rule_ping.png]]
 
 More on different types of ICMP codes can be found at [this link](http://www.nthelp.com/icmp.html).
+
+Make sure to add VMs with public IPs you want to ping to the security group containing this rule.
 
 <!--
 #### Add a Rule to allow incoming ssh connections(22/tcp) 

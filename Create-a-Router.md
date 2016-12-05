@@ -49,24 +49,21 @@ Choose your subnet from drop down list.
 -->
 [[tutorial_screenshots/kilo/add_interface_02.png|Add Interface]]
 
-Click "Add Interface."
-
-You will be taken to the Interface page (Project->Network->Routers->Intefaces) where you can see the new entry with an IP address assigned to it. 
-
-The status always shows as "DOWN". Don't worry, this will not affect your existing setup.
+Click "Add Interface."  The Router will now appear connected to the private network in Network Topology.
 
 <!--img out of date
 <img src=http://i.imgur.com/wwmvxyt.png>
 -->
-[[tutorial_screenshots/kilo/routers-interfaces.png|Interfaces]] 
-
-### Checklist
-Your Network Topology should look like the following.
 
 <!--img out of date
 <img src=http://i.imgur.com/pMqWOAx.png>
 -->
 [[tutorial_screenshots/kilo/network_topology_04.png]]
+
+You can also access more information about the router by navigating to Networks --> Routers and choosing it from the list.
+
+[[tutorial_screenshots/kilo/routers-interfaces.png|Routers]] 
+
 
 ***
 

@@ -85,9 +85,7 @@ The public key is the part of the key you distribute to VMs and remote servers. 
 
 ####<a name="agent"></a>Adding the key to an ssh-agent
 
-One more step is necessary if you will be using one VM as a gateway to the others, which is likely, since you may have more VMs than public IP addresses.  If you have more than one VM instance, probably only one will have a publicly accessible IP address, so you will need to SSH to one, then from there to other ones.
-
-How can you do this, since the private key is only on your local computer?  The solution is 'agent forwarding'. You add the key to an ssh-agent on your local machine and 'forward' it during the SSH command.
+If you have many VMs, you will most likely be using one or two VMs with public IPs as a gateway to others which are not reachable from the internet.  In order to be able to use your key for multiple SSH hops, do NOT copy your private key to the gateway VM!  The correct method to use Agent Forwarding, which adds the key to an ssh-agent on your local machine and 'forwards' it over the SSH connection.
 
 First, add the key to your ssh agent:
 
@@ -99,7 +97,7 @@ Check that it is added with the command
      $ ssh-add -l
      2048 SHA256:D0DLuODzs15j2OaZnA8I52aEeY3exRT2PCsUyAXgI24 /Users/kamfonik/.ssh/cloud.pem (RSA)
 
-Depending on your system, you might have to repeat these steps after you reboot or log out of your computer.  You can always check if your ssh key is added by running the `ssh-add -l` command.
+Depending on your system, you might have to repeat these steps after you reboot or log out of your computer.  You can always check if your ssh key is added by running the `ssh-add -l` command.  A key with the default name id_rsa will be added by default at login, although you will still need to unlock it with your passphrase the first time you use it.
 
 Once the key is added, you will be able to forward it over an SSH connection, like this:
 

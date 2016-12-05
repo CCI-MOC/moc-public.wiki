@@ -1,6 +1,6 @@
 ### Intro to Object Storage 
 
-The Object Store is an interface where users can upload data directly to our Ceph cluster for storage.  Please note that while Ceph is a reliable, replicated storage solution, we do not currently maintain any offsite backup of the cluster data.  Please do not keep your only copy of critical data in our Object Store.
+The Object Store is an interface where users can upload data directly to our Ceph cluster for storage.  Please note that while Ceph is a reliable, replicated storage solution, we do not currently maintain any offsite backup of user data.  Please do not keep your only copy of critical data in our Object Store.
 
 You can manage objects in the Object Store via the web interface, or by using the API to connect to the Rados Gateway service, which provides a Swift or S3 interface.
 
@@ -10,7 +10,7 @@ To get started, navigate to Project --> Object Store --> Containers.
 [[tutorial_screenshots/liberty/object_store.png|Object Store]]
 
 ##### Create a Container
-In order to store objects, you need at least one "Container" to put them in.  Other services use the terminology "buckets".  You can think of containers as top-level directories.
+In order to store objects, you need at least one "Container" to put them in.  Containers are essentially top-level directories.  Other services use the terminology "buckets".  
 
 Click Create Container.  Give your container a name.  The name needs to be unique, not just within your project but across all of our OpenStack installation.  If you get an error message after trying to create the container, try giving it a more unique name.  
 
@@ -29,7 +29,7 @@ Click on the name of your container, and click Upload Object.  Click Browse and 
 By default the Object Name will be the same as the original file, but you can change it to another name.  Click Upload object.  Your object appears inside the container. 
 
 ##### Using Pseudo-Folders
-Object stores by definition do not organize objects into folders, but you can use pseudo-folders to keep your data organized.  On the backend, the pseudo-folder name is actually just prefixed to the object name, but from the interface it behaves just like a folder.
+Object stores by definition do not organize objects into folders, but you can use pseudo-folders to keep your data organized.  On the backend, the pseudo-folder name is actually just prefixed to the object name, but from the web interface (and most other clients) it works just like a folder.
 
 ##### Make a container public
 Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click the dropdown next to your container, and click Make Public.  
@@ -43,13 +43,13 @@ Note that the container's Access has changed to Public.  Click "View Details" to
 
 If you navigate to this link, you will see a list of objects in the container.  You can download files by adding the name of the file (including any pseudo-folders) to the end of the URL. 
 
-Note that anyone who obtains the URL will be able to access the container, so this is not recommended as a way to share sensitive data with collaborators.  
+Note that anyone who obtains the URL will be able to access the container, so this is not recommended as a way to share sensitive data with collaborators.  In addition, everything inside a public container is public, so we recommend creating a separate container specifically for files that should be made public.
 
 In this example, we have added a pseudo-folder and a second object, to show how the directory structure appears in the container.
 
 [[tutorial_screenshots/liberty/object_store_public_url.png|Container Public URL]]
 
-To download the file `test_file1` we would use the following url:
+To download the file `test_file` we would use the following url:
 `http://rdgw.kaizen.massopencloud.org/swift/v1/tutorial_container_unique/test_file`
 
 You can also interact with public objects using a utility such as curl:

@@ -1,6 +1,6 @@
 ##Background
 
-To start a VM, we will need a base image.  MOC has made several Public images available to users.  At the moment, these are the only approved images for use.
+To start a VM, we will need a base image.  MOC has made several Public images available to users. 
 
 ## Launch an Instance
 Navigate: Project -> Compute -> Images.  Make sure you are on the Public tab.
@@ -14,9 +14,11 @@ Click Launch Instance next to the public image of your choice.  In the example, 
 #####Details 
 Give your instance a name.
 
-Choose m1.small from the 'Flavor' dropdown.  The default m1.tiny flavor is too small for the base images which are available.  m1.small has enough resources for most purposes, so you should choose that unless you explicitly need more.  
+Choose m1.small from the 'Flavor' dropdown.  
 
-**Note: The 'BigData' flavors were created for specific projects; do not use these unless you are working on one of those.
+The default m1.tiny flavor is too small for the base images which are available.  m1.small has enough resources for most purposes, so you should choose that unless you explicitly need more.  
+
+If you find later that a custom flavor would help you use your resources more effectively, you can contact moc-kaizen-l@bu.edu to request that the admins create a new flavor.
 
 Double check that "Boot from image" is selected.
 
@@ -35,7 +37,7 @@ Make sure the Private Network you just created is under Selected Networks.  If n
 [[tutorial_screenshots/kilo/launch_networks.png]]
 
 #####Post-Creation and Advanced Options tabs
-Ignore these two tabs.
+Ignore these two tabs for now.
 
 You are now ready to launch your VM - go ahead and click "Launch"!
 
