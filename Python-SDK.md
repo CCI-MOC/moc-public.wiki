@@ -2,10 +2,11 @@
 [CLI Cheat Sheet] http://docs.openstack.org/user-guide/cli-cheat-sheet.html
 [Openstack End User Guide] http://docs.openstack.org/user-guide/
 [1] http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
-##Intro
+[known SDKs] https://wiki.openstack.org/wiki/SDKs
 
-This section assumes you have some familiarity with Python.  If not, there are a number of excellent tutorials around the web. The official Python.org [Getting Started](https://www.python.org/about/gettingstarted/) page is a good starting point.
- 
+The Python SDK is designed to provide a unified interface to OpenStack, so that developers do not have deal with the idiosyncracies of different clients.  It's still in development, so although it covers a pretty big slice of the available OpenStack functionality, there are a few things it can't handle yet.  (If you need to implement some of this more complex functionality, we'll look at the individual OpenStack clients in the next part of the tutorial.)
+
+If you need to plug OpenStack into existing scripts using another language, there are a variety of other SDKs at various levels of active development.  A list of [known SDKs] is maintained on the official OpenStack wiki.	 
 
 ## Hello World script
 
@@ -66,7 +67,7 @@ Pro Tip: if you'd like the output of the above to be a bit more readable, you ca
 
 Most OpenStack resource objects have this `to_dict()` function, since they inherit it from the base Resource class.
 
-Here's an [example script](#tutorial_scripts/list-images.py) that makes use of the code above.  You need to make sure your environment variables are set in order for it to work.
+Here's an [example script](#tutorial_scripts/list_images.py) that makes use of the code above.  You need to make sure your environment variables are set in order for it to work.
 
 ## Launch an instance.
 
@@ -94,22 +95,27 @@ Next, use these values to prepare some resources:
 
 Finally, create your instance:
 
-test_instance = conn.compute.create_server(
-    name='testPython2', 
-    image_id=img.id, 
-    flavor_id=flavor.id, 
-    networks=[{"uuid": network.id}], 
-    key_name=keypair.name)
+    test_instance = conn.compute.create_server(
+        name='testPython2', 
+        image_id=img.id, 
+        flavor_id=flavor.id, 
+        networks=[{"uuid": network.id}], 
+        key_name=keypair.name)
+    
+    print(test_instance)
 
-print(test_instance)
+Run your script: 
+    $ python launch.py  
 
-An [example script](tutorial_scripts/launch_instance.py) is available for download - make sure to fill in the appropriate image, flavor, keypair, and network names.
+It should print the attributes of your server, and you should see your new instance appear in the Instances list in the Horizon GUI.
+
+An [example script](tutorial_scripts/sdk_launch.py) is available for download - make sure to fill in the appropriate image, flavor, keypair, and network names.
 
 ***
 
-####Next: [[-next-page-here-]]
-#####Previous: [[-previous-page-here-]]
-
+####Next: [[Python-Service-Clients.md]]
+#####Previous: [[API-Access.md]]
+[[OpenStack Tutorial Index]]
 
 
 

@@ -8,6 +8,8 @@ Most of this tutorial has been focused on interacting with OpenStack via the Hor
 
 The steps in this section can be performed from any machine with Internet access. You will need to install packages on the machine, which depending on your setup might require either admin access, or installing them in a local environment. 
 
+This section assumes you have some familiarity with Python.  If not, there are a number of excellent tutorials around the web. The official Python.org [Getting Started](https://www.python.org/about/gettingstarted/) page is a good starting point.
+
 ## Setting up API Access
 Navigate: Project -> Compute -> Access & Security.  Choose the "API Access" tab under the Access & Security header.
 
@@ -116,10 +118,10 @@ Note that this includes some admin-only commands. If you try one of these by mis
 
 Depending on your needs, this might be sufficient.  If you just occasionally want to run 1 or 2 of these commands from your terminal, you can do it manually or write a quick bash script that makes use of this CLI.  However, this isn't a very optimized  way to do complex interactions with OpenStack.  For that, you want to write scripts that interact with the python bindings directly.
 
-Pro Tip: If you find yourself fiddling extensively with awk and grep to extract things like project IDs from the CLI output, it's time to move on to using the python clients directly in scripts.
+Pro Tip: If you find yourself fiddling extensively with awk and grep to extract things like project IDs from the CLI output, it's time to move on to using the SDK or the python clients directly in your scripts.
 
 ***
 
-####Next: [[-next-page-here-]]
-#####Previous: [[-previous-page-here-]]
+####Next: [[Python SDK]]
+#####Previous: [[Object Storage]]
 [[Openstack Tutorial Index]]

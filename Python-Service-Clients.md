@@ -94,11 +94,15 @@ More information about the various OpenStack clients is available in the officia
 * [Glance][glanceclient]
 * [Swift][swiftclient]
 
+
 ***
 
-####Next: [[-next-page-here-]]
-#####Previous: [[-previous-page-here-]]
+#####You have now reached the end of the tutorial! Good work!
 
+***
+
+#####Previous: [[Python SDK]]
+[[OpenStack Tutorial Index]]
 
 
 

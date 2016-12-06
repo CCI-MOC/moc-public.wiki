@@ -23,6 +23,11 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Volumes]]
 *  [[Object Storage]]
 
+#### API Access 
+*  [[API Access]]
+*  [[Python SDK]]
+*  [[Python Clients]]
+
 ####Common Problems
 *  [[Troubleshooting SSH Login]]
 

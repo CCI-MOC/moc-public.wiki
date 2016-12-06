@@ -94,11 +94,6 @@ To upload a file to tutorial_container_unique
 Type "man swift" to learn more about using the swift commands.  The client has a --debug flag, which can be useful if you are having issues.
 
 ***
-
-#####You have now reached the end of the tutorial! Good work!
-
-
-***
-
+####Next: [[API Access]]
 ######Previous:  [[Volumes]]   
 [[Openstack Tutorial Index]]  
