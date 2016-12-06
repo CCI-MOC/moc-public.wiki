@@ -11,7 +11,7 @@ The steps in this section can be performed from any machine with Internet access
 ## Setting up API Access
 Navigate: Project -> Compute -> Access & Security.  Choose the "API Access" tab under the Access & Security header.
 
-[[SCREENSHOT HERE]]
+[[tutorial_screenshots/liberty/api_access.png| API Access]]
 
 You will see a list of URL endpoints for each OpenStack service.  Don't worry about those for now, these are typically provided to your client script during the process of Keystone authentication.
 
@@ -25,7 +25,7 @@ Detailed instructions on installing openstack clients can be found in the End Us
 
 The official instructions recommend using pip to install the clients, but if for some reason you need to avoid pip, you may be able to install the packagages from your OS package manager.  For example the Red Hat/CentOS client package is `python-openstackclient`.
 
-In older versions of OpenStack, each service had its own client.  However, in current and future OpenStack releases the individual clients are being deprecated and replace by a common OpenStack.  You should start by installing this common client:
+Each OpenStack service has its own client.  However, current and future OpenStack releases are moving toward a single, unified client.  You should start by installing this common client:
 
     # pip install python-openstackclient
 
@@ -105,7 +105,7 @@ If you see this error:
     [kamfonik@ezio moc-public.wiki]$ openstack server list
     The request you have made requires authentication. (HTTP 401) (Request-ID: req-6a827bf3-d5e8-47f2-984c-b6edeeb2f7fb)
 
-Then your environmental variables are likely not configured correctly.  The most common reason is that you made a typo when entering your password.  Try sourcing the rc script again and retyping it.
+Then your environment variables are likely not configured correctly.  The most common reason is that you made a typo when entering your password.  Try sourcing the rc script again and retyping it.
 
 You can type `openstack -h` to see a list of available commands.  There is also a useful [CLI cheat sheet] maintained in the End User guide. 
 
