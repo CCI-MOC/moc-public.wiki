@@ -1,9 +1,10 @@
 <!-- linky links -->
-[CLI Cheat Sheet] http://docs.openstack.org/user-guide/cli-cheat-sheet.html
-[Openstack End User Guide] http://docs.openstack.org/user-guide/
-[1] http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
-[known SDKs] https://wiki.openstack.org/wiki/SDKs
+[CLI Cheat Sheet]: http://docs.openstack.org/user-guide/cli-cheat-sheet.html
+[Openstack End User Guide]: http://docs.openstack.org/user-guide/
+[1]: http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
+[known SDKs]: https://wiki.openstack.org/wiki/SDKs
 
+## Intro
 The Python SDK is designed to provide a unified interface to OpenStack, so that developers do not have deal with the idiosyncracies of different clients.  It's still in development, so although it covers a pretty big slice of the available OpenStack functionality, there are a few things it can't handle yet.  (If you need to implement some of this more complex functionality, we'll look at the individual OpenStack clients in the next part of the tutorial.)
 
 If you need to plug OpenStack into existing scripts using another language, there are a variety of other SDKs at various levels of active development.  A list of [known SDKs] is maintained on the official OpenStack wiki.	 
@@ -113,8 +114,8 @@ An [example script](tutorial_scripts/sdk_launch.py) is available for download - 
 
 ***
 
-####Next: [[Python-Service-Clients.md]]
-#####Previous: [[API-Access.md]]
+####Next: [[Python-Service-Clients]]
+#####Previous: [[API-Access]]
 [[OpenStack Tutorial Index]]
 
 

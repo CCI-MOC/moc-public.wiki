@@ -1,15 +1,12 @@
 <!-- linky links -->
-[novaclient] http://docs.openstack.org/developer/python-novaclient/
-[cinderclient] http://docs.openstack.org/developer/python-cinderclient/
-[neutronclient] http://docs.openstack.org/developer/python-neutronclient/
-[glanceclient] http://docs.openstack.org/developer/python-glanceclient/
-[swiftclient] http://docs.openstack.org/developer/python-swiftclient/swiftclient.html
-
-##Intro
+[novaclient]: http://docs.openstack.org/developer/python-novaclient/     
+[cinderclient]: http://docs.openstack.org/developer/python-cinderclient/     
+[neutronclient]: http://docs.openstack.org/developer/python-neutronclient/      
+[glanceclient]: http://docs.openstack.org/developer/python-glanceclient/     
+[swiftclient]: http://docs.openstack.org/developer/python-swiftclient/swiftclient.html   
 
 Let's explore how we can use some of the individual OpenStack clients in a python script.
  
-
 ## Hello World script
 
 Let's jump right in with an example.  Here's a script that will list all instances in your project. 

@@ -26,7 +26,7 @@ If you just need to review a specific step, you can find the page you need in th
 #### API Access 
 *  [[API Access]]
 *  [[Python SDK]]
-*  [[Python Clients]]
+*  [[Python Service Clients]]
 
 ####Common Problems
 *  [[Troubleshooting SSH Login]]
