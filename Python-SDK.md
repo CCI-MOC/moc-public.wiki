@@ -68,7 +68,7 @@ Pro Tip: if you'd like the output of the above to be a bit more readable, you ca
 
 Most OpenStack resource objects have this `to_dict()` function, since they inherit it from the base Resource class.
 
-Here's an [example script](tutorial_scripts/list_images.py) that makes use of the code above.  You need to make sure your environment variables are set in order for it to work.
+Here's an [example script](tutorial_scripts/list-images.py) that makes use of the code above.  You need to make sure your environment variables are set in order for it to work.
 
 ## Launch an instance.
 
