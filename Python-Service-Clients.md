@@ -32,7 +32,7 @@ Let's jump right in with an example.  Here's a script that will list all instanc
                              project_name,
                              auth_url) 
 
-Here's an [example script](#tutorial_scripts/api-client-examples.py) that shows how to set up clients for the different services and retrieve some basic information about existing resources.  You need to make sure your environment variables are set in order for it to work. 
+Here's an [example script](tutorial_scripts/api-client-examples.py) that shows how to set up clients for the different services and retrieve some basic information about existing resources.  You need to make sure your environment variables are set in order for it to work. 
 
 ## Launch an instance.
 
