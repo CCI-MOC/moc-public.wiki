@@ -16,6 +16,8 @@ To get involved, feel free to join the #moc irc channel on freenode where you ca
 
 ### Getting help
 
+The [Ask Openstack](https://ask.openstack.org/en/questions/) website is a good resource.
+
 #### Students in Cloud Computing courses
 If you received your account because you are enrolled in a Cloud Computing course at one of our partner universities, please note that we **do not provide direct support for class asccounts.**
 
