@@ -1,18 +1,24 @@
-You're pretty sure you have set everything up correctly, but you keep getting this message when you try to log in:
-     
-     bash-3.2$ ssh -A foo@example.vm.org
-     Permission denied (publickey,gssapi-keyex,gssapi-with-mic).
+So you're pretty sure you have set everything up correctly, but you keep getting an error message or a timeout when you try to log in via ssh.  
 
-Here are a couple of common problems:
-* [Are you using the right user name?](#user)
-* [ssh is not enabled on the VM security group] (#sshenable)
-* [your key is not on the remote host](#absentkey)
-* [file permissions are not correct on the remote host](#permissions)
-* [ssh-agent is not running, or your key is not added to it](#sshagent)
-* [REMOTE HOST IDENTIFICATION HAS CHANGED / Host key verification failed](#hostfail)
+Here are some solutions to common issues our users have:     
+* "Permission Denied" error
+   * [Are you using the right user name?](#user)
+   * [your key is not on the remote host](#absentkey)
+   * [file permissions are not correct on the remote host](#permissions)
+   * [ssh-agent is not running, or your key is not added to it](#sshagent)
 
+* SSH times out
+   * [ssh is not enabled on the VM security group] (#sshenable)
+   * [the VM is not booted] (#notbooted)
+
+* Other errors
+   * [REMOTE HOST IDENTIFICATION HAS CHANGED / Host key verification failed](#hostfail)
+
+***
+
+## "Permission Denied" errors
 ####<a name="user"></a>Are you using the right user name?
-Default usernames on each base image corresponds to the operating system:
+The default usernames on each base image correspond to the operating system:
 * centos base images have the user 'centos'
 * ubuntu base images have the user 'ubuntu'
 * red hat base images have the user 'cloud-user'
@@ -20,19 +26,8 @@ Default usernames on each base image corresponds to the operating system:
 If you fail to specify the user in the ssh command, it will try to log you in using whatever username you are logged in as on your local machine.  Specify the user:
 
       $ ssh -A ubuntu@your_vm's_IP
-
-***
-
-####<a name="sshenable"></a>Did you enable SSH on the VM?
-Did you create a security group with SSH enabled?  Did you remember to select this security group when you launched this VM?
-
-Instructions on creating a security group are here: [[Security Groups]]
-
-If you forgot to create or assign the security group, you can add it to your VM after launch.  Go to Project-->Compute-->Instances and click the dropdown menu under the 'Actions' column next to your VM.  Choose 'Edit Security Groups'.  
-
-A popup will appear. Find the correct security group in the list to the left and click the `+` button next to it.  It should move to the list on the right.  You can remove any security groups you don't want from the list on the right by clicking the `-` button which moves them back to the left side.  
-
-Once you have the right group(s) added, click Save.
+or
+      $ ssh -A -l ubuntu your_vm's_IP
 
 ***
 
@@ -65,12 +60,12 @@ and .ssh/authorized keys should be 600, which looks like `-rw-------`
 
 Also make sure the owner of the file is the user you are trying to log in as, not root or some other user.
 
-You can change the file permissions using the `chmod` command.  Change the user using the `chown` command:
+If you have root access to the VM, for example via the web console login, you can fix the file permissions using the `chmod` and `chown` commands:
 
-     $ chmod 700 ~/.ssh
-     $ chmod 600 ~/.ssh/authorized_keys
-     $ chown <username>:<groupname> ~/.ssh/
-     $ chown <username>:<groupname> ~/.ssh/authorized_keys
+     # chmod 700 /home/<username>/.ssh
+     # chmod 600 /home/<username>/.ssh/authorized_keys
+     # chown <username>:<groupname> /home/<username>/.ssh/
+     # chown <username>:<groupname> /home/<username>/.ssh/authorized_keys
 
 ***
 
@@ -124,6 +119,33 @@ from the first VM.  The output should look like:
 If it is blank, it means your key is not forwarded.  Did forget to type -A?
 
 If the agent is forwarded, but your key still doesn't work, use the instructions above to check that the correct key is added to the agent.
+
+***
+
+## SSH times out
+
+####<a name="sshenable"></a>Did you open the SSH port on the VM?
+Did you create a security group with SSH enabled?  Did you remember to select this security group when you launched this VM?
+
+You can check the rules applied to a specific VM by going to Compute-->Instances and clicking the instance name.  Scroll down to Security Groups and check for your SSH security group, and check that this line appears:
+
+     ALLOW IPv4 22/tcp from 0.0.0.0/0
+
+Instructions on creating a security group are here: [[Security Groups]]
+
+You can add a security group to your VM after launch.  Go to Project-->Compute-->Instances and click the dropdown menu under the 'Actions' column next to your VM.  Choose 'Edit Security Groups'.  In the popup that appears, find the security group in the list on the left and click the `+` button next to it.  This will move it to the list on the right.  Once you have the right group(s) added, click Save.
+
+
+***
+
+####<a name="notbooted"></a>VM may not be booted
+Go to Compute-->Instances and check that your VM is in the Running state.  If it is not, boot it and try again.  If it is running, but SSH still times out, click the dropdown next to the instance and choose Console.  Click the link to show only the console.  You will get an error screen, but refresh the page and you should see a console screen.  
+
+Is the login prompt showing? Are there any error messages on the console screen?  Try rebooting your VM and see if that fixes the problem.  If the VM is not booting properly, you need to fix that problem first before SSH will work.  One common reason VMs do not boot is if you chose a flavor that is too small for the OS image you chose - the CentOS, Ubuntu, and RHEL images should use m1.small or larger.
+
+***
+
+## Other errors
 
 ####<a name="hostfail"></a>Host Verification Fails
 
