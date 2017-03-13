@@ -44,15 +44,20 @@ The default configuration blocks ping responses, so you will need to add an addi
 
 Ping is ICMP traffic, so the easiest way to allow it is to add a new rule and choose "ALL ICMP" from the dropdown.
 
-If needed, you can also enable just ping, while still disallowing other ICMP traffic.  Choose the Type "Custom ICMP", and set Type=0, Code=8.
-
 [[tutorial_screenshots/liberty/security_add_rule_ping.png]]
 
-More on different types of ICMP codes can be found at [this link](http://www.nthelp.com/icmp.html).
+<!--
+REMOVED THIS INSTRUCTION DUE TO KNOWN BUG
+https://bugs.launchpad.net/horizon/+bug/1511748
+which is not yet fixed in RHEL OSP Mitaka
+If needed, you can also enable just ping, while still disallowing other ICMP traffic.  Choose the Type "Custom ICMP", and set Type=0, Code=8.
+-->
+
+More on different types of ICMP codes can be found at [this link](http://www.nthelp.com/icmp.html).  Note that due to a known bug (see https://bugs.launchpad.net/horizon/+bug/1511748) setting a specific ICMP type may give an error message.
 
 Make sure to add VMs with public IPs you want to ping to the security group containing this rule.
 
-<!--
+<!-- 
 #### Add a Rule to allow incoming ssh connections(22/tcp) 
 
 Choose the Port Number as 22 
