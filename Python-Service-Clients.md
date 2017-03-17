@@ -34,7 +34,7 @@ Let's jump right in with an example.  Here's a script that will list all instanc
 
 Here's an [example script](tutorial_scripts/api-client-examples.py) that shows how to set up clients for the different services and retrieve some basic information about existing resources.  You need to make sure your environment variables are set in order for it to work. 
 
-## Launch an instance.
+## Launch an instance
 
 Let's launch an instance from a script.  We'll assume that you have already created a private network, and that you know the name of the image you want to launch from.
 
@@ -94,11 +94,11 @@ More information about the various OpenStack clients is available in the officia
 
 ***
 
-#####You have now reached the end of the tutorial! Good work!
+##### You have now reached the end of the tutorial! Good work!
 
 ***
 
-#####Previous: [[Python SDK]]
+##### Previous: [[Python SDK]]
 [[OpenStack Tutorial Index]]
 
 
