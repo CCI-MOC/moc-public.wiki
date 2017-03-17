@@ -52,7 +52,7 @@ Set the password for cloud-user using the command `sudo passwd cloud-user`.  Sto
 
 ***
 
-####<a name="more-ssh-keys"></a>Adding other people's SSH keys to the instance.
+#### <a name="more-ssh-keys"></a>Adding other people's SSH keys to the instance.
 
 You were able to log into using your own SSH key.  Right now Openstack only permits one key to be added at launch, so you need to add your teammates keys manually.
 
@@ -66,7 +66,7 @@ Copy the file to the vm:
 
      [you@your-laptop ~]$ scp teammates.pub cloud-user@129.10.3.66:~
 
-If the copy works, you will see the output
+If the copy works, you will see the output:
 
      testfile.txt                  100%    0     0.0KB/s   00:00 
 
@@ -80,7 +80,7 @@ Make sure to use `>>` instead of `>` to avoid overwriting your own key.
 
 ***
 
-####<a name="more-users"></a>Adding users to the instance.
+#### <a name="more-users"></a>Adding users to the instance.
 
 You may decide that each teammate should have their own user on the VM instead of everyone logging in to the default user. 
 
@@ -100,6 +100,6 @@ Once you log into the vm, you can create another user like this.  Note that the 
 
 
 ***
-####Next: [[Volumes]]  
-######Previous:  [[Assign a Floating IP]]  
+#### Next: [[Volumes]]  
+###### Previous:  [[Assign a Floating IP]]  
 [[Openstack Tutorial Index]] 
