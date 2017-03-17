@@ -68,5 +68,5 @@ The first time you log in, you must change your temporary password to one that o
 
 ***
  
-####Next:  [[Dashboard Overview]]  
+#### Next:  [[Dashboard Overview]]  
 [[Openstack Tutorial Index]]   
