@@ -28,7 +28,7 @@ Click on the name of your container, and click Upload File icon.  Click Browse a
 
 By default the File Name will be the same as the original file, but you can change it to another name. Click "Upload File".  Your file appears inside the container. 
 
-[[tutorial_screenshots/liberty/object_store_upload_file.png]]
+[[tutorial_screenshots/mitaka/object_store_upload_file.png]]
 
 
 ##### Using Folders
