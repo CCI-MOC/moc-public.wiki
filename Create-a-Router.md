@@ -12,7 +12,7 @@ From the External Network dropdown, select the 'public' network, and click Creat
 -->
 [[tutorial_screenshots/kilo/create_router.png|Create Router]]
 
-You should now see the router in the Network Topology view.  (It also appears under Project->Network->Routers).
+You should now see the router in the Network Topology view.  (It also appears under Project -> Network -> Routers).
 
 Notice that it is now connected to the public network, but not your private network.
 
@@ -67,6 +67,6 @@ You can also access more information about the router by navigating to Networks 
 
 ***
 
-####Next: [[Security Groups]]  
-######Previous:  [[Set up a Private Network]]   
+#### Next: [[Security Groups]]  
+###### Previous:  [[Set up a Private Network]]   
 [[Openstack Tutorial Index]]  
