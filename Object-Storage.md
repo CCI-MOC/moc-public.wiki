@@ -16,41 +16,47 @@ Click Create Container.  Give your container a name.  The name needs to be uniqu
 
 For now, leave the Container Access set to Private.
 
-[[tutorial_screenshots/liberty/object_store_create_container.png|Create Container]]
+[[tutorial_screenshots/mitaka/object_store_create_container.png|Create Container]]
 
 Your container now appears in the Containers list.
 
-[[tutorial_screenshots/liberty/object_store_container_list.png|Container List]]
+[[tutorial_screenshots/mitaka/object_store_container_list.png|Container List]]
 
 
-##### Upload an Object
-Click on the name of your container, and click Upload Object.  Click Browse and select a file from your local machine to upload.  It can take a while to upload very large files, so if you're just testing it out you may want to use a small text file or similar.
+##### Upload a File
+Click on the name of your container, and click Upload File icon.  Click Browse and select a file from your local machine to upload.  It can take a while to upload very large files, so if you're just testing it out you may want to use a small text file or similar.
 
-By default the Object Name will be the same as the original file, but you can change it to another name.  Click Upload object.  Your object appears inside the container. 
+By default the File Name will be the same as the original file, but you can change it to another name. Click "Upload File".  Your file appears inside the container. 
 
-##### Using Pseudo-Folders
-Object stores by definition do not organize objects into folders, but you can use pseudo-folders to keep your data organized.  On the backend, the pseudo-folder name is actually just prefixed to the object name, but from the web interface (and most other clients) it works just like a folder.
+[[tutorial_screenshots/liberty/object_store_upload_file.png]]
+
+
+##### Using Folders
+Files stored by definition do not organize objects into folders, but you can use folders to keep your data organized.  On the backend, the folder name is actually just prefixed to the object name, but from the web interface (and most other clients) it works just like a folder.
+
+To add a folder, click on the "+ folder".
 
 ##### Make a container public
-Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click the dropdown next to your container, and click Make Public.  
+Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click on your container's name, then check the "Public Access" box. Note that "Public Access" has changed from "disabled" to "link".
 
-[[tutorial_screenshots/liberty/object_store_make_public.png|Make Container Public]]
+[[tutorial_screenshots/mitaka/object_store_make_public.png]]
 
 
-Note that the container's Access has changed to Public.  Click "View Details" to see the URL of your container.  
-
-[[tutorial_screenshots/liberty/object_store_view_details.png|View Container Details]]
-
-If you navigate to this link, you will see a list of objects in the container.  You can download files by adding the name of the file (including any pseudo-folders) to the end of the URL. 
+Click "link" to see a list of object in the container. This is the URL of your container.  
 
 Note that anyone who obtains the URL will be able to access the container, so this is not recommended as a way to share sensitive data with collaborators.  In addition, everything inside a public container is public, so we recommend creating a separate container specifically for files that should be made public.
 
 In this example, we have added a pseudo-folder and a second object, to show how the directory structure appears in the container.
 
-[[tutorial_screenshots/liberty/object_store_public_url.png|Container Public URL]]
+[[tutorial_screenshots/mitaka/object_store_public_url.png|Container Public URL]]
 
-To download the file `test_file` we would use the following url:
-`http://rdgw.kaizen.massopencloud.org/swift/v1/tutorial_container_unique/test_file`
+To download the file `test.txt` we would use the following url:
+`http://rdgw.kaizen.massopencloud.org/swift/v1/test-container-unique/test.txt`
+
+Or you can just click on "Download" next to the file's name. 
+
+[[tutorial_screenshots/mitaka/object_store_download_file.png]]
+
 
 You can also interact with public objects using a utility such as curl:
 
