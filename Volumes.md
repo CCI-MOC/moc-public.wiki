@@ -7,7 +7,7 @@ Some uses for volumes:
     Bootable image where disk changes persist 
     Mounting the disk of one instance to another for troubleshooting
     
-To get started, navigate to Compute --> Volumes.
+To get started, navigate to Compute -> Volumes.
 
 [[tutorial_screenshots/liberty/volume_list_01.png|Volume List 1]]
 
@@ -112,6 +112,6 @@ The volume should now appear in the Volumes list of the receiving project.
 Note that pending transfers can be cancelled if they are not yet accepted, but there is no way to "undo" a transfer once it is complete.  To send the volume back to the original project, a new transfer would be required.
 
 ***
-####Next: [[Object Storage]]  
-######Previous:  [[SSH to Cloud VM]]
+#### Next: [[Object Storage]]  
+###### Previous:  [[SSH to Cloud VM]]
 [[Openstack Tutorial Index]]  
