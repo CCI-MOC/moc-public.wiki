@@ -6,7 +6,7 @@ You can view your network topology by clicking Project, then click Network and c
 -->
 [[tutorial_screenshots/kilo/network_topology_01-lg.png|Network Topology]]
 
-Click the "Create Network" button on the right side of the screen, above the network topology map. Give your network a name, and leave the two checkboxes with the default settings:  
+Click the "Create Network" button on the right side of the screen, above the network topology map. Give your network a name, and leave the two checkboxes with the default settings.  
 
 <!-- image out of date
 <img src=http://i.imgur.com/GqESEUS.png> 
@@ -51,6 +51,6 @@ The Network Topology should now show your virtual private network next to the pu
 
 ***
 
-####Next:   [[Create a Router]]  
-######Previous:   [[Dashboard Overview]]   
+#### Next:   [[Create a Router]]  
+###### Previous:   [[Dashboard Overview]]   
 [[Openstack Tutorial Index]]   
