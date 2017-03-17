@@ -70,7 +70,7 @@ Most OpenStack resource objects have this `to_dict()` function, since they inher
 
 Here's an [example script](tutorial_scripts/list-images.py) that makes use of the code above.  You need to make sure your environment variables are set in order for it to work.
 
-## Launch an instance.
+## Launch an instance
 
 OK, enough looking at images, let's get some work done and launch an instance. 
 
@@ -114,8 +114,8 @@ An [example script](tutorial_scripts/sdk_launch.py) is available for download - 
 
 ***
 
-####Next: [[Python-Service-Clients]]
-#####Previous: [[API-Access]]
+#### Next: [[Python-Service-Clients]]
+##### Previous: [[API-Access]]
 [[OpenStack Tutorial Index]]
 
 
