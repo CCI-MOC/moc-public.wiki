@@ -14,7 +14,7 @@ Next to Instance Name -> Click Actions dropdown arrow (far right) -> Choose Asso
 
 If you have some floating IPs already allocated to your project which are not yet associated with a VM, they will be available in the dropdown list on this screen.
 
-If you have no floating IPs allocated, or all your allocated IPs are in use already, the dropdown list will be empty:
+If you have no floating IPs allocated, or all your allocated IPs are in use already, the dropdown list will be empty.
 
 [[tutorial_screenshots/kilo/floatingip_none.png]]
 
@@ -36,7 +36,7 @@ You can now see the floating IP is attached to your VM on the Instances page:
 
 You may need to disassociate a Floating IP from an instance which no longer needs it, so you can assign it to one that does.
 
-Navigate to Project-->Compute-->Instances
+Navigate to Project -> Compute -> Instances
 
 Find the instance you want to remove the IP from in the list.  Click the red "Disassociate Floating IP" to the right.
 
@@ -50,7 +50,7 @@ You may discover that your project does not need all the floating IPs that are a
 
 If this is the case, you should release the floating IP back to the pool so that other people can use it.  
 
-Navigate to Project-->Compute-->Access and Security-->Floating IPs
+Navigate to Project -> Compute -> Access and Security -> Floating IPs
 
 Click the dropdown menu under the "Actions" column next to the IP you are not using, and choose "Release Floating IP".
 
@@ -62,6 +62,6 @@ The floating IP will be removed from your project.
 
 ***
 
-####Next:  [[SSH to Cloud VM]]  
-######Previous:  [[Launch a VM]]  
+#### Next:  [[SSH to Cloud VM]]  
+###### Previous:  [[Launch a VM]]  
 [[Openstack Tutorial Index]] 
