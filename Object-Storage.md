@@ -5,7 +5,7 @@ The Object Store is an interface where users can upload data directly to our Cep
 You can manage objects in the Object Store via the web interface, or by using the API to connect to the Rados Gateway service, which provides a Swift or S3 interface.
 
 ### Web Interface
-To get started, navigate to Project --> Object Store --> Containers.
+To get started, navigate to Project -> Object Store -> Containers.
 
 [[tutorial_screenshots/liberty/object_store.png|Object Store]]
 
@@ -18,35 +18,32 @@ For now, leave the Container Access set to Private.
 
 [[tutorial_screenshots/mitaka/object_store_create_container.png|Create Container]]
 
-Your container now appears in the Containers list.
+Your container now appears in the containers list.
 
 [[tutorial_screenshots/mitaka/object_store_container_list.png|Container List]]
 
-
 ##### Upload a File
-Click on the name of your container, and click Upload File icon.  Click Browse and select a file from your local machine to upload.  It can take a while to upload very large files, so if you're just testing it out you may want to use a small text file or similar.
+Click on the name of your container, and click the Upload File icon.  Click Browse and select a file from your local machine to upload.  It can take a while to upload very large files, so if you're just testing it out you may want to use a small text file or similar.
 
-By default the File Name will be the same as the original file, but you can change it to another name. Click "Upload File".  Your file appears inside the container. 
+By default the File Name will be the same as the original file, but you can change it to another name. Click "Upload File".  Your file will appear inside the container. 
 
 [[tutorial_screenshots/mitaka/object_store_upload_file.png]]
-
 
 ##### Using Folders
 Files stored by definition do not organize objects into folders, but you can use folders to keep your data organized.  On the backend, the folder name is actually just prefixed to the object name, but from the web interface (and most other clients) it works just like a folder.
 
-To add a folder, click on the "+ folder".
+To add a folder, click on the "+ folder" icon.
 
 ##### Make a container public
-Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click on your container's name, then check the "Public Access" box. Note that "Public Access" has changed from "disabled" to "link".
+Making a container public allows you to send your collaborators a URL that gives access to the container's contents. Click on your container's name, then check the "Public Access" box. Note that "Public Access" changes from "disabled" to "link".
 
 [[tutorial_screenshots/mitaka/object_store_make_public.png]]
-
 
 Click "link" to see a list of object in the container. This is the URL of your container.  
 
 Note that anyone who obtains the URL will be able to access the container, so this is not recommended as a way to share sensitive data with collaborators.  In addition, everything inside a public container is public, so we recommend creating a separate container specifically for files that should be made public.
 
-In this example, we have added a pseudo-folder and a second object, to show how the directory structure appears in the container.
+In this example, we have added a folder and a second object, to show how the directory structure appears in the container.
 
 [[tutorial_screenshots/mitaka/object_store_public_url.png|Container Public URL]]
 
@@ -56,7 +53,6 @@ To download the file `test.txt` we would use the following url:
 Or you can just click on "Download" next to the file's name. 
 
 [[tutorial_screenshots/mitaka/object_store_download_file.png]]
-
 
 You can also interact with public objects using a utility such as curl:
 
@@ -100,6 +96,6 @@ To upload a file to tutorial_container_unique
 Type "man swift" to learn more about using the swift commands.  The client has a --debug flag, which can be useful if you are having issues.
 
 ***
-####Next: [[API Access]]
-######Previous:  [[Volumes]]   
+#### Next: [[API Access]]
+###### Previous:  [[Volumes]]   
 [[Openstack Tutorial Index]]  
