@@ -83,7 +83,7 @@ The public key is the part of the key you distribute to VMs and remote servers. 
 
 **Important: Never share your private key with anyone, or upload it to a server!**
 
-####<a name="agent"></a>Adding the key to an ssh-agent
+#### <a name="agent"></a>Adding the key to an ssh-agent
 
 If you have many VMs, you will most likely be using one or two VMs with public IPs as a gateway to others which are not reachable from the internet.  In order to be able to use your key for multiple SSH hops, do NOT copy your private key to the gateway VM!  The correct method to use Agent Forwarding, which adds the key to an ssh-agent on your local machine and 'forwards' it over the SSH connection.
 
