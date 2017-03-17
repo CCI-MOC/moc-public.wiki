@@ -44,7 +44,7 @@ The default configuration blocks ping responses, so you will need to add an addi
 
 Ping is ICMP traffic, so the easiest way to allow it is to add a new rule and choose "ALL ICMP" from the dropdown.
 
-[[tutorial_screenshots/liberty/security_add_rule_ping.png]]
+[[tutorial_screenshots/mitaka/security_add_rule_ping.png]]
 
 <!--
 REMOVED THIS INSTRUCTION DUE TO KNOWN BUG
