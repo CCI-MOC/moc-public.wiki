@@ -30,7 +30,7 @@ The default m1.tiny flavor is too small for the base images which are available.
 
 If you find later that a custom flavor would help you use your resources more effectively, you can contact moc-kaizen-l@bu.edu to request that the admins create a new flavor.
 
-After choosing m1.small, you should see it moved up to "Allocated":
+After choosing m1.small, you should see it moved up to "Allocated".
 
 [[tutorial_screenshots/mitaka/launch_flavor_02.png]]
 
