@@ -66,6 +66,6 @@ Choose the Port Number as 22
 -->
 ***
  
-####Next:  [[Create a Key Pair]]  
-######Previous:  [[Create a Router]]  
+#### Next:  [[Create a Key Pair]]  
+###### Previous:  [[Create a Router]]  
 [[Openstack Tutorial Index]]  
