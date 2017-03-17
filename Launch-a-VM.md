@@ -1,4 +1,4 @@
-##Background
+## Background
 
 To start a VM, we will need a base image.  MOC has made several Public images available to users. 
 
@@ -11,24 +11,18 @@ Click Launch Instance next to the public image of your choice.  In the example, 
 
 * **Important**: There are multiple tabs along the top of the the pop up window.  Make sure you review all of them as per instructions before clicking on Launch!  Otherwise, your launched VM may be inaccessible.
 
-
-
-#####Details:  
-Give your instance a name:
+##### Details:  
+Give your instance a name.
 
 [[tutorial_screenshots/mitaka/launch_details.png]]
 
-
-
-#####Source:
-Double check that in the dropdown "Select Boot Source" image is selected:
+##### Source:
+Double check that in the dropdown "Select Boot Source" image is selected.
 
 [[tutorial_screenshots/mitaka/launch_source.png]]
 
-
-
-#####Flavor:  
-Choose m1.small from the 'Flavor' tab by clicking on the "+" icon:
+##### Flavor:  
+Choose m1.small from the 'Flavor' tab by clicking on the "+" icon.
  
 [[tutorial_screenshots/mitaka/launch_flavor_01.png]]
 
@@ -40,30 +34,22 @@ After choosing m1.small, you should see it moved up to "Allocated":
 
 [[tutorial_screenshots/mitaka/launch_flavor_02.png]]
 
-
-
-#####Networking:
-Make sure the Private Network you just created is moved up to "Allocated". If not, you can click on the "+" icon in "Available":
+##### Networking:
+Make sure the Private Network you just created is moved up to "Allocated". If not, you can click on the "+" icon in "Available".
 
 [[tutorial_screenshots/mitaka/launch_networks.png]]
 
-
-
-#####Security Groups:
-Make sure to add the security group where you enabled SSH:
+##### Security Groups:
+Make sure to add the security group where you enabled SSH.
 
 [[tutorial_screenshots/mitaka/launch_security.png]]
 
-
-
-#####Key Pair:
-Add the key pair you want to use with this VM.  Openstack currently only supports adding a single key pair.  We will discuss how to add additional public keys [later in the tutorial](https://github.com/CCI-MOC/moc-public/wiki/SSH-to-Cloud-VM#more-ssh-keys).
+##### Key Pair:
+Add the key pair you want to use with this VM.  Openstack currently only supports adding a single key pair. We will discuss how to add additional public keys [later in the tutorial](https://github.com/CCI-MOC/moc-public/wiki/SSH-to-Cloud-VM#more-ssh-keys).
 
 [[tutorial_screenshots/mitaka/launch_key.png]]
 
-
-
-#####Configuration and Metadata
+##### Configuration and Metadata:
 Ignore these two tabs for now.
 
 You are now ready to launch your VM - go ahead and click "Launch Instance"!
@@ -82,6 +68,6 @@ Good job!
 
 ***
 
-####Next: [[Assign a Floating IP]]
-#####Previous: [[Create a Key Pair]]
+#### Next: [[Assign a Floating IP]]
+##### Previous: [[Create a Key Pair]]
 [[Openstack Tutorial Index]]
