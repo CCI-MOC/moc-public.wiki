@@ -3,7 +3,7 @@
 [Openstack End User Guide]: http://docs.openstack.org/user-guide/
 [1]: http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
 
-##Background
+## Background
 
 Most of this tutorial has been focused on interacting with OpenStack via the Horizon GUI.  But anything you can do in Horizon can also be done by interacting directly with the Openstack API, either using a command-line client or writing scripts that make use of the OpenStack python clients.
 
@@ -123,6 +123,6 @@ Pro Tip: If you find yourself fiddling extensively with awk and grep to extract 
 
 ***
 
-####Next: [[Python SDK]]
-#####Previous: [[Object Storage]]
+#### Next: [[Python SDK]]
+##### Previous: [[Object Storage]]
 [[Openstack Tutorial Index]]
