@@ -69,7 +69,7 @@ Store this key inside the .ssh folder on your local machine/laptop, using the fo
      $ chmod 400 cloud.pem     # Change the permissions of the file
 
 To see your public key, navigate to 
-Project-->Compute-->Access and Security-->Key Pairs
+Project -> Compute -> Access and Security -> Key Pairs
 
 You should see your key in the list.
 
@@ -107,8 +107,8 @@ Connecting via SSH is discussed in more detail later in the tutorial ([[SSH to C
 
 ***
 
-####Next:  [[Launch a VM]]  
-######Previous:  [[Security Groups]]  
+#### Next:  [[Launch a VM]]  
+###### Previous:  [[Security Groups]]  
 [[Openstack Tutorial Index]] 
 
 <!--
