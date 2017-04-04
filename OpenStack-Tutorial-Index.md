@@ -2,19 +2,19 @@ If you're just starting out, we recommend starting from [[Access the OpenStack D
 
 If you just need to review a specific step, you can find the page you need in the list below.
 
-####Logging In    
+#### Logging In    
 * [[Access the OpenStack Dashboard]]&nbsp;&nbsp;&nbsp;  <<-- Start Here
 * [[Dashboard Overview]]   
 
-####Setting Up A Network
+#### Setting Up A Network
 * [[Set up a Private Network]]  
 * [[Create a Router]]
 
-####Access and Security
+#### Access and Security
 *  [[Security Groups]]
 *  [[Create a Key Pair]]
 
-####Create and Connect to the VM
+#### Create and Connect to the VM
 *  [[Launch a VM]]
 *  [[Assign a Floating IP]]
 *  [[SSH to Cloud VM]]
@@ -28,10 +28,10 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Python SDK]]
 *  [[Python Service Clients]]
 
-####Common Problems
+#### Common Problems
 *  [[Troubleshooting SSH Login]]
 *  [[FAQ]]
 
 ***
 
-######Back to [[Getting Started]]
+###### Back to [[Getting Started]]
