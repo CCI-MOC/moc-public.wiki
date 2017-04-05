@@ -18,6 +18,7 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 * Gwen Edgar, gwenfedgar@gmail.com (January extern)
 * Sarah Ferry, ferrys@bu.edu (intern)
 * Duaa Tashkandi, duaat@bu.edu (intern)
+* Charles Thao, cthao19@bu.edu (intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
