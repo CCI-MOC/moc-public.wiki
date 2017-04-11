@@ -32,6 +32,11 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Troubleshooting SSH Login]]
 *  [[FAQ]]
 
+#### Advanced Resources
+(These resources are external to this tutorial)
+* [MOC Sahara End User Guide](https://info.massopencloud.org/sahara-user-guide/)
+* [OpenStack End User Guide](https://docs.openstack.org/user-guide/)
+* [Openstack API Guide](https://developer.openstack.org/api-guide/quick-start/)
 ***
 
 ###### Back to [[Getting Started]]
