@@ -1,11 +1,13 @@
 <!-- linky links -->
-[CLI Cheat Sheet]: http://docs.openstack.org/user-guide/cli-cheat-sheet.html
+[Python SDK page at PyPi]: https://pypi.python.org/pypi/openstacksdk
 [Openstack End User Guide]: http://docs.openstack.org/user-guide/
 [1]: http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
 [known SDKs]: https://wiki.openstack.org/wiki/SDKs
 
 ## Intro
-The python-openstackclient library is what sits underneath the [[OpenStack CLI]] we looked at in the previous section of the tutorial.  This can be imported and used directly in your python scripts or application, and is much more efficient and flexible than making individual calls to the CLI.
+
+From the [Python SDK page at Pypi]:  
+> The python-openstacksdk is a collection of libraries for building applications to work with OpenStack clouds. The project aims to provide a consistent and complete set of interactions with OpenStack’s many services, along with complete documentation, examples, and tools."
 
 If you need to plug OpenStack into existing scripts using another language, there are a variety of other SDKs at various levels of active development.  A list of [known SDKs] is maintained on the official OpenStack wiki.	 
 
@@ -115,7 +117,7 @@ An [example script](tutorial_scripts/sdk_launch.py) is available for download - 
 ***
 
 #### Next: [[Python-Service-Clients]]
-##### Previous: [[API-Access]]
+##### Previous: [[OpenStack CLI]]
 [[OpenStack Tutorial Index]]
 
 
