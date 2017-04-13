@@ -7,7 +7,7 @@
 
 Most of this tutorial has been focused on interacting with OpenStack via the Horizon GUI.  But anything you can do in Horizon can also be done by interacting directly with the Openstack API.  There are several options:
 * [[OpenStack CLI]] - Open (similar to the swift client used in the [[Object Storage]] part of the tutorial)
-* [[Python SDK]] - using the OpenStack Python libraries (or libraries that may exist for other languages) to integrate OpenStack into your application
+* [[Python libraries]] - using the OpenStack Python libraries (or libraries that may exist for other languages) to integrate OpenStack into your application
 * [[Advanced API]] - writing your application to communicate directly with the OpenStack RESTful API endpoints
 
 The steps in this section may be performed from any machine with Internet access. You will need to install packages on the machine, which depending on your setup might require either admin access, or installing them in a local environment.  We suggest using the OpenStack instance you launched in the earlier part of the tutorial, since it gives you a clean environment to start from.
@@ -35,7 +35,9 @@ Each OpenStack service has its own client.  However, current and future OpenStac
 
     # pip install python-openstackclient
 
-If you later find that you need features which are still only available from the individual clients.  In this case, you can install the relevant individual client alongside the common client.  The syntax is:
+The purpose of this client is to centralize functionality so developers do not have deal with the idiosyncrasies of different service clients.  It covers a pretty big slice of the available OpenStack functionality, but there are a few things it can't handle yet.  You may find that you need advanced features which are still only available from the individual clients.  
+
+The individual service clients are dependencies of python-openstackclient, but if you ever need to install an individual client, the syntax is:
 
     # pip install python-$PROJECTclient
 
