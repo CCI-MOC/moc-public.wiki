@@ -13,6 +13,6 @@ Coming soon.
 
 ***
 
-#### Next: [[Python-Service-Clients]]
+#### Next: [[Python Service Clients]]
 ##### Previous: [[Python SDK]]
 [[OpenStack Tutorial Index]]
