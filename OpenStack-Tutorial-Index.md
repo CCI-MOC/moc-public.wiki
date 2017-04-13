@@ -24,9 +24,10 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Object Storage]]
 
 #### API Access 
-*  [[API Access]]
+*  [[API Access]] 
 *  [[Python SDK]]
-*  [[Python Service Clients]]
+*  [[REST API]]
+*  [[Python Service Clients]] (Not Recommended)
 
 #### Common Problems
 *  [[Troubleshooting SSH Login]]
