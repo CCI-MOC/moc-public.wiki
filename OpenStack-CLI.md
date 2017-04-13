@@ -1,39 +1,19 @@
+<!-- linky links -->
+[CLI Cheat Sheet]: http://docs.openstack.org/user-guide/cli-cheat-sheet.html
 
-## Setting up API Access
-Navigate: Project -> Compute -> Access & Security.  Choose the "API Access" tab under the Access & Security header.
+## Introduction
 
-[[tutorial_screenshots/liberty/api_access.png| API Access]]
-
-You will see a list of URL endpoints for each OpenStack service.  Don't worry about those for now, these are typically provided to your client script during the process of Keystone authentication.
-
-Click "Download OpenStack RC File".  If you are going to be interacting with the Object Store using an s3 interface, you will also want to click "Download EC2 Credentials".  Save the resulting files to the local disk where you will be running the script.
+The OpenStack CLI is designed for interactive use.  It's also possible to call it from a bash script or similar, but typically it is too slow for heavy scripting use.
   
-## Install required packages
-
-In this tutorial we will use Python, which allows us to use the native Python bindings for OpenStack APIs.  However there are many libraries available for other language, with varying levels of development activity and support.  You can read more about these here: [Software Development Kits](https://wiki.openstack.org/wiki/SDKs). 
-
-Detailed instructions on installing openstack clients can be found in the End User Guide page on [command line clients][1].
-
-The official instructions recommend using pip to install the clients, but if for some reason you need to avoid pip, you may be able to install the packagages from your OS package manager.  For example the Red Hat/CentOS client package is `python-openstackclient`.
-
-Each OpenStack service has its own client.  However, current and future OpenStack releases are moving toward a single, unified client.  You should start by installing this common client:
-
-    # pip install python-openstackclient
-
-Development of the common client is an ongoing process, and you might well find that you need features which are only available from the individual clients.  In this case, you can install the relevant individual client alongside the common client.  The syntax is:
-
-    # pip install python-$PROJECTclient
-
-where $PROJECT is the service name, such as `cinder`, `nova`, or `neutron`. The full list of clients can be found in the [guide][1], although keep in mind that not all the listed services are offered in the MOC OpenStack installation.
 
 ## Command Line setup
 
-To use the clients on the command line, you must set some environmental variables.  The easiest way to do this is to run the OpenStack RC csript you downloaded earlier.  Find the file (by default it will be named `project-openrc.sh` where project is the name of your OpenStack project).  Source the file:
+To use CLI, you must set some environmental variables.  The easiest way to do this is to run the OpenStack RC script you downloaded earlier.  Find the file (by default it will be named `project-openrc.sh` where project is the name of your OpenStack project).  Source the file:
 
     [kamfonik@ezio ~]$ source tutorial_project-openrc.sh
     Please enter your OpenStack Password:
 
-You will be prompted for the password to your OpenStack account.  Note that it doesn't actually check that you got it right at this step, so if you have trouble authenticating later, run the script again and enter your password again, in case you made a typo.
+You will be prompted for the password to your OpenStack account.  Note that this just stores your entry into the environment variable - there's no validation at this stage.  If you have trouble authenticating later, try running the script again and re-enter your password, in case you made a typo.
 
 What this script does is set the following environment variables:
 
@@ -49,7 +29,7 @@ Note that "project" and "tenant" both refer to the same thing, your OpenStack pr
 
 ## OpenStack Hello World
 
-To test that you have everything configured, try out some commands.  The following command lilsts all the images available to your project:
+To test that you have everything configured, try out some commands.  The following command lists all the images available to your project:
 
     [kamfonik@ezio ~]$ openstack image list
     +--------------------------------------+------------------------------------------+--------+
@@ -105,9 +85,9 @@ Note that this includes some admin-only commands. If you try one of these by mis
     [kamfonik@ezio ~]$ openstack user list
     You are not authorized to perform the requested action: admin_required (HTTP 403) (Request-ID: req-60ceb1b8-a90f-407a-84dd-66e0d4b40869)
 
-Depending on your needs, this might be sufficient.  If you just occasionally want to run 1 or 2 of these commands from your terminal, you can do it manually or write a quick bash script that makes use of this CLI.  However, this isn't a very optimized  way to do complex interactions with OpenStack.  For that, you want to write scripts that interact with the python bindings directly.
+Depending on your needs for API interaction, this  might be sufficient.  If you just occasionally want to run 1 or 2 of these commands from your terminal, you can do it manually or write a quick bash script that makes use of this CLI.  However, this isn't a very optimized  way to do complex interactions with OpenStack.  For that, you want to write scripts that interact with the python bindings directly.
 
-Pro Tip: If you find yourself fiddling extensively with awk and grep to extract things like project IDs from the CLI output, it's time to move on to using the SDK or the python clients directly in your scripts.
+Pro Tip: If you find yourself fiddling extensively with awk and grep to extract things like project IDs from the CLI output, it's time to move on to using the client libraries or the RESTful API directly in your scripts.
 
 ***
 
