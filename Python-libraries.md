@@ -5,7 +5,7 @@
 [known SDKs]: https://wiki.openstack.org/wiki/SDKs
 
 ## Intro
-The Python SDK is designed to provide a unified interface to OpenStack, so that developers do not have deal with the idiosyncracies of different clients.  It's still in development, so although it covers a pretty big slice of the available OpenStack functionality, there are a few things it can't handle yet.  (If you need to implement some of this more complex functionality, we'll look at the individual OpenStack clients in the next part of the tutorial.)
+The python-openstackclient library is what sits underneath the [[OpenStack CLI]] we looked at in the previous section of the tutorial.  This can be imported and used directly in your python scripts or application, and is much more efficient and flexible than making individual calls to the CLI.
 
 If you need to plug OpenStack into existing scripts using another language, there are a variety of other SDKs at various levels of active development.  A list of [known SDKs] is maintained on the official OpenStack wiki.	 
 
