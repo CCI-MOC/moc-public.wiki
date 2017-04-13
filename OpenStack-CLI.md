@@ -92,5 +92,5 @@ Pro Tip: If you find yourself fiddling extensively with awk and grep to extract 
 ***
 
 #### Next: [[Python SDK]]
-##### Previous: [[Object Storage]]
+##### Previous: [[API Access]]
 [[Openstack Tutorial Index]]
