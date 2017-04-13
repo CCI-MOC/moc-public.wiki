@@ -116,7 +116,7 @@ An [example script](tutorial_scripts/sdk_launch.py) is available for download - 
 
 ***
 
-#### Next: [[Python-Service-Clients]]
+#### Next: [[REST API]]
 ##### Previous: [[OpenStack CLI]]
 [[OpenStack Tutorial Index]]
 
