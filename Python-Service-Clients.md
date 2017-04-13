@@ -4,9 +4,10 @@
 [neutronclient]: http://docs.openstack.org/developer/python-neutronclient/      
 [glanceclient]: http://docs.openstack.org/developer/python-glanceclient/     
 [swiftclient]: http://docs.openstack.org/developer/python-swiftclient/swiftclient.html   
+[OpenStack SDK docs]: https://docs.openstack.org/user-guide/sdk-overview.html#openstack-sdk
+## Introduction
+The individual service clients wrap the OpenStack REST APIs.  According to the official [OpenStack SDK docs], this method of interacting with OpenStack should be avoided unless there is no other way to accomplish what you need.  We provide some working examples here in case this describes your use case.
 
-Let's explore how we can use some of the individual OpenStack clients in a python script.
- 
 ## Hello World script
 
 Let's jump right in with an example.  Here's a script that will list all instances in your project. 
@@ -98,7 +99,7 @@ More information about the various OpenStack clients is available in the officia
 
 ***
 
-##### Previous: [[Python SDK]]
+##### Previous: [[REST API]]
 [[OpenStack Tutorial Index]]
 
 
