@@ -18,6 +18,7 @@ To run this script you must specify which authentication method to use:
 
      $ python REST_example.py --v3
 or
+
      $ python REST_example.py --v2
 
 ```
@@ -147,8 +148,7 @@ ice-discovery
         print "******"
 ```
 
-Download the above script: [[tutorial_scripts/REST_example.py| REST_example.py ]]
-
+Download the above script: [REST_example.py](tutorial_scripts/REST_example.py)
 ***
 
 #### Next: [[Python Service Clients]]
