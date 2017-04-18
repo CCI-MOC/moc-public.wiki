@@ -27,7 +27,7 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[API Access]] 
 *  [[Python SDK]]
 *  [[REST API]]
-*  [[Python Service Clients]] (Not Recommended)
+*  [[Python Service Clients]]
 
 #### Common Problems
 *  [[Troubleshooting SSH Login]]
