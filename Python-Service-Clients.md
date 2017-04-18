@@ -6,7 +6,7 @@
 [swiftclient]: http://docs.openstack.org/developer/python-swiftclient/swiftclient.html   
 [OpenStack SDK docs]: https://docs.openstack.org/user-guide/sdk-overview.html#openstack-sdk
 ## Introduction
-The individual service clients wrap the OpenStack REST APIs.  According to the official [OpenStack SDK docs], this method of interacting with OpenStack should be avoided unless there is no other way to accomplish what you need.  We provide some working examples here in case this describes your use case.
+The individual service clients are Python libraries that wrap the OpenStack REST APIs.  According to the official [OpenStack SDK docs], this method of interacting with OpenStack should be avoided unless there is no other way to accomplish what you need.  We provide some working examples here in case this describes your use case.
 
 ## Hello World script
 
