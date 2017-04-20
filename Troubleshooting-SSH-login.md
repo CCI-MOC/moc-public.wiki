@@ -17,7 +17,7 @@ Here are some solutions to common issues our users have:
 ***
 
 ## "Permission Denied" errors
-####<a name="user"></a>Are you using the right user name?
+#### <a name="user"></a>Are you using the right user name?
 The default usernames on each base image correspond to the operating system:
 * centos base images have the user 'centos'
 * ubuntu base images have the user 'ubuntu'
@@ -31,7 +31,7 @@ or
 
 ***
 
-####<a name="absentkey"></a>Key not on remote host
+#### <a name="absentkey"></a>Key not on remote host
 
 Did you just launch a VM, without selecting your key in the 'Access and Security' tab?  Unless you used a teammate's key and they can help you out, you will have to terminate that VM and start again, making sure to add your key this time.  
 
@@ -45,7 +45,7 @@ If a VM was spawned using your teammate's key, you can have them add your public
 
 ***
 
-####<a name="permissions"></a>SSH File Permissions
+#### <a name="permissions"></a>SSH File Permissions
 OpenStack sets the permissions automatically when it launches a new VM, so if you are trying to log into a newly spawned VM, this isn't the problem.  However, if people have been editing .ssh/authorized keys, they might have accidentally changed something.
 
 You need to make sure that the permissions on .ssh are 700, which looks like `drwx------`:
@@ -69,7 +69,7 @@ If you have root access to the VM, for example via the web console login, you ca
 
 ***
 
-####<a name="sshagent"></a>Troubleshooting ssh-agent
+#### <a name="sshagent"></a>Troubleshooting ssh-agent
 If you have trouble with adding the key to your agent and forwarding it, it may be that ssh-agent is not running, or your key is not added correctly.
 
 Check if it is running:
@@ -80,7 +80,7 @@ If its running already, the output will look something like this:
 
       501   943     1   0  9:34PM ??         0:01.26 /usr/bin/ssh-agent -l
 
-######Starting ssh-agent
+###### Starting ssh-agent
 If ssh-agent is not running, you can start it like this:
 
       $ ssh-agent > agent_variables.tmp
@@ -124,7 +124,7 @@ If the agent is forwarded, but your key still doesn't work, use the instructions
 
 ## SSH times out
 
-####<a name="sshenable"></a>Did you open the SSH port on the VM?
+#### <a name="sshenable"></a>Did you open the SSH port on the VM?
 Did you create a security group with SSH enabled?  Did you remember to select this security group when you launched this VM?
 
 You can check the rules applied to a specific VM by going to Compute-->Instances and clicking the instance name.  Scroll down to Security Groups and check for your SSH security group, and check that this line appears:
@@ -138,7 +138,7 @@ You can add a security group to your VM after launch.  Go to Project-->Compute--
 
 ***
 
-####<a name="notbooted"></a>VM may not be booted
+#### <a name="notbooted"></a>VM may not be booted
 Go to Compute-->Instances and check that your VM is in the Running state.  If it is not, boot it and try again.  If it is running, but SSH still times out, click the dropdown next to the instance and choose Console.  Click the link to show only the console.  You will get an error screen, but refresh the page and you should see a console screen.  
 
 Is the login prompt showing? Are there any error messages on the console screen?  Try rebooting your VM and see if that fixes the problem.  If the VM is not booting properly, you need to fix that problem first before SSH will work.  One common reason VMs do not boot is if you chose a flavor that is too small for the OS image you chose - the CentOS, Ubuntu, and RHEL images should use m1.small or larger.
@@ -147,7 +147,7 @@ Is the login prompt showing? Are there any error messages on the console screen?
 
 ## Other errors
 
-####<a name="hostfail"></a>Host Verification Fails
+#### <a name="hostfail"></a>Host Verification Fails
 
 Your project may use the same floating IP for different VMs.  It is possible that moving the IP from one VM to another will cause you to get the following error message:
 
