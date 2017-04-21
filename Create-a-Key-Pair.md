@@ -1,3 +1,5 @@
+**NOTE:** If you will be using PuTTY on Windows, please read [this first](#ssh-keys-with-putty-on-windows).
+
 #### Add a Key Pair
 For security, the VM images have password authentication disabled by default, so you will need to use an SSH key pair to log in.
 
@@ -104,6 +106,20 @@ Once the key is added, you will be able to forward it over an SSH connection, li
      $ ssh -A -i cloud.key <username>@<remote-host-IP>
 
 Connecting via SSH is discussed in more detail later in the tutorial ([[SSH to Cloud VM]]); for now, just proceed to the next step below.
+
+#### SSH keys with PuTTY on Windows
+
+PuTTY requires SSH keys to be in its own `ppk` format.  To convert between OpenSSH keys used by OpenStack and PuTTY's format, you need a utility called PuTTYgen.  If it was not installed when you originally installed PuTTY, you can get it here: [Download PuTTY](#http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
+
+You have 2 options for generating keys that will work with PuTTY:
+
+1. Generate an OpenSSH key with ssh-keygen or from the Horizon GUI using the instructions above, then use PuTTYgen to convert the private key to .ppk
+
+or
+
+2. Generate a .ppk key with PuTTYgen, and import the provided OpenSSH public key to OpenStack using the 'Import' instructions above.
+
+There is a detailed walkthrough of how to use PuTTYgen here: [Use SSH Keys with PuTTY on Windows](#https://devops.profitbricks.com/tutorials/use-ssh-keys-with-putty-on-windows/)
 
 ***
 
