@@ -1,3 +1,5 @@
+## This page is deprecated. Please visit [this page](https://info.massopencloud.org/blog/wiki/kaizenfaqs/) instead.
+
 Here are some solutions to common issues our users have:   
    
 1. [DNS is slow / SSH is slow / `curl` is slow](#dns)    
