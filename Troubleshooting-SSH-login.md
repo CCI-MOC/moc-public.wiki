@@ -1,3 +1,5 @@
+## This page is deprecated. Please visit [this page](https://info.massopencloud.org/blog/wiki/kaizenfaqs/) instead.
+
 So you're pretty sure you have set everything up correctly, but you keep getting an error message or a timeout when you try to log in via ssh.  
 
 Here are some solutions to common issues our users have:     
