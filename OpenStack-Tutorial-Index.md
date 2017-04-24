@@ -30,7 +30,7 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Python Service Clients]]
 
 #### Getting Help 
-https://info.massopencloud.org/blog/wiki/kaizenfaqs/
+* [Help & FAQs](https://info.massopencloud.org/blog/wiki/kaizenfaqs/)
 
 #### Advanced Resources
 (These resources are external to this tutorial)
