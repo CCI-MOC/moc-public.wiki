@@ -5,8 +5,8 @@ Overview
 Engage1 is a smaller simpler test configuration of OpenShift.  It will start with 2 nodes with one master.  It is expected to require more nodes, however, for now it will be a manual process to add the nodes as use increases.  There is no expectation of multiple masters and so this will be the limiting factor
 
 
-*[[OpenShift Service Setup on Engage1]]
+[[OpenShift Service Setup on Engage1]]
 * [[Confriming that OpenShift is running]]
 * [[Testing OpenShift]]
   
-*[[Useful OpenShift Commands]]
+[[Useful OpenShift Commands]]
