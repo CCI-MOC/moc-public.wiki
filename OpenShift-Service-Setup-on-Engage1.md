@@ -1,3 +1,5 @@
+UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
+
 0)  The initial goal is to install a minimal installation of OpenShift
 
     -->  The Advanced Install method was used upon the recommendation of Redhat and it is needed for the install on Kaizen
