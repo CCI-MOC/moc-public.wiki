@@ -164,12 +164,18 @@ Instructions can be found at (https://docs.openshift.com/container-platform/3.5/
         10.0.0.4 openshift_node_labels="{'region':'Infra','zone':'default'}"
 
     run:
+
         ansible-playbook /usr/share/ansible/openshift-ansible/playbooks/byo/config.yml    
 
     Notes: 
+
         1) there are several values that need to be changed when the virtual machines are restarted
+
         2) Will need clean virtual machines after every run as the ansible scripts don't clean up after themselves
+
         3) Generally need to have 2 or three Infra nodes - all other nodes can be region 'Default'
+
         4) The master node should not be schedulable.
+
         5) Nodes can be reassigned a region with 'oc label node shiftnode1.moclocal region=infra --overwrite=true'
 
