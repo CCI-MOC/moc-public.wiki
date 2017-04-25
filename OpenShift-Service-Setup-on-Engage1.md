@@ -139,27 +139,37 @@ Instructions can be found at (https://docs.openshift.com/container-platform/3.5/
     
         vi /etc/ansible/hosts
 
-File contents:
+    File contents:
 
-    # Create an OSEv3 group that contains the masters and nodes groups
-    [OSEv3:children]
-    masters
-    nodes
+        # Create an OSEv3 group that contains the masters and nodes groups
+        [OSEv3:children]
+        masters
+        nodes
 
-    # Set variables common for all OSEv3 hosts
-    [OSEv3:vars]
-    ansible_ssh_user=cloud-user
-    ansible_become=true
-    debug_level=6
-    deployment_type=openshift-enterprise
-    # containerized=false
-    os_sdn_network_plubin_name=redhat/openshift-ovs-multitenant
+        # Set variables common for all OSEv3 hosts
+        [OSEv3:vars]
+        ansible_ssh_user=cloud-user
+        ansible_become=true
+        debug_level=6
+        deployment_type=openshift-enterprise
+        # containerized=false
+        os_sdn_network_plubin_name=redhat/openshift-ovs-multitenant
+         
+        [masters]
+        10.0.0.11 openshift_hostname=10.0.0.11 openshift_public_hostname=128.31.22.40 containerized=false
     
-    [masters]
-    10.0.0.11 openshift_hostname=10.0.0.11 openshift_public_hostname=128.31.22.40 containerized=false
-    
-    [nodes]
-    10.0.0.11 openshift_node_labels="{'region':'Default','zone':'default'}" openshift_schedulable=false
-    10.0.0.10 openshift_node_labels="{'region':'Default','zone':'default'}"
-    10.0.0.4 openshift_node_labels="{'region':'Default','zone':'default'}"
+        [nodes]
+        10.0.0.11 openshift_node_labels="{'region':'Infra','zone':'default'}" openshift_schedulable=false
+        10.0.0.10 openshift_node_labels="{'region':'Infra','zone':'default'}"
+        10.0.0.4 openshift_node_labels="{'region':'Infra','zone':'default'}"
+
+    run:
+        ansible-playbook /usr/share/ansible/openshift-ansible/playbooks/byo/config.yml    
+
+    Notes: 
+        1) there are several values that need to be changed when the virtual machines are restarted
+        2) Will need clean virtual machines after every run as the ansible scripts don't clean up after themselves
+        3) Generally need to have 2 or three Infra nodes - all other nodes can be region 'Default'
+        4) The master node should not be schedulable.
+        5) Nodes can be reassigned a region with 'oc label node shiftnode1.moclocal region=infra --overwrite=true'
 
