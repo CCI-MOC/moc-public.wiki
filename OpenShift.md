@@ -4,4 +4,4 @@ Engage1 is a smaller simpler test configuration of OpenShift.  It will start wit
 
 
 *[[OpenShift Service Setup on Engage1]]
-# *[[OpenShift Service Setup on Kaizen]]
+[//]: # (*[[OpenShift Service Setup on Kaizen]])
