@@ -179,3 +179,8 @@ Instructions can be found at (https://docs.openshift.com/container-platform/3.5/
 
         5) Nodes can be reassigned a region with 'oc label node shiftnode1.moclocal region=infra --overwrite=true'
 
+        6) Before deleting a virtual machine, run: 
+
+                subscription-manager unregister
+
+            To unsubscribe it from RH.
