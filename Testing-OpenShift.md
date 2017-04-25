@@ -1,0 +1,6 @@
+Sample App:
+    <https://github.com/openshift/origin/tree/master/examples/sample-app>
+
+Conformance Tests:
+    <https://github.com/openshift/svt/tree/master/conformance>
+
