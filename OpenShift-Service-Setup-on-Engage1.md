@@ -18,6 +18,14 @@ Instructions can be found at (https://docs.openshift.com/container-platform/3.5/
 
    --> The OpenStack subnetwork is set to 10.0.0.0/20 (IPv4) GatewayIP 10.0.0.1
 
-   --> The OpenShift subnetwork can be any non-colliding network.
-
    --> The OpenShift service subnetwork is set to 172.30.0.0/16
+
+3) Virtual machines and volumes were create:
+
+    image used: "RHEL auto subscribing"
+
+    Machine      Interanal IP    Floating IP    Attached Volume    Volume Size   mount
+    shiftmaster  10.0.0.11       128.31.22.40   shiftmasterstore   400 GiB       /dev/vdb
+    shiftnode1   10.0.0.10       128.31.22.38   shiftnode1store    100 GiB       /dev/vdb
+    shiftnode2   10.0.0.4        127.31.22.11   shiftnode2store    100 GiB       /dev/vdb
+
