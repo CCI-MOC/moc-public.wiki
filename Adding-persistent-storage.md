@@ -32,7 +32,6 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
 3. Add /etc/cloud.conf to each node (master and worker nodes)
     vi /etc/cloud.conf
 
-    ------ /etc/cloud.conf -------
     [Global]
     auth-url = 'https://engage1.massopencloud.org:5000'
     username = 'Openshift'
