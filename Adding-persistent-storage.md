@@ -9,18 +9,18 @@ Ref:
 1. Add the file 'cinder-pv.yaml'
     vi cinder-pv.yaml
 
-    apiVersion: "v1"
-    kind: "PersistentVolume"
-    metadata:
-      name: "pv0001" 
-    spec:
-      capacity:
-        storage: "[Amount allocated in gigabytes]Gi" 
-      accessModes:
-      - "ReadWriteOnce"
-      cinder: 
-        fsType: "ext3" 
-        volumeID: "[volumnID from Horizon]"
+        apiVersion: "v1"
+        kind: "PersistentVolume"
+        metadata:
+          name: "pv0001" 
+        spec:
+          capacity:
+            storage: "[Amount allocated in gigabytes]Gi" 
+          accessModes:
+          - "ReadWriteOnce"
+          cinder: 
+            fsType: "ext3" 
+            volumeID: "[volumnID from Horizon]"
 
 2. Create the volume from that file: 
     oc create -f cinder-pv.yaml
@@ -32,38 +32,39 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
 3. Add /etc/cloud.conf to each node (master and worker nodes)
     vi /etc/cloud.conf
 
-    [Global]
-    auth-url = 'https://engage1.massopencloud.org:5000'
-    username = 'Openshift'
-    password = '[password]'
-    domain-id = 'default'
-    tenant-id = '[project]'
-    region = 'MOC-Engage1'
+        [Global]
+        auth-url = 'https://engage1.massopencloud.org:5000'
+        username = 'Openshift'
+        password = '[password]'
+        domain-id = 'default'
+        tenant-id = '[project]'
+        region = 'MOC-Engage1'
 
 4. On the master
     vi /etc/origin/master/master-config.yaml
 
     add the following:
 
-    kubernetesMasterConfig:
-    ...
-      apiServerArguments:
-        cloud-provider: "openstack"
-        cloud-config: "etc/cloud.conf"
-    ...
-      controllerArguments:
-        cloud-provider: "openstack"
-        cloud-config: "/etc/cloud.conf"
-    ...
+        kubernetesMasterConfig:
+        ...
+          apiServerArguments:
+            cloud-provider: "openstack"
+            cloud-config: "etc/cloud.conf"
+        ...
+          controllerArguments:
+            cloud-provider: "openstack"
+            cloud-config: "/etc/cloud.conf"
+        ...
 
 5 On each node
     vi /etc/origin/node/node-config.yaml
 
-    nodeName: [needs to be the system name (seems to be the current default)]
-    ...
-    kubeletArguments:
-    ...
-      cloud-provider: "openstack"
-      cloud-config: "/etc/cloud.conf"
-    ...
+        ...
+        nodeName: [needs to be the system name (seems to be the current default)]
+        ...
+        kubeletArguments:
+        ...
+          cloud-provider: "openstack"
+          cloud-config: "/etc/cloud.conf"
+        ...
 
