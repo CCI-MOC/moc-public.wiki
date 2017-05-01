@@ -46,7 +46,6 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
 
     add the following:
 
-    ------
     kubernetesMasterConfig:
     ...
       apiServerArguments:
@@ -57,12 +56,10 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
         cloud-provider: "openstack"
         cloud-config: "/etc/cloud.conf"
     ...
-    ------
 
 5 On each node
     vi /etc/origin/node/node-config.yaml
 
-    ------
     nodeName: [needs to be the system name (seems to be the current default)]
     ...
     kubeletArguments:
@@ -70,4 +67,4 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
       cloud-provider: "openstack"
       cloud-config: "/etc/cloud.conf"
     ...
-    -----
+
