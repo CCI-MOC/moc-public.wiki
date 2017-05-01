@@ -49,12 +49,12 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
     kubernetesMasterConfig:
     ...
       apiServerArguments:
-        **cloud-provider: "openstack"**
-        **cloud-config: "etc/cloud.conf"**
+        cloud-provider: "openstack"
+        cloud-config: "etc/cloud.conf"
     ...
       controllerArguments:
-        **cloud-provider: "openstack"**
-        **cloud-config: "/etc/could.conf"**
+        cloud-provider: "openstack"
+        cloud-config: "/etc/cloud.conf"
     ...
     ------
 
@@ -66,7 +66,7 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
     ...
     kubeletArguments:
     ...
-      **cloud-provider: "openstack"**
-      **cloud-config: "/etc/cloud.conf"**
+      cloud-provider: "openstack"
+      cloud-config: "/etc/cloud.conf"
     ...
     -----
