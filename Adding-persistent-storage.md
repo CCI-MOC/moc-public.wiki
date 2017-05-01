@@ -31,13 +31,14 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
 
 3. Add /etc/cloud.conf to each node (master and worker nodes)
     vi /etc/cloud.conf
-    ------- /etc/cloud.conf ------
+
+    ------ /etc/cloud.conf -------
     [Global]
     auth-url = 'https://engage1.massopencloud.org:5000'
     username = 'Openshift'
-    password = 'KJBwrb1ioub32i1q'
+    password = '[password]'
     domain-id = 'default'
-    tenant-id = 'robbaron@bu.edu'
+    tenant-id = '[project]'
     region = 'MOC-Engage1'
 
 4. On the master
