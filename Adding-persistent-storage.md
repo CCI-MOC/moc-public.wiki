@@ -1,7 +1,7 @@
 UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
 Ref:
-1) More General <>
+1) More General <https://docs.openshift.com/container-platform/3.5/install_config/persistent_storage/index.html>
    For setting open stack user/passord/... <https://docs.openshift.com/container-platform/3.5/install_config/configuring_openstack.html#install-config-configuring-openstack>
 
 2) Using Cinder <https://docs.openshift.com/container-platform/3.5/install_config/persistent_storage/persistent_storage_cinder.html#install-config-persistent-storage-persistent-storage-cinder>
@@ -29,7 +29,8 @@ Ref:
 
 Note: This is not a containerized installation, therefore, we use /etc/cloud.conf.
 
-3. Add /etc/cloud.conf to each node (master and worker nodes)
+
+3. [causes the master to fail - don't do] Add /etc/cloud.conf to each node (master and worker nodes)
     vi /etc/cloud.conf
 
         [Global]
@@ -40,7 +41,7 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
         tenant-id = '[project]'
         region = 'MOC-Engage1'
 
-4. On the master
+4. [causes the master to fail - don't do] On the master
     vi /etc/origin/master/master-config.yaml
 
     add the following:
@@ -56,7 +57,7 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
             cloud-config: "/etc/cloud.conf"
         ...
 
-5 On each node
+5 [causes the master to fail - don't do] On each node
     vi /etc/origin/node/node-config.yaml
 
         ...
@@ -67,4 +68,3 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
           cloud-provider: "openstack"
           cloud-config: "/etc/cloud.conf"
         ...
-
