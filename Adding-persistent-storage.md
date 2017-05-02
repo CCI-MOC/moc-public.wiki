@@ -20,7 +20,7 @@ Ref:
           - "ReadWriteOnce"
           cinder: 
             fsType: "ext3" 
-            volumeID: "[volumnID from Horizon]"
+            volumeID: "[volumeID from Horizon]"
 
 2. Create the volume from that file: 
     oc create -f cinder-pv.yaml
@@ -50,7 +50,7 @@ Note: This is not a containerized installation, therefore, we use /etc/cloud.con
         ...
           apiServerArguments:
             cloud-provider: "openstack"
-            cloud-config: "etc/cloud.conf"
+            cloud-config: "/etc/cloud.conf"
         ...
           controllerArguments:
             cloud-provider: "openstack"
