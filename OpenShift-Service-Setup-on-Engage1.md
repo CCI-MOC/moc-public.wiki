@@ -161,9 +161,9 @@ Instructions can be found at (https://docs.openshift.com/container-platform/3.5/
         10.0.0.11 openshift_hostname=10.0.0.11 openshift_public_hostname=128.31.22.40 containerized=false
     
         [nodes]
-        10.0.0.11 openshift_node_labels="{'region':'Infra','zone':'default'}" openshift_schedulable=false
-        10.0.0.10 openshift_node_labels="{'region':'Infra','zone':'default'}"
-        10.0.0.4 openshift_node_labels="{'region':'Infra','zone':'default'}"
+        10.0.0.11 openshift_node_labels="{'region':'infra','zone':'default'}" openshift_schedulable=false
+        10.0.0.10 openshift_node_labels="{'region':'infra','zone':'default'}"
+        10.0.0.4 openshift_node_labels="{'region':'infra','zone':'default'}"
 
     run:
 
