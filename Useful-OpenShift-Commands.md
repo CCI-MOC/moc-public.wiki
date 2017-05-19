@@ -7,7 +7,7 @@ UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
  2) list the projects: 
         oc projects   
  3) create a project:              
-        oadm new-project <project name> --description="<project description"
+        oadm new-project <project name> --description="<project description>"
  4) gets current project:      
         oc project
  5) sets current project:      
