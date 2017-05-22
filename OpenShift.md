@@ -10,5 +10,6 @@ Engage1 is a smaller simpler test configuration of OpenShift.  It will start wit
 * [[Testing OpenShift]]
 * [[keystone configuration]]
 * [[Adding persistent storage]]
+* [[Using Swift for the Registry]]
 
 [[Useful OpenShift Commands]]
