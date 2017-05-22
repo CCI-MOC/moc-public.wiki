@@ -12,7 +12,7 @@ To add new nodes:
 
   On the new Node: 
   
-      follow steps 0-13 here []
+      follow steps 0-13 here [<>]
 
   Master:
 
