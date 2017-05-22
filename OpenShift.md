@@ -13,8 +13,10 @@ Engage1 is a smaller simpler test configuration of OpenShift.  It will start wit
 * [[Using Swift for the Registry]]
 ----
 * [[Adding a Node]]
-* [[Adding Quotas]]
+* [[Adding Limits]]
 * [[Adding Metrics]]
 * [[Adding Aggregated Container Logs]]
+-----
+* [[Adding Quotas]]
 
 [[Useful OpenShift Commands]]
