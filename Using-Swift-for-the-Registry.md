@@ -69,3 +69,9 @@ UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
         systemctl restart atomic-openshift-master
 
+10) As a simple confirmation, start a test project.  The registry should appear in Horizon:
+
+    Project tab
+       +-> Object Store tab
+             
+Look for a container with the name specified in the registry-config file under storage.swift.container.  That container is the one being used as the OpenShift Registry.
