@@ -18,7 +18,7 @@ Create a file containing:
             - type: "Container"
               max:
                 cpu: "2" 
-                memory: "1Gi" 
+                memory: "5Gi" 
               min:
                 cpu: "100m" 
                 memory: "4Mi" 
@@ -32,7 +32,7 @@ Create a file containing:
                 cpu: "10"
             - type: openshift.io/Image
               max:
-                storage: 1Gi 
+                storage: 5Gi 
             - type: openshift.io/ImageStream
               max:
                 openshift.io/image-tags: 20 
@@ -41,4 +41,6 @@ Create a file containing:
               min: 
                 storage: "500Mi"
               max:
-                storage: "5Gi"   
+                storage: "5Gi"
+
+    
