@@ -11,7 +11,7 @@ Create a file containing:
             - type: "Pod"
               max:
                 cpu: "2" 
-                memory: "1Gi" 
+                memory: "5Gi" 
               min:
                 cpu: "200m" 
                 memory: "6Mi" 
