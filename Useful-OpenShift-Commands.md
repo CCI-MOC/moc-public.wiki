@@ -58,7 +58,7 @@ UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
     2) redeploy the project:
 
-        oc deploy [project name] --latest 
+        oc -n default rollout latest docker-registry
 
     So far the only time we have had to do this is to move the docker-registry from the
     default region to the infra region.  
