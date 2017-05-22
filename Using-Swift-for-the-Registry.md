@@ -44,11 +44,6 @@ UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
         oc delete svc/docker-registry dc/docker-registry
 
-   will return:
- 
-        service "docker-registry" deleted
-        deploymentconfig "docker-registry" deleted
-
 3) Create a default registry
 
         oadm -n default registry --create=true
