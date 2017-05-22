@@ -17,7 +17,7 @@ Engage1 is a smaller simpler test configuration of OpenShift.  It will start wit
 * [[Adding Aggregated Container Logs]]
 * [[Adding Limits]]
 * [[Adding Quotas]]
-* [[Modifying the Default Template (for limits and Quotas)]]
------
+* [[Setting Default Limits/Quotas]]
 
+-----
 [[Useful OpenShift Commands]]
