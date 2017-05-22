@@ -67,6 +67,9 @@ UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 Notes:
 
    1) On project creation:
+
       a) oadm new-project uses the default template
+
       b) oc new-project and "Create New Project" (from the GUI) will allow the specification of one project template
+
       c) Cluster admins can use: oc process ... | oc create -f ...  (This is still a bit of a research project - haven't used this yet).
