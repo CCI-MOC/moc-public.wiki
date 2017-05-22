@@ -1,6 +1,7 @@
 UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
-Reference: 
+Reference:
+
     Overall: <https://access.redhat.com/documentation/en-us/openshift_container_platform/3.5/html/installation_and_configuration/setting-up-the-registry>
 
     Extended Configuration: <https://access.redhat.com/documentation/en-us/openshift_container_platform/3.5/html/installation_and_configuration/setting-up-the-registry#install-config-registry-extended-configuration
