@@ -48,7 +48,7 @@ Reference:
           storage:
             - name: openshift
 
-2) delete the registry configuration
+2) (shouldn't need to do this) delete the registry configuration
 
         oc delete svc/docker-registry dc/docker-registry
 
