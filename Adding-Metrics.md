@@ -3,9 +3,19 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 Reference: <https://docs.openshift.com/container-platform/3.5/install_config/cluster_metrics.html#metrics-namespace>
 
 1) Run the ansible script:
-    ansible-playbook <OPENSHIFT_ANSIBLE_DIR>/common/openshift-cluster/openshift_metrics.yml \
-       -e openshift_metrics_install_metrics=True \
-       -e openshift_metrics_hawkular_hostname=hawkular-metrics.example.com
+    With Persistent storage:
+    
+        ansible-playbook <OPENSHIFT_ANSIBLE_DIR>/common/openshift-cluster/openshift_metrics.yml \
+           -e openshift_metrics_install_metrics=True \
+           -e openshift_metrics_hawkular_hostname=hawkular-metrics.example.com \
+           -e openshift_metrics_cassandra_storage_type=pv
+
+    ---
+    Without persistent storage: 
+
+        ansible-playbook <OPENSHIFT_ANSIBLE_DIR>/common/openshift-cluster/openshift_metrics.yml \
+           -e openshift_metrics_install_metrics=True \
+           -e openshift_metrics_hawkular_hostname=hawkular-metrics.example.com
 
 2) Not sure if this is needed, but will add
    Add the hawkular OpenShift Agent - this gets deployed to the default project
