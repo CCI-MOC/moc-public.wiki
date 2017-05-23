@@ -7,3 +7,8 @@ Joining Project Networks allows project1 and project2 to access any pods and ser
 Isolate project networks:
 
         oadm pod-network isolate-projects <project1> <project2>
+
+make a project global, that is project1 can access all other projects and all other projects can access project1:
+
+        oadm pod-network make-projects-global <project1>
+
