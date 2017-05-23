@@ -8,7 +8,7 @@ Ref:
 
 
 1. Create storageclass (that is set as the default storageclass) for cinder
-  vi cinder-storageclass.yaml; oc create -f cinder-storageclass.yaml
+   vi cinder-storageclass.yaml; oc create -f cinder-storageclass.yaml
 
         kind: StorageClass
         apiVersion: storage.k8s.io/v1beta1
@@ -22,13 +22,13 @@ Ref:
           availability: nova
 
 2. Create the storageclass from that file: 
-    oc create -f cinder-storageclass.yaml
+   oc create -f cinder-storageclass.yaml
 
 Note: This is not a containerized installation, therefore, we use cloud.conf in the /etc directory.
 
 
 3. Add /etc/cloud.conf to each node (master and worker nodes)
-    vi /etc/cloud.conf
+   vi /etc/cloud.conf
 
         [Global]
         auth-url = 'https://engage1.massopencloud.org:5000'
@@ -38,10 +38,9 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
         tenant-id = '[project]'
         region = 'MOC-Engage1'
 
-4.  On the master
-    vi /etc/origin/master/master-config.yaml
-
-    add the following:
+4. On the master
+   vi /etc/origin/master/master-config.yaml
+   add the following:
 
         kubernetesMasterConfig:
           apiServerArguments:
@@ -55,9 +54,9 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
             cloud-config:
              - "/etc/cloud.conf"
 
-5  On each node (including the master)
-    vi /etc/origin/node/node-config.yaml
-    add the following:
+5. On each node (including the master)
+   vi /etc/origin/node/node-config.yaml
+   add the following:
 
         nodeName: [needs to be the system name (name of Openstack VM) (seems to be the current default)]
         kubeletArguments:
@@ -66,7 +65,7 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
           cloud-config:
              - "/etc/cloud.conf"
 
-6. One each node (including the master)
+6. On each node (including the master)
 
         systemctl stop atomic-openshift-node
         ovs-ofctl del-flows br0 -O OpenFlow13
