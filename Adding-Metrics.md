@@ -2,8 +2,9 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
 Reference: <https://docs.openshift.com/container-platform/3.5/install_config/cluster_metrics.html#metrics-namespace>
 
-1) Run the ansible script:
-    With Persistent storage:
+1) Run the ansible script for either with PV or without PV:
+
+    With persistent volume:
     
         ansible-playbook <OPENSHIFT_ANSIBLE_DIR>/common/openshift-cluster/openshift_metrics.yml \
            -e openshift_metrics_install_metrics=True \
@@ -11,7 +12,7 @@ Reference: <https://docs.openshift.com/container-platform/3.5/install_config/clu
            -e openshift_metrics_cassandra_storage_type=pv
 
     ---
-    Without persistent storage: 
+    Without persistent volume: 
 
         ansible-playbook <OPENSHIFT_ANSIBLE_DIR>/common/openshift-cluster/openshift_metrics.yml \
            -e openshift_metrics_install_metrics=True \
