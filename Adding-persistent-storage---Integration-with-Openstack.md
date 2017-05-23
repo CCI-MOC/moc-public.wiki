@@ -58,6 +58,7 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
 5  On each node (including the master)
     vi /etc/origin/node/node-config.yaml
     add the following:
+
         nodeName: [needs to be the system name (name of Openstack VM) (seems to be the current default)]
         kubeletArguments:
           cloud-provider:
@@ -66,6 +67,7 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
              - "/etc/cloud.conf"
 
 6. One each node (including the master)
+
         systemctl stop atomic-openshift-node
         ovs-ofctl del-flows br0 -O OpenFlow13
         systemctl start atomic-openshift-node
