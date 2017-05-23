@@ -1,3 +1,5 @@
+UP: <https://github.com/CCI-MOC/moc-public/wiki/Useful-OpenShift-Commands>
+
 create the limit range
 
     oc create -f <limit range yml file from 1> -n <project>
