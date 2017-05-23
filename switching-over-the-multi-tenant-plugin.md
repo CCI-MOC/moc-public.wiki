@@ -30,5 +30,5 @@ This needs to be configured on the master and the pods.
 
 4) check to see if this took by:
 
-      oc get netnamespace
+        oc get netnamespace
 
