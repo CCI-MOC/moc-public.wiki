@@ -64,3 +64,8 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
              - "openstack"
           cloud-config:
              - "/etc/cloud.conf"
+
+6. One each node (including the master)
+        systemctl stop atomic-openshift-node
+        ovs-ofctl del-flows br0 -O OpenFlow13
+        systemctl start atomic-openshift-node
