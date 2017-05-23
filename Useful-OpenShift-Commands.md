@@ -1,5 +1,6 @@
 UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 * [[limits]]
+* [[projects]]
 
  0) restarts the master service:
  
