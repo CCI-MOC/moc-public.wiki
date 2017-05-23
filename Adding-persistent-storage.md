@@ -10,16 +10,16 @@ Ref:
 1. Create storageclass (that is set as the default storageclass) for cinder
   vi cinder-storageclass.yaml; oc create -f cinder-storageclass.yaml
 
-kind: StorageClass
-apiVersion: storage.k8s.io/v1beta1
-metadata:
-  name: cinder-storageclass
-  annotations:
-    storageclass.beta.kubernetes.io/is-default-class: "true"
-provisioner: kubernetes.io/cinder
-parameters:
-  type: fast
-  availability: nova
+        kind: StorageClass
+        apiVersion: storage.k8s.io/v1beta1
+        metadata:
+          name: cinder-storageclass
+          annotations:
+            storageclass.beta.kubernetes.io/is-default-class: "true"
+        provisioner: kubernetes.io/cinder
+        parameters:
+          type: fast
+          availability: nova
 
 2. Create the storageclass from that file: 
     oc create -f cinder-storageclass.yaml
