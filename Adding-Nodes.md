@@ -16,7 +16,7 @@ To add new nodes:
 
   Master:
 
-  1) This will update all of the sensible playbooks:
+  1) This will update all of the ansible playbooks:
 
         yum update atmoic-openshift-utils
 
@@ -47,6 +47,14 @@ To add new nodes:
         snode006 openshift_node_lables="{'region':'default', 'zone':'default'}"
         snode007 openshift_node_lables="{'region':'default', 'zone':'default'}"
         snode008 openshift_node_lables="{'region':'default', 'zone':'default'}"
+
+  3) for each of the nodes, ensure that the node network plugin matches the master network plugins:
+
+        vi /etc/origin/master/master-config.yaml
+        vi /etc/origin/node/node-config.yaml
+
+     For the MOC, we are running the multitentant plugin, so everything should match
+     networkConfig:networkPluginName: "rehat/openshift-ovs-multitenant"
 
   3) run the following sensible playbook:
   
