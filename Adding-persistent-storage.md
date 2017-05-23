@@ -54,11 +54,10 @@ Note: This is not a containerized installation, therefore, we use cloud.conf in 
              - "openstack"
             cloud-config:
              - "/etc/cloud.conf"
-        ...
 
 5  On each node (including the master)
     vi /etc/origin/node/node-config.yaml
-
+    add the following:
         nodeName: [needs to be the system name (name of Openstack VM) (seems to be the current default)]
         kubeletArguments:
           cloud-provider:
