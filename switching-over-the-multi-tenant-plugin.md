@@ -1,5 +1,7 @@
 UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
+Reference: <https://docs.openshift.com/container-platform/3.5/install_config/configuring_sdn.html>
+
 This needs to be configured on the master and the pods.
 
 0) run the following for comparison with step 4:
@@ -31,4 +33,3 @@ This needs to be configured on the master and the pods.
 4) check to see if this took by:
 
         oc get netnamespace
-
