@@ -1,4 +1,5 @@
 UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
+* [[pruning (system cleanup)]]
 * [[limits]]
 * [[projects]]
 
