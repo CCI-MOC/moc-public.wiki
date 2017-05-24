@@ -22,6 +22,7 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 * Sirine Benbrahim, sirineb@bu.edu (intern)
 * Leo Tomatsu, ltomatsu@bu.edu (intern)
 * Dan Finn, djfinn14@bu.edu (intern)
+* Ian Ballou, iballou@bu.edu (intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
