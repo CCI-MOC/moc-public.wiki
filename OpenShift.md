@@ -23,3 +23,5 @@ Engage1 is a smaller simpler test configuration of OpenShift.  It will start wit
 
 -----
 [[Useful OpenShift Commands]]
+
+[[OpenShift Debugging]]
