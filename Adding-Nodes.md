@@ -18,7 +18,7 @@ To add new nodes:
 
   1) This will update all of the ansible playbooks:
 
-        yum update atmoic-openshift-utils
+        yum update atomic-openshift-utils
 
   2) Edit /etc/ansible/hosts 
      A) add 'new_nodes' to the [OSEv3:children] 
