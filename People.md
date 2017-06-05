@@ -38,6 +38,8 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 * Sirushti Murugesan murugesan.si@husky.neu.edu (intern)
 * Kan Xu xu.kan@husky.neu.edu (intern)
 * Tariq Anwar anwar.t@husky.neu.edu (intern)
+* Ashwin Varghese varghese.a@husky.neu.edu (intern) 
+
 
 ## MIT CSAIL
 * Jon Proulx jon@csail.mit.edu 617-669-1087 (cell)
