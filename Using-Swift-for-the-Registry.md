@@ -69,13 +69,22 @@ Reference:
 
         oc -n default env dc/docker-registry REGISTRY_CONFIGURATION_PATH=/etc/docker/registry/config.yml
 
+9) add replicas
+
+        oc -n default edit dc/docker-registry
+
+   make:
+
+        spec: replicas: 2
+
 8) Redeploy the registry
 
-        oc -n default deploy docker-registry --latest
+        oc -n default rollout latest docker-registry
 
 9) As the registry is cached - restart the OpenShift service
 
-        systemctl restart atomic-openshift-master
+        systemctl restart atomic-openshift-master-api
+        systemctl restart atomic-openshift-master-controllers
 
 10) As a simple confirmation, start a test project.  The registry should appear in Horizon:
 
