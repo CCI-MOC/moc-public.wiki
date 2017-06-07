@@ -50,7 +50,7 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
      view: /etc/selinux/config
 
         SELINUX = enforcing
-        SELINUXTYPE=targeted   
+        SELINUXTYPE=targeted
 
 3) on every VM, run the following perl script:
 
@@ -150,8 +150,9 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
             print $fh $erics_key."\n";
             close($fh);
             }
-        
-9) setup storage for containers
+
+
+    Note: setup storage for containers
     options:
         Option A) Use an additional block device
         Option B) Use an existing, specified volume group
@@ -173,29 +174,11 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
         run:
      
             docker-storage-setup
-
-10) Check if docker is running:
-    systemctl is-active docker
-
-    returns: unknown
-
-11) start docker
-    systemctl enable docker
-    systemctl start docker
-
-12) Confirm that docker is active on all servers:
-    systemctl is-active docker
-
-    should return: active
-
+  
 13) Ensure host Access
 
-    on the master, generate keys for both cloud-user and root with ssh-keygen
+    use ssh key forwarding, and from the host ensure access to each node just using the short name (m-1, m-2, e-1, e-2, e-3, n-1, n-2, n-3).
 
-    Add keys to /root/.ssh/authorized_keys and to /home/cloud-user/.ssh/authorized_keys
-
-    ssh with cloud-user and root from the master to each of the nodes and to the master to add entries
-    known hosts.  This way the checking of the known hosts file doesn't need to be overridden.
 
 14) Follow the Advanced Install for OpenShift
 
@@ -205,27 +188,62 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
     File contents:
 
-        # Create an OSEv3 group that contains the masters and nodes groups
         [OSEv3:children]
         masters
+        etcd
         nodes
-
+        
         # Set variables common for all OSEv3 hosts
         [OSEv3:vars]
-        ansible_ssh_user=cloud-user
-        ansible_become=true
+        ansible_ssh_user=root
+        
+        #use keystone as the identity provider
+        openshift_master_identity_providers=[{'name': 'keystone_auth', 'login': 'true', 'challenge': 'true', 'url': '[OpenStack Keystone URL]', 'domainName': 'default', 'kind': 'KeystonePasswordIdentityProvider'}]
+
+        # use OpenStack as the cloud provider
+        # Openstack
+        openshift_cloudprovider_kind=openstack
+        openshift_cloudprovider_openstack_auth_url=[OpenStack Keystone URL]
+        openshift_cloudprovider_openstack_username=[OpenStack Username]
+        openshift_cloudprovider_openstack_password=[OpenStack Password]
+        openshift_cloudprovider_openstack_domain_name=[OpenStack Domain Name]
+        openshift_cloudprovider_openstack_tenant_name=[OpenStack Project Name]
+        openshift_cloudprovider_openstack_region=[OpenStack Region Name]
+
+        openshift_master_default_subdomain=osh.massopen.cloud
+
+        openshift_master_cluster_method=native
+
         debug_level=6
         deployment_type=openshift-enterprise
         # containerized=false
-        os_sdn_network_plubin_name=redhat/openshift-ovs-multitenant
-         
+
+        # start with this on, disable after the cluster is up - we are using an outside DNS server and resolv.conf is managed by openstack - should this be false?
+        # openshift_use_dnsmasq=false
+
+        # here are the network settings
+        os_sdn_network_plugin_name=redhat/openshift-ovs-multitenant
+        osm_cluster_network_cidr=10.128.0.0/14
+        osm_host_subnet_length=8
+        # defines the Service Network CIDR
+        openshift_portal_net=172.30.0.0/16
+
         [masters]
-        10.0.0.11 openshift_hostname=10.0.0.11 openshift_public_hostname=128.31.22.40 containerized=false
-    
+        m-1 openshift_hostname=m-1 openshift_public_hostname=128.31.22.40 openshift_public_ip=128.31.22.40 containerized=false
+        m-2 openshift_hostname=m-2 openshift_public_hostname=128.31.22.68 openshift_public_ip=128.31.22.68 containerized=false
+
+        [etcd]
+        e-1 openshift_hostname=e-1 openshift_public_hostname=128.31.22.81 openshift_public_ip=128.31.22.81
+        e-2 openshift_hostname=e-2 openshift_public_hostname=128.31.22.89 openshift_public_ip=128.31.22.89
+        e-3 openshift_hostname=e-3 openshift_public_hostname=128.31.22.73 openshift_public_ip=128.31.22.73
+
         [nodes]
-        10.0.0.11 openshift_node_labels="{'region':'infra','zone':'default'}" openshift_schedulable=false
-        10.0.0.10 openshift_node_labels="{'region':'infra','zone':'default'}"
-        10.0.0.4 openshift_node_labels="{'region':'infra','zone':'default'}"
+        m-1 openshift_hostname=m-1 openshift_public_hostname=128.31.22.40 openshift_public_ip=128.31.22.40 openshift_node_labels="{'region':'infra','zone':'default'}" openshift_schedulable=false
+        m-2 openshift_hostname=m-2 openshift_public_hostname=128.31.22.68 openshift_public_ip=128.31.22.68 openshift_node_labels="{'region':'infra','zone':'default'}" openshift_schedulable=false
+        n-1 openshift_hostname=n-1 openshift_public_hostname=128.31.22.76 openshift_public_ip=128.31.22.76 openshift_node_labels="{'region':'infra','zone':'default'}"
+        n-2 openshift_hostname=n-2 openshift_public_hostname=128.31.22.75 openshift_public_ip=128.31.22.75 openshift_node_labels="{'region':'infra','zone':'default'}"
+        n-3 openshift_hostname=n-3 openshift_public_hostname=128.31.22.82 openshift_public_ip=128.31.22.82 openshift_node_labels="{'region':'default','zone':'default'}"
+
 
     run:
 
