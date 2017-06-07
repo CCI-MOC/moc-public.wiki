@@ -249,11 +249,18 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
         ansible-playbook /usr/share/ansible/openshift-ansible/playbooks/byo/config.yml    
 
+    At this point we have achieved the following:
+
+         High Availability
+         Multi-tenant networking
+         Native Cloud Support (about 1/2 to persistent volumes).
+
     Notes: 
 
         1) there are several values that need to be changed when the virtual machines are restarted
 
-        2) Will need clean virtual machines after every run as the ansible scripts don't clean up after themselves
+        2) Will need clean virtual machines after every run as the ansible scripts don't clean up after
+           themselves.  It is faster to reinitialize the VMs.
 
         3) Generally need to have 2 or three Infra nodes - all other nodes can be region 'Default'
 
