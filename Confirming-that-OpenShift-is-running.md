@@ -4,7 +4,14 @@
 
 2) Are the hostsubnets up:
 
-        oc get hostsubnets
+        >oc get hostsubnets
+
+        NAME      HOST      HOST IP     SUBNET
+        m-1       m-1       10.1.0.15   10.128.1.0/24
+        m-2       m-2       10.1.0.17   10.128.0.0/24
+        n-1       n-1       10.1.0.10   10.128.4.0/24
+        n-2       n-2       10.1.0.19   10.128.2.0/24
+        n-3       n-3       10.1.0.6    10.128.3.0/24
 
 3) In project default:
 
@@ -38,4 +45,3 @@
     To redeploy the registry:
 
         oc -n default rollout latest docker-registry
-
