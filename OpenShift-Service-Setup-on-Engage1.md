@@ -1,20 +1,21 @@
 UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
-0)  The initial goal is to install a minimal installation of OpenShift
+0)  Goal, install OpenShift on Engage1 with the following features:
 
-    -->  The Advanced Install method was used upon the recommendation of Redhat and it is needed for the install on Kaizen
+     High Availability
+     Multi-tenant networking
+     multiple docker registries using swift
+     dynamically allocated persistent volumes using cinder
+     Pruning of image/deployments/builds
+     Monitoring
+     cluster resource contraints
+     default project contraints
+     define roles in open shift and map them to keystone
+     cluster topology 
 
-    -->  Metrics was not included as it can be installed later
+     Instructions can be found at (https://docs.openshift.com/container-platform/3.5/install_config/install/quick_install.html)
 
-    -->  Logging was not included as it can be installed later
-
-Instructions can be found at (https://docs.openshift.com/container-platform/3.5/install_config/install/quick_install.html)
-
-1) Core Usage -> the default is to use multiple cores on each system.
-
-   --> this can be changed for debugging purposes via the environment variable GOMAXPROC = 1 to use just 1 core
-
-2) A shared network must exist between master and node hosts
+1) A shared network must exist between master and node hosts
 
    --> this may limit a general instance to one project, and instances for private data to individual projects.
 
@@ -22,18 +23,26 @@ Instructions can be found at (https://docs.openshift.com/container-platform/3.5/
 
    --> The OpenShift service subnetwork is set to 172.30.0.0/16
 
-3) Virtual machines and volumes were create:
+2) 2 sets of VMs were created as other people also need this:
 
-    image used: "RHEL auto subscribing"
-    network used: attached to the subnet 10.0.0.0/20 (network: ShiftNetwork)
+        Name        internal ip external ip  VCPU RAM(GB)  node domain
+        master-1    10.0.0.6    128.31.22.70    8      16        infra
+        master-2    10.0.0.5    128.31.22.69    8      16        infra
+        etcd-1      10.0.0.14   128.31.22.63    2       4
+        etcd-2      10.0.0.12   128.31.22.74    2       4
+        etcd-3      10.0.0.15   128.31.22.15    2       4
+        node-1      10.0.0.16   128.31.22.38    2       4        infra
+        node-2      10.0.0.9    128.31.22.11    2       4        infra
+        node-3      10.0.0.13   128.31.22.37    2       4      default
 
-    Machine      Interanal IP    Floating IP    Attached Volume    Volume Size   mount
-    shiftmaster  10.0.0.11       128.31.22.40   shiftmasterstore   400 GiB       /dev/vdb
-    shiftnode1   10.0.0.10       128.31.22.38   shiftnode1store    100 GiB       /dev/vdb
-    shiftnode2   10.0.0.4        127.31.22.11   shiftnode2store    100 GiB       /dev/vdb
-
-    Note: Wait until yum finishes updating before moving on.
-
+        m-1         10.1.0.15   128.31.22.40    8      16        infra
+        m-2         10.1.0.17   128.31.22.68    8      16        infra
+        e-1         10.1.0.11   128.31.22.81    2       4
+        e-2         10.1.0.18   128.31.22.89    2       4
+        e-3         10.1.0.20   128.31.22.73    2       4
+        n-1         10.1.0.10   128.31.22.76    2       4        infra
+        n-2         10.1.0.19   128.31.22.75    2       4        infra
+        n-3         10.1.0.6    128.31.22.82    2       4      default
 4) On each system ensure SELinix is enabled (this is the current default)
    
    view: /etc/selinux/config
