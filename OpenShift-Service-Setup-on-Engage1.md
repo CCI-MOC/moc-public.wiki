@@ -4,6 +4,7 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
      High Availability
      Multi-tenant networking
+     Using Keystone Authentication
      multiple docker registries using swift
      dynamically allocated persistent volumes using cinder
      Pruning of image/deployments/builds
@@ -253,6 +254,7 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
          High Availability
          Multi-tenant networking
+         Keystone Authentication
          Native Cloud Support (about 1/2 to persistent volumes).
 
     Notes: 
