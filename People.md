@@ -37,6 +37,7 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 * Rajul Kumar kumar.raju@husky.neu.edu (intern)
 * Sirushti Murugesan murugesan.si@husky.neu.edu (intern)
 * Kan Xu xu.kan@husky.neu.edu (intern)
+* Aditya Awalkar awalkaradi95@ccis.neu.edu (intern)
 * Tariq Anwar anwar.t@husky.neu.edu (intern)
 * Ashwin Varghese varghese.a@husky.neu.edu (intern) 
 
