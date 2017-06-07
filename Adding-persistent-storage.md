@@ -38,7 +38,7 @@ Ref:
         oc delete storageclass cinder-storageclass
         ...
  
-6. On each node (including the master)
+6. On each node (including the master) - probably not needed.
 
         systemctl stop atomic-openshift-node
         ovs-ofctl del-flows br0 -O OpenFlow13
