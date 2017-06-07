@@ -19,15 +19,25 @@ Ref:
             storageclass.beta.kubernetes.io/is-default-class: "true"
         provisioner: kubernetes.io/cinder
         parameters:
-          type: fast
+          type: Ceph
           availability: nova
+
+
+    note: parameters:type: needs to match the type that is displayed in the volumes in horizon.
 
 2. Create the storageclass from that file: 
 
         oc create -f cinder-storageclass.yaml
 
-  Note: This is not a containerized installation, therefore, we use cloud.conf in the /etc directory.
+  Note: cannot edit via:
 
+        oc edit storageclass cinder-storageclass
+
+      have to delete and then reload for changes to take place:
+
+        oc delete storageclass cinder-storageclass
+        ...
+ 
 6. On each node (including the master)
 
         systemctl stop atomic-openshift-node
