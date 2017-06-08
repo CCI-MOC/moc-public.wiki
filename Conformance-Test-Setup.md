@@ -47,4 +47,4 @@ To install the Conformance tests:
     5) run the tests
 
         cd ./svt/conformance
-        
+        ./svt_conformance
