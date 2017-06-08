@@ -1,4 +1,4 @@
-UP <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
+UP <https://github.com/CCI-MOC/moc-public/wiki/Testing-OpenShift>
 
 ref: <https://github.com/openshift/svt/tree/master/conformance>
 
