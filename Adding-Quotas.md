@@ -91,7 +91,7 @@ See: <https://github.com/openshift/origin/tree/master/examples/project-quota>
         - name: PROJECT_ADMIN_USER
         - name: PROJECT_REQUESTING_USER
 
-2) Here is a new project-template with limits:
+3) Here is a new project-template with limits:
 
         {
             "kind": "Template",
@@ -321,3 +321,20 @@ See: <https://github.com/openshift/origin/tree/master/examples/project-quota>
                 }
             ]
         }
+
+4) to load the new project template:
+
+        oc create -f project_template.yaml -n default
+
+5) Change the master-config to refer to the new project-template:
+
+        ...
+        projectConfig:
+          projectRequestTemplate: "default/project-request"
+          ...
+
+6) Restart the master
+
+        systemctl restart atomic-openshift-master-api
+        systemctl restart atomic-openshift-master-controllers
+
