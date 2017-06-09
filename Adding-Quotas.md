@@ -333,7 +333,7 @@ See: <https://github.com/openshift/origin/tree/master/examples/project-quota>
           projectRequestTemplate: "default/project-request"
           ...
 
-6) Restart the master
+6) Restart the masters (in this case both masters)
 
         systemctl restart atomic-openshift-master-api
         systemctl restart atomic-openshift-master-controllers
