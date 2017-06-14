@@ -13,7 +13,7 @@ Engage1 is a smaller simpler test configuration of OpenShift.  It will start wit
 * [[pruning setup]]
 * [[Conformance Test Setup]]
 * [[Adding Quotas]]
-
+* [[Limiting the number of Projects]]
 ----
 
 * [[Adding a Node]]
