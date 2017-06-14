@@ -13,6 +13,8 @@ Reference: <https://docs.openshift.com/container-platform/3.5/admin_guide/limits
 
 
 //// commitment override ////
+On each master do the following:
+
 1) edited the master-config.yaml
 
         kubernetesMasterConfig:
@@ -30,3 +32,15 @@ Reference: <https://docs.openshift.com/container-platform/3.5/admin_guide/limits
 
         systemctl restart atomic-openshift-master-api
         systemctl restart atomic-openshift-master-controllers
+
+On each node, do the following:
+
+1) edit the node-config.yaml
+
+        kubeletArguments:
+          cpu-cfs-quota:
+            - "false"
+
+2) restart the node
+
+        systemctl restart atomic-openshift-node
