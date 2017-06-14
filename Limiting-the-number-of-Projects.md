@@ -1,5 +1,7 @@
 Limiting the number of projects a user can have.
 
+On each master do the following:
+
 1) Ensure the new-project-template has the following line:
     objects: kind: Project, metadata: annotations: {..."openshift.io/requester": "${PROJECT_REQUESTING_USER}"...}
 
