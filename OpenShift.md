@@ -21,6 +21,7 @@ OpenShift on Engage1 is now an HA configuration with multiple masters, 3 etcd no
 * [[Adding Aggregated Container Logs]]
 * [[Adding Limits]]
 * [[Setting Default Limits/Quotas]]
+* [[router restart]]
 
 -----
 [[Useful OpenShift Commands]]
