@@ -1,4 +1,6 @@
-The router didn't come up cleanly.
+UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
+
+If the router didn't come up cleanly.
 
 1) delete the router information in the following order
 
@@ -63,4 +65,3 @@ The router didn't come up cleanly.
             deploymentconfig "router" created
             service "router" created
         --> Success
-
