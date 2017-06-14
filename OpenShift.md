@@ -14,6 +14,7 @@ OpenShift on Engage1 is now an HA configuration with multiple masters, 3 etcd no
 * [[Conformance Test Setup]]
 * [[Adding Quotas]]
 * [[Limiting the number of Projects]]
+* [[router restart]]
 ----
 
 * [[Adding a Node]]
@@ -21,7 +22,7 @@ OpenShift on Engage1 is now an HA configuration with multiple masters, 3 etcd no
 * [[Adding Aggregated Container Logs]]
 * [[Adding Limits]]
 * [[Setting Default Limits/Quotas]]
-* [[router restart]]
+* [[router wild card certificates]]
 
 -----
 [[Useful OpenShift Commands]]
