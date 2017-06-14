@@ -1,3 +1,4 @@
+UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
 1) In DNS setup wild card subdomains to point to the infra nodes using the external IP addresses.
 
