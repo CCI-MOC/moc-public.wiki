@@ -7,7 +7,7 @@ UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
         CA=/etc/origin/master
         oadm ca create-server-cert --signer-cert=$CA/ca.crt \
               --signer-key=$CA/ca.key --signer-serial=$CA/ca.serial.txt \
-              --hostnames='*.cloudapps.example.com' \
+              --hostnames='*.osh.massopen.cloud' \
               --cert=cloudapps.crt --key=cloudapps.key
 
 3) bundle the certs in a way that the router expects them:
