@@ -1,13 +1,15 @@
 UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
 1) In DNS setup wild card subdomains to point to the infra nodes using the external IP addresses.
+   use *.apps.osh.massopen.cloud as the wild card subdomain and map one entry to each infra node (where 
+   the routers are running.
 
 2) Run the following to generate the self-signed certificates:
 
         CA=/etc/origin/master
         oadm ca create-server-cert --signer-cert=$CA/ca.crt \
               --signer-key=$CA/ca.key --signer-serial=$CA/ca.serial.txt \
-              --hostnames='*.osh.massopen.cloud' \
+              --hostnames='*.apps.osh.massopen.cloud' \
               --cert=cloudapps.crt --key=cloudapps.key
 
 3) bundle the certs in a way that the router expects them:
