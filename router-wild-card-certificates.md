@@ -1,5 +1,10 @@
 UP: <https://github.com/CCI-MOC/moc-public/wiki/OpenShift>
 
+0) modify the /etc/origin/master/master-config.yaml to configure the router subdomain:
+
+        routingConfig:
+          subdomain:  "apps.osh.massopen.cloud"
+
 1) In DNS setup wild card subdomains to point to the infra nodes using the external IP addresses.
    use *.apps.osh.massopen.cloud as the wild card subdomain and map one entry to each infra node (where 
    the routers are running.
