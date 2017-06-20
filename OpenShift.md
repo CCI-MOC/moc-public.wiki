@@ -18,12 +18,11 @@ OpenShift on Engage1 is now an HA configuration with multiple masters, 3 etcd no
 * [[router wild card certificates]]
 * [[Adding a Node]]
 * [[configuring users (also anyuid)]]
+* [[Adding Limits]]
 ----
 
 * [[Adding Metrics]]
 * [[Adding Aggregated Container Logs]]
-* [[Adding Limits]]
-* [[Setting Default Limits/Quotas]]
 * [[monitoring]]
 
 -----
