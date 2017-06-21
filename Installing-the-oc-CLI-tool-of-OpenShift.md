@@ -3,14 +3,15 @@ oc command line tool is used to access the Openshift cluster through the command
 ### Downloading
 
 ### Linux
-For Linux 64 bits, download the following link : [Linux 64-bit](For Linux 64 bits, download the following link : https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-linux-64bit.tar.gz)
+For Linux 64 bits, download the following link : [Linux 64-bit](For Linux 64 bits, download the following link : https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-linux-64bit.tar.gz)[Linux 64-bit OpenShift oc download](https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-linux-64bit.tar.gz)
 `wget https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-linux-64bit.tar.gz`
 
 ### MAC
-[MAC Openshift Download](https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-mac.zip)
+[MAC OpenShift oc download](https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-mac.zip)
+
 
 ### Windows
-[Windows OpenShift Download](https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-windows.zip)
+[Windows OpenShift oc Download](https://github.com/openshift/origin/releases/download/v1.5.1/openshift-origin-client-tools-v1.5.1-7b451fc-windows.zip)
 
 Now, extract the downloaded file.
 In linux use tar
@@ -37,7 +38,7 @@ Enter the complete url with the port number and hit enter.
 `ubuntu@vm:~/oc-tool$ oc login`
 `Server [https://localhost:8443]: https://128.XX.XX.XX:8443`
 Now enter your username and password.
-After successful, login you will be able to see your projects in your account. To switch between projects use 
+After successful, login you will be able to see your projects in your account. To switch between projects use
 `oc project <project-name>`  
 
  
