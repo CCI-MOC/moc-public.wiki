@@ -2,7 +2,7 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 
 ## Boston University
 * [Orran Krieger:](http://okrieg.github.io) okrieg@bu.edu, 617-901-5483 (cell)
-* Piyanai Saowarattitada piyanai@bu.edu, 603-3053767 (cell)
+* Piyanai Saowarattitada piyanai@bu.edu, 603-305-3767 (cell)
 * Jason Hennessey henn@bu.edu
 * George Silvis gsilvis@bu.edu
 * Sahil Tikale tikale@bu.edu
@@ -23,6 +23,7 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 * Leo Tomatsu, ltomatsu@bu.edu (intern)
 * Dan Finn, djfinn14@bu.edu (intern)
 * Ian Ballou, iballou@bu.edu (intern)
+* Gerardo Ravago, gcravago@bu.edu
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
@@ -39,7 +40,7 @@ Please visit [MOC official website](http://info.massopencloud.org/team/) for the
 * Kan Xu xu.kan@husky.neu.edu (intern)
 * Aditya Awalkar awalkaradi95@ccis.neu.edu (intern)
 * Tariq Anwar anwar.t@husky.neu.edu (intern)
-* Ashwin Varghese varghese.a@husky.neu.edu (intern) 
+* Ashwin Varghese varghese.a@husky.neu.edu (intern)
 
 
 ## MIT CSAIL
