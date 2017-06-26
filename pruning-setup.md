@@ -16,12 +16,12 @@ cron on m-1
 
         0 0-23/2 * * *  oadm prune builds --orphans --keep-complete=5 --keep-failed=1 --keep-younger-than=60m --confirm
         0 1-23/2 * * *  oadm prune deployments --orphans --keep-complete=5 --keep-failed=1 --keep-younger-than=60m --confirm
-        0 0-23/2 30 * *  oc login --token=xxxxx && oadm prune images --keep-tag-revisions=3 --keep-younger-than=60m --confirm
-        0 1-23/2 30 * *  oc login --token=xxxxx && oadm prune images --prune-over-size-limit --confirm
+        0 0-23/2 30 * *  oc login --token=xxxxx ; oadm prune images --keep-tag-revisions=3 --keep-younger-than=60m --confirm
+        0 1-23/2 30 * *  oc login --token=xxxxx ; oadm prune images --prune-over-size-limit --confirm
 
 cron on m-2
 
         0 1-23/2 * * *  oadm prune builds --orphans --keep-complete=5 --keep-failed=1 --keep-younger-than=60m --confirm
         0 0-23/2 * * *  oadm prune deployments --orphans --keep-complete=5 --keep-failed=1 --keep-younger-than=60m --confirm
         0 1-23/2 30 * *  oc login --token=xxxxx && oadm prune images --keep-tag-revisions=3 --keep-younger-than=60m
-        0 0-23/2 30 * *  oc login --token=xxxxx && oadm prune images --keep-tag-revisions=3 --keep-younger-than=60m --confirm
+        0 0-23/2 30 * *  oc login --token=xxxxx && oadm prune images --prune-over-size-limit --confirm
