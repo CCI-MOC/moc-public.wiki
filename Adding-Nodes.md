@@ -31,10 +31,10 @@ To add new nodes:
         masters
         nodes
         new_nodes
-
+        
         [masters]
         smaster001
-
+        
         [nodes]
         smaster001 openshift_node_lables="{'region':'infra', 'zone':'default'}" open shift_schedulable=false
         snode001 openshift_node_lables="{'region':'infra', 'zone':'default'}"
