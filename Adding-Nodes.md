@@ -27,26 +27,26 @@ To add new nodes:
 
      File should look like:
 
-        [OSEv3:children]
-        masters
-        nodes
-        new_nodes
+            [OSEv3:children]
+            masters
+            nodes
+            new_nodes
+            
+            [masters]
+            master-001
+            
+            [nodes]
+            master-001 openshift_node_lables="{'region':'infra', 'zone':'default'}" open shift_schedulable=false
+            node-001 openshift_node_lables="{'region':'infra', 'zone':'default'}"
+            node-002 openshift_node_lables="{'region':'infra', 'zone':'default'}"
+            node-003 openshift_node_lables="{'region':'infra', 'zone':'default'}"
+            node-004 openshift_node_lables="{'region':'default', 'zone':'default'}"
         
-        [masters]
-        smaster001
-        
-        [nodes]
-        smaster001 openshift_node_lables="{'region':'infra', 'zone':'default'}" open shift_schedulable=false
-        snode001 openshift_node_lables="{'region':'infra', 'zone':'default'}"
-        snode002 openshift_node_lables="{'region':'infra', 'zone':'default'}"
-        snode003 openshift_node_lables="{'region':'infra', 'zone':'default'}"
-        snode004 openshift_node_lables="{'region':'default', 'zone':'default'}"
-        
-        [new_nodes]
-        snode005 openshift_node_lables="{'region':'default', 'zone':'default'}"
-        snode006 openshift_node_lables="{'region':'default', 'zone':'default'}"
-        snode007 openshift_node_lables="{'region':'default', 'zone':'default'}"
-        snode008 openshift_node_lables="{'region':'default', 'zone':'default'}"
+            [new_nodes]
+            node-005 openshift_node_lables="{'region':'default', 'zone':'default'}"
+            node-006 openshift_node_lables="{'region':'default', 'zone':'default'}"
+            node-007 openshift_node_lables="{'region':'default', 'zone':'default'}"
+            node-008 openshift_node_lables="{'region':'default', 'zone':'default'}"
 
   3) for each of the nodes, ensure that the node network plugin matches the master network plugins:
 
