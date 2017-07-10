@@ -8,7 +8,7 @@ This page lists a few hints as to how to do things using open shift.
 
    rollout the pod:
 
-        oc rollout latest <pod name>
+        oc rollout latest <dc>
 
    or press the deploy option (in the OpenShift GUI).
 
@@ -20,6 +20,6 @@ This page lists a few hints as to how to do things using open shift.
 
    rollout the pod:
 
-        oc rollout latest <pod name>
+        oc rollout latest <dc>
 
    or press the deploy option (in the OpenShift GUI).
