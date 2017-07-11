@@ -24,7 +24,7 @@ P.S: to find the latest version, go to [oc releases](https://github.com/openshif
 
 Now, you might want to change the name of the file to something small. Use the mv command for the same.
 
-`mv openshift-origin-client-tools-v1.5.1-7b451fc-linux-64bit.tar.gz oc-tool`
+`mv openshift-origin-client-tools-v1.5.1-7b451fc-linux-64bit oc-tool`
 
 If you do ls, you should find the folder oc-tool. Go into the folder using cd
 
