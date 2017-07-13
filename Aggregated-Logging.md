@@ -38,4 +38,15 @@ reference: <https://docs.openshift.com/container-platform/3.5/install_config/agg
         oc patch dc/logging-es-4o9ou402 -p '{"spec":{"template":{"spec":{"containers":[{\ 
              "name":"elasticsearch","securityContext":{"privileged": true}}]}}}}'
 
-        
+ 6) due to a bug in the ansible scripts, logging was failing with this entry in the log files:
+
+        Exception in thread "main" java.lang.RuntimeException: Unable to load index mapping for io.fabric8.elasticsearch.kibana.mapping.empty.  The key was not in the settings or it specified a file that does not exists.
+
+    as per the following commit to fix this issue:
+
+        https://github.com/openshift/openshift-ansible/pull/4657/files       
+
+    Updated the scripts, and added the following line to /usr/share/ansible/openshift-ansible/roles/openshift_logging/templates/elasticsearch.yml.j2 (line 43):
+
+        io.fabric8.elasticsearch.kibana.mapping.empty: /usr/share/elasticsearch/index_patterns/com.redhat.viaq-openshift.index-pattern.json
+
