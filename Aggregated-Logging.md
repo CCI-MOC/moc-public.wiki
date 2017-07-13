@@ -40,7 +40,7 @@ reference: <https://docs.openshift.com/container-platform/3.5/install_config/agg
 
 5) run the ansible script:  
 
-        ansible-playbook /usr/share/ansible/openshift-ansible/playbooks/byo/openshift-cluster/openshift-logging.yml \
+        ansible-playbook /usr/share/ansible/openshift-ansible/playbooks/byo/openshift-cluster/openshift-logging.yml
 
 6) due to a bug in the ansible scripts, logging was failing with this entry in the log files:
 
