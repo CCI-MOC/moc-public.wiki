@@ -26,7 +26,7 @@ This page lists a few hints as to how to do things using open shift.
 
 3) Using Host Volumes
 
-    Host directory denotes the host address on which the pod is running, in our case- the ##Node. 
+    Host directory denotes the host address on which the pod is running, in our case- the ### Node. 
 For pods to share data, mount the directory using host directories. 
 Also, they should be on the same node to access the volume. You also need elevated privileges for accessing host directories.
 
