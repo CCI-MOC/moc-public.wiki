@@ -30,11 +30,11 @@ If you just need to review a specific step, you can find the page you need in th
 *  [[Python Service Clients]]
 
 #### Getting Help 
-* [Help & FAQs](https://info.massopencloud.org/blog/wiki/kaizenfaqs/)
+* [Help & FAQs](https://massopen.cloud/blog/wiki/kaizenfaqs/)
 
 #### Advanced Resources
 (These resources are external to this tutorial)
-* [MOC Sahara End User Guide](https://info.massopencloud.org/sahara-user-guide/)
+* [MOC Sahara End User Guide](https://massopen.cloud/sahara-user-guide/)
 * [OpenStack End User Guide](https://docs.openstack.org/user-guide/)
 * [Openstack API Guide](https://developer.openstack.org/api-guide/quick-start/)
 ***
