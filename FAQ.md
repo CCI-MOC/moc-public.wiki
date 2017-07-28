@@ -1,4 +1,4 @@
-## This page is deprecated. Please visit [this page](https://info.massopencloud.org/blog/wiki/kaizenfaqs/) instead.
+## This page is deprecated. Please visit [this page](https://massopen.cloud/blog/wiki/kaizenfaqs/) instead.
 
 Here are some solutions to common issues our users have:   
    

@@ -5,7 +5,7 @@ This is the public wiki page for the [Massachusetts Open Cloud](http://www.bu.ed
 * [[People]]
 
 ### Current Projects
-Please visit [MOC official website](info.massopencloud.org) for complete details of current projects.
+Please visit [MOC official website](https://massopen.cloud) for complete details of current projects.
 
 ### Reference
 * OpenStack
