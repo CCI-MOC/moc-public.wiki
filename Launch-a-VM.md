@@ -17,7 +17,7 @@ Give your instance a name.
 [[tutorial_screenshots/mitaka/launch_details.png]]
 
 ##### Source:
-Double check that in the dropdown "Select Boot Source" image is selected.
+Double check that in the dropdown "Select Boot Source," "Image" is selected. Also, make sure that under "Create New Volume," that "No" is selected.
 
 [[tutorial_screenshots/mitaka/launch_source.png]]
 
