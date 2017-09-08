@@ -2,6 +2,8 @@ The OpenStack Object Store project, known as Swift, offers cloud storage softwar
 
 There are **two apis** (pfioh and pman) which interact with our Swift storage to get or put data.
 
+For accessing the Swift storage, authorization credentials needs to provided as a secret, mounted into the pod. More information can be found [Configuring Swift Credentials](https://github.com/awalkaradi95moc/pfioh/blob/master/openshift/README.rst) 
+
 ## pfioh
 
 1) The data pushed to pfioh is stored in Swift. In Swift, an object container is created with the name as specified in the key. 
