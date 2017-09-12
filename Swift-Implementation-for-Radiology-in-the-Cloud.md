@@ -30,6 +30,6 @@ For accessing the Swift storage, authorization credentials needs to provided as 
 
 7) However, the publish container has to know when the output has been generated. It polls the main OpenShift api to find out whether the job has been finished and then transfers the output into Swift.  
 
-8) Once the publish container has finished its put operation the job will finish.
+8) Once the publish container has finished its '**put**' operation, the job will finish.
 
 
