@@ -16,6 +16,8 @@ Please visit [MOC official website](https://massopen.cloud) for complete details
 * [[Debugging VNC access]]
 * [[Debugging the installed version of Horizon]]
 * [[OpenShift]]
+* [Swift Implementation for Radiology in the Cloud](https://github.com/CCI-MOC/moc-public/wiki/Swift-Implementation-for-Radiology-in-the-Cloud)
+
 ### Related Reading
 * Google document describing current thinking on shared provisioning layer is available [here](https://docs.google.com/document/d/110avjh50FpwprMdMb_z2LS8n2TjUsh2xbSqHm3qAAOw/edit?usp=sharing)
 * for some debugging hints, look at: [Logging and debugging in OpenStack](http://vmartinezdelacruz.com/logging-and-debugging-in-openstack/)
