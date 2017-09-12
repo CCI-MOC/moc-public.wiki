@@ -16,13 +16,13 @@ For accessing the Swift storage, authorization credentials needs to provided as 
 
 ## pman
 
-1) pman needs to talk to Swift two times during the operation- **get** the data from Swift for image processor to perform some operation and **put** the output of image processor into the output folder of the data container. 
+1) pman needs to talk to Swift two times during the operation: **get** the data from Swift for image processor to perform some operation and **put** the output of image processor into the output folder of the data container. 
 
-2) Initially, the input data is attached as a volume to the image processor using an **empty directory** mounted at /share **shared** within multiple containers of the image processor. 
+2) Initially, the input data is attached as a volume to the image processor using an **empty directory** mounted at /share **shared** within multiple containers of the image processor pod. 
 
-3) The **init container** is pointed to pman-swift-publisher image which runs the script to **get** the data from Swift and put it into /share folder.
+3) The **init container** is pointed to pman-swift-publisher image which runs the script to **get** the data from Swift and put it into the /share folder.
 
-4) Next, the image processor does some computation on the data and produces an output. This output is stored in the output folder of the data container by the publish container of the image processor pod. 
+4) Next, the image processor does some computation on the data and produces an output. This output is stored in the output folder of the data container.  
 
 5) The key is again passed as an environment variable for the publish container of the image processor pod.
 
@@ -30,6 +30,6 @@ For accessing the Swift storage, authorization credentials needs to provided as 
 
 7) However, the publish container has to know when the output has been generated. It polls the main OpenShift api to find out whether the job has been finished and then transfers the output into Swift.  
 
-
+8) Once the publish container has finished its put operation the job will finish.
 
 
