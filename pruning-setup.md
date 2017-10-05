@@ -9,6 +9,22 @@ OpenShift has a project that will schedule containers to run at specified interv
 
 created an sa account with the name image-xxxxxxxx-xxxx that has the cluster privilege of system:pruner.
 
+
+        oc create -n default -f - <<EOF
+        apiVersion: v1
+        kind: ServiceAccount
+        metadata:
+          name: pruner
+        EOF
+
+        oadm policy add-cluster-role-to-user system:image-pruner -n default -z pruner
+
+        oc get -n default sa/pruner --template='{{range .secrets}}{{printf "%s\n" .name}}{{end}}'
+
+        oc get -n default secrets pruner-xxxx-xxxx --template='{{.data.token}}' | base64 -d
+
+Get token from last tap and replace the xxxxx with the token.
+
 For now, the simplest way to do this is using cron to schedule some pruning jobs.
 
 
