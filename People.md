@@ -42,6 +42,7 @@ Please visit [MOC official website](https://massopen.cloud/team/) for the more u
 * Aditya Awalkar awalkaradi95@ccis.neu.edu (intern)
 * Tariq Anwar anwar.t@husky.neu.edu (intern)
 * Ashwin Varghese varghese.a@husky.neu.edu (intern)
+* Nasibeh Teimouri teimouri.n@husly.neu.edu (intern)
 
 
 ## MIT CSAIL
