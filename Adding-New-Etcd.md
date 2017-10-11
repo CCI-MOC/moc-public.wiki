@@ -62,3 +62,11 @@
         e001# cp ca.crt ${PREFIX}
         e001# cp etcd.conf ${PREFIX}
         e001# tar -czvf ${PREFIX}${CN}.tgz ${PREFIX}
+
+        [root@e001 ~]# etcdctl -C https://e001:2379 --ca-file=/etc/etcd/ca.crt --cert-file=/etc/etcd/peer.crt --key-file=/etc/etcd/peer.key member add e004 https://e004:2380
+        Added member named e004 with ID aa4354f760dbf237 to cluster
+
+        ETCD_NAME="e004"
+        ETCD_INITIAL_CLUSTER="e001=https://10.0.0.13:2380,e002=https://10.0.0.24:2380,
+        e003=https://10.0.0.23:2380,e004=https://e004:2380"
+        ETCD_INITIAL_CLUSTER_STATE="existing"
