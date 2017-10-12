@@ -17,9 +17,15 @@ Give your instance a name.
 [[tutorial_screenshots/mitaka/launch_details.png]]
 
 ##### Source:
-Double check that in the dropdown "Select Boot Source," "Image" is selected. Also, make sure that under "Create New Volume," that "No" is selected.
+Double check that in the dropdown "Select Boot Source," "Image" is selected.
+
+To create an image that uses the boot volume sized according to the flavor ensure that "No" is selected under the "Create New Volume" section as shown here:
 
 [[tutorial_screenshots/mitaka/launch_source.png]]
+
+
+
+Generally, you need a larger volume than 1 GiB.
 
 ##### Flavor:  
 Choose m1.small from the 'Flavor' tab by clicking on the "+" icon.
