@@ -25,8 +25,6 @@ To create an image that uses the boot volume sized according to the flavor ensur
 
 
 
-Generally, you need a larger volume than 1 GiB.
-
 ##### Flavor:  
 Choose m1.small from the 'Flavor' tab by clicking on the "+" icon.
  
