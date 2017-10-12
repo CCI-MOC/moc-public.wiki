@@ -41,7 +41,7 @@ The first time you ssh in, you should receive this message (the keys should matc
 -->
 ## Navigate to the the OpenStack Dashboard  
 <!--Point your browser(with proxy server enabled) to http://140.247.152.207-->
-Point your browser to https://controller-0.kaizen.massopencloud.org   
+Point your browser to https://kaizen.massopen.cloud
 
 You should see the following screen:      
 
