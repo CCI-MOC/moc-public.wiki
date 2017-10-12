@@ -23,7 +23,7 @@ To create an image that uses the boot volume sized according to the flavor ensur
 
 [[tutorial_screenshots/mitaka/launch_source.png]]
 
-
+[[tutorial_screenshots/mitaka/launch_source_var_size.png]]
 
 ##### Flavor:  
 Choose m1.small from the 'Flavor' tab by clicking on the "+" icon.
