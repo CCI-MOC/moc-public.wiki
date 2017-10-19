@@ -4,6 +4,9 @@ To get involved, feel free to join the #moc irc channel on freenode where you ca
 * [MOC Production Dashboard](http://controller-0.kaizen.massopencloud.org)
 
 ### Tutorials
+* MOC OpenShift (Container service) Tutorials
+  * *[ MOC OpenShift Text ]
+
 * [MOC OpenStack Video Tutorials](https://www.youtube.com/playlist?list=PLt4NWsdhZYQMXKXiyjEDpfxAJfFak7uC7)
 * [MOC OpenStack Text & Screenshot Tutorial](https://github.com/CCI-MOC/moc-public/wiki/openstack-tutorial-index)
 * [Older MOC Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
