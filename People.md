@@ -25,6 +25,7 @@ Please visit [MOC official website](https://massopen.cloud/team/) for the more u
 * Ian Ballou, iballou@bu.edu (intern)
 * Gerardo Ravago, gcravago@bu.edu
 * Amin Mosayyebzadeh, mosayyeb@bu.edu
+* Huzefa Mandviwala, huzefam@bu.edu (intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
