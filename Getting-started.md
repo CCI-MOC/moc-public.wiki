@@ -1,4 +1,3 @@
-To get involved, feel free to join the #moc irc channel on freenode where you can observe/participate in anything MOC. 
 
 ### Getting Started
 * [MOC Production Dashboard](http://controller-0.kaizen.massopencloud.org)
