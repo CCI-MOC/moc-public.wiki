@@ -5,6 +5,9 @@
 ### Tutorials
 * [MOC OpenStack Video Tutorials](https://www.youtube.com/playlist?list=PLt4NWsdhZYQMXKXiyjEDpfxAJfFak7uC7)
 * [MOC OpenStack Text & Screenshot Tutorial](https://github.com/CCI-MOC/moc-public/wiki/openstack-tutorial-index)
+
+* [[MOC OpenShift Text & Screenshot Tutorial]]
+
 * [Older MOC Production Video tutorial](http://screencast.com/t/a1mnHDaUK)
    * *Please note: For Production (Kaizen users), you will not be able to create users or projects as shown in the video. These features are strictly for admin users.  Also, this video was created using a previous release of OpenStack* 
 * [Narrated Video tutorial](https://youtu.be/9_PbcPV_jEU?t=199)
