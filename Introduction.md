@@ -1,3 +1,5 @@
+[UP]https://github.com/CCI-MOC/moc-public/wiki/MOC-OpenShift-Text-%26amp%3B-Screenshot-Tutorial
+
 OpenShift is the container service the Mass Open Cloud has deployed.  If you haven't thought about containers it is useful to read a little bit about them in:
 
   https://en.wikipedia.org/wiki/Operating-system-level_virtualization
