@@ -7,6 +7,22 @@ Backup process:
 
         0 22 * * * etcdctl backup --data-dir /var/lib/etcd/ --backup-dir /admin/etcd.bak; cp /var/lib/etcd/member/snap/db /admin/etcd.bak/member/snap/db; tar -zcf /admin/e001.tgz /admin/ex.bak; rm -rf /admin/etcd.bak
 
-    On the masters collect all of the files with the following cron entry for each node:
+    On the masters collect all of the files from the nodes with the following cron entry for each node:
 
         30 22 * * * scp node@node1:/etc/oirgin/node/node-config.yaml /admin/backup/node1/node-config.yaml; scp node@node1:/var/spool/cron/root /admin/backup/node1/root_cron
+
+    On the masters collect all of the files from the etcds with the following cron entry for each etcd:
+
+        29 22 * * * scp etcd@etcd:/etcd/e001.tgz /admin/backup
+
+    On the masters collect all of the local config files for that master.
+
+        40 22 * * * cp /etc/sysconfig/atomic-openshift-master-api /admin/backup/master/atomic-openshift-master-api
+        40 22 * * * cp /etc/sysconfig/atomic-openshift-master-controllers /admin/backup/master/atomic-openshift-master-controllers
+        40 22 * * * cp /etc/origin/master/master-config.yaml /admin/backup/master/master-config.yaml
+        40 22 * * * cp /etc/origin/node/node-config.yaml /admin/backup/master/node-config.yaml
+        40 22 * * * cp /etc/ansible/hosts /admin/backup/master/hosts
+        40 22 * * * cp /var/spool/cron/root /admin/backup/master/root_cron
+
+    
+        
