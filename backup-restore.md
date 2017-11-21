@@ -24,5 +24,11 @@ Backup process:
         40 22 * * * cp /etc/ansible/hosts /admin/backup/master/hosts
         40 22 * * * cp /var/spool/cron/root /admin/backup/master/root_cron
 
+    for each master
+ 
+        45 23 * * * scp -r root@othermaster:/admin/backup/othermaster/* /root/backup/othermaster/
     
-        
+    Create a tarball and send it to the backup server:
+
+        50 23 * * * tar -czf /root/m001_`/usr/bin/date "+%Y.%m.%d"`.tgz /root/backup
+        55 23 * * * scp /root/m001_* cloud-user@128.31.22.168:/home/cloud-user/; mv /root/m001_* /root/sent    
