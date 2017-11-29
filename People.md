@@ -29,6 +29,7 @@ Please visit [MOC official website](https://massopen.cloud/team/) for the more u
 * Robert Baron, robbaron@bu.edu
 * Emine Ugur Kaynar, ukaynar@bu.edu
 * Ali Raza, aliraza@bu.edu
+* Chaitanya Kulkarni, cmk91@bu.edu(intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
