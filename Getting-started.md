@@ -1,6 +1,6 @@
 
 ### Getting Started
-* [MOC Production Dashboard](http://controller-0.kaizen.massopencloud.org)
+* [MOC Production Dashboard](http://kaizen.massopen.cloud)
 
 ### Tutorials
 * [MOC OpenStack Video Tutorials](https://www.youtube.com/playlist?list=PLt4NWsdhZYQMXKXiyjEDpfxAJfFak7uC7)
@@ -29,7 +29,7 @@ Instead please contact your mentors and/or instructors for help.
 #### All other users
 
 ##### Email
-You can send a request for help to kaizen@lists.massopen.cloud.  Please keep in mind, we are a very small team and our ability to provide help with OpenStack basics is limited.  Our response time may not be immediate.
+You can send a request for help at https://osticket.massopen.cloud/.  Please keep in mind, we are a very small team and our ability to provide help with OpenStack basics is limited.  Our response time may not be immediate.
 
 ##### IRC channel
 We also have a public IRC channel #moc at server chat.freenode.net 
