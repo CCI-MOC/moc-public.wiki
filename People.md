@@ -48,6 +48,7 @@ Please visit [MOC official website](https://massopen.cloud/team/) for the more u
 * Tariq Anwar anwar.t@husky.neu.edu (intern)
 * Ashwin Varghese varghese.a@husky.neu.edu (intern)
 * Nasibeh Teimouri teimouri.n@husly.neu.edu (research assistant)
+* Parul Singh singh.p@husky.neu.edu (intern)
 
 
 ## MIT CSAIL
