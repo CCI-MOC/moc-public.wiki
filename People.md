@@ -50,6 +50,7 @@ Please visit [MOC official website](https://massopen.cloud/team/) for the more u
 * Nasibeh Teimouri teimouri.n@husly.neu.edu (research assistant)
 * Parul Singh singh.p@husky.neu.edu (intern)
 * Lohith Kesaguli Nagaraj kesagulinagaraj.l@husky.neu.edu (intern)
+* Deeksha Doddahonnaiah doddahonnaiah.d@husky.neu.edu (intern)
 
 
 ## MIT CSAIL
