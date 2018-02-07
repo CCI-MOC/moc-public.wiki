@@ -3,7 +3,7 @@
 * [MOC Production Dashboard](http://kaizen.massopen.cloud)
 
 ### Tutorials
-* [MOC OpenStack Video Tutorials](https://www.youtube.com/watch?v=2koTHWe3yzo&list=PLt4NWsdhZYQM4FfliBmzWW_2nm86WIdbt)
+* [MOC OpenStack Video Tutorials, (Most recently updated)](https://www.youtube.com/watch?v=2koTHWe3yzo&list=PLt4NWsdhZYQM4FfliBmzWW_2nm86WIdbt)
 * [MOC OpenStack Text & Screenshot Tutorial](https://github.com/CCI-MOC/moc-public/wiki/openstack-tutorial-index)
 
 * [[MOC OpenShift Text & Screenshot Tutorial]]
