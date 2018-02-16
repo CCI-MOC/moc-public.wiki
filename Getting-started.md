@@ -21,7 +21,7 @@
 The [Ask Openstack](https://ask.openstack.org/en/questions/) website is a good resource.
 
 #### Students in Cloud Computing courses
-If you received your account because you are enrolled in a Cloud Computing course at one of our partner universities, please note that we **do not provide direct support for class asccounts.**
+If you received your account because you are enrolled in a Cloud Computing course at one of our partner universities, please note that we **do not provide direct support for class accounts.**
 
 Instead please contact your mentors and/or instructors for help.
 
