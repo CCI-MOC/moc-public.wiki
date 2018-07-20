@@ -31,8 +31,8 @@ Use your OpenShift user credentials to login.
 Make sure you have OpenShift Command Line Tools and login
 Get Started with the CLI
 
-### 2. Run script
-
+### 2. Run script (Python)
+[jenkins-openshift-pipeline.py](https://github.com/jadedh/jenkins-openshift-pipeline/blob/master/jenkins-openshift-pipeline.py)
 make it executable and execute script
 
 What the setup script does...
