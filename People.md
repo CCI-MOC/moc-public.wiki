@@ -31,6 +31,7 @@ Please visit [MOC official website](https://massopen.cloud/team/) for the more u
 * Ali Raza, aliraza@bu.edu
 * Chaitanya Kulkarni, cmk91@bu.edu(intern)
 * Leo Jia leojia@bu.edu (intern)
+* Jade Dhangwattanotai, jadedhang@gmail.com (intern)
 
 ## Northeastern University
 * Peter Desnoyers pjd@ccs.neu.edu 617-669-4728 (cell)
