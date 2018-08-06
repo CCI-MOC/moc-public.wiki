@@ -24,7 +24,7 @@ OpenShift on Engage1 is now an HA configuration with multiple masters, 3 etcd no
 * [Installing the oc CLI tool for OpenShift](https://github.com/CCI-MOC/moc-public/wiki/Installing-the-oc-CLI-tool-of-OpenShift)
 * [[monitoring]]
 * [[backup/restore]]
-* [[Setup Jenkins pipeline for OpenShift]]
+* [[Setup CICD (Jenkins) on OpenShift]]
 ----
 * [[jaeger]]
 * [[Spark]]
