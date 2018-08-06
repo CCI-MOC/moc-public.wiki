@@ -1,4 +1,4 @@
-# Setting up CICD (Jenkins/GoCD) on OpenShift
+# Setup CICD (Jenkins/GoCD) on OpenShift
 
 **OpenShift Master**: v3.9.0
 
