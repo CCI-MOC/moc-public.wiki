@@ -28,7 +28,7 @@ Get Started with the CLI
 ## 2. Run pipeline automation command (Python)
 [openshift-pipeline.py](https://github.com/jadedh/openshift-cicd-pipeline/tree/master/openshift-pipeline/openshift-pipeline)
 
-``` python openshift-pipeline.py [jenkins/gocd] [app-name] [stage 1] [stage 2] [stage 3] ... ```
+``` python openshift-pipeline.py --cicd [jenkins/gocd] [cicdname] --appname [appname] --stages [stages ...] [--command (optional)]```
 
 
 Note: **app-name** must be consistent with you github repo name. 
@@ -41,22 +41,26 @@ What the setup script does...
 4. Deploy Jenkins
 5. **Generate pipeline template**. Stages can be customized to fits with the projects needs
 
-## 3. Deploy your application from github
+## 3. Add your applications to the stages
 (on the following projects: development, testing, production)
 
 ``` sh
-oc project [projects]
 oc new-app [your github repository]
 ```
 sample repo: [myphp](https://github.com/jadedh/bgdemo)
 
-## 4. Start pipeline
+## 4. Pipeline
 Make sure you are in **cicd** project & the same local directory as **openshift-template.yaml**
 ``` sh
-oc project cicd
 oc new-app openshift-template.yaml
-oc start-build pipeline
 ```
+
+## 5. Configure Jenkins
+
+[Autheticate source code management on jenkins](https://wiki.jenkins.io/display/JENKINS/Github+Plugin)
+
+[Configure jenkins on your github repo](https://blog.tentamen.eu/jenkins-and-github-integration-using-webhooks/)
+
 
 Helpful Links:
 [Create Your Own Build Pipelines with OpenShift 3.3](https://www.youtube.com/watch?v=07-Xx73y3zA)
